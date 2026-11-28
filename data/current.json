@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-11-28T15:15:07",
+  "scraped_at": "2026-11-28T16:15:07",
   "status": "ok",
   "outages": [
     {
@@ -126,18 +126,6 @@
     },
     {
       "sector": 6,
-      "pt_name": "G3 Giulești",
-      "blocks": 17,
-      "service": "Deficienta ACC",
-      "cause": "Funcționare deficitară a apei calde din cauza manevrelor de echilibrare hidraulică a rețelei termice pentru pornirea CET GRIVITA",
-      "estimated_restore": "2026-11-28T23:30",
-      "on_time_probability": 0.3,
-      "basis_n": 30,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Ruşeţu - bl. A1+A2, G11, G8, CFR • Int Craiovei - bl. A5 • Bld Constructorilor - bl. A3, A4, G4, G7, G2, G3, 4(G5), G6, G12, G1, G10, F2, 10"
-    },
-    {
-      "sector": 6,
       "pt_name": "8 Crivina",
       "blocks": 29,
       "service": "Deficienta ACC",
@@ -159,18 +147,6 @@
       "basis_n": 23,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Nicolae Oncescu - Imobil N. Oncescu nr. 50, Imobil N. Oncescu nr. 52 • Cal Giuleşti - bl. 3, 4+4ANEXA, 7, 8 • Str Măgura Odobeşti - Imobil M. Odobești nr. 6 • Str Haltei - Imobil Haltei nr. 25 • Str Prunaru - bl. 9"
-    },
-    {
-      "sector": 6,
-      "pt_name": "1 Giulești",
-      "blocks": 3,
-      "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice pentru pornirea CET GRIVITA",
-      "estimated_restore": "2026-11-28T23:30",
-      "on_time_probability": 0.375,
-      "basis_n": 710,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Cal Giuleşti - bl. 1, 5 • Str George Vâlsan - bl. 2"
     },
     {
       "sector": 6,
