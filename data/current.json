@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-11-29T17:00:07",
+  "scraped_at": "2026-11-29T19:00:07",
   "status": "ok",
   "outages": [
     {
@@ -135,18 +135,6 @@
       "basis_n": 120,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Străduinţei - bl. A3, A4, A5, D2, D3, PE1, R5 • Ale Terasei - bl. A1, A2, D1, E1, E2, E3, PE2, PE3, R2 • Str Emil Racoviţă - bl. I9, R19, U1"
-    },
-    {
-      "sector": 6,
-      "pt_name": "SC 3/3 -MODULE TERMICE",
-      "blocks": 13,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediat avarie racord bl.2S14",
-      "estimated_restore": "2026-11-29T23:30",
-      "on_time_probability": 0.411,
-      "basis_n": 10898,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Braşov - bl.1S14, 2S14, 3S14, F1 • Bld Timişoara - bl. F7, C2, GIIC8/14 ,GIIC8/13 • Ale Sănduleşti - bl C1, E16, E15, E17, OD7"
     },
     {
       "sector": 6,
