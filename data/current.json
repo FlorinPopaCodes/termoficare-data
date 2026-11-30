@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-11-30T22:00:08",
+  "scraped_at": "2026-11-30T22:30:07",
   "status": "ok",
   "outages": [
     {
@@ -171,18 +171,6 @@
       "basis_n": 164,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Pâncota - bl.11 Nord, 12 Nord,13 Nord"
-    },
-    {
-      "sector": 2,
-      "pt_name": "3 Petricani",
-      "blocks": 12,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru furnizare apă caldă de consum și încălzire din cauza CTE SUD",
-      "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.333,
-      "basis_n": 84,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Doamna Ghica - bl.2, 3, 3A SC.A • Str Ion Berindei - bl.1 SC.A,B,C; 1 SC.D • Str Luntrei - bl.7, 8A, 8B, 10 • Str Lăptari Tei - bl..4; 3A SC.B • Str Ripiceni - bl.11, 12, 6, 9, 5"
     },
     {
       "sector": 2,
