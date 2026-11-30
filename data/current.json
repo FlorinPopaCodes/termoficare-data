@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-11-30T14:30:08",
+  "scraped_at": "2026-11-30T15:15:13",
   "status": "ok",
   "outages": [
     {
@@ -315,18 +315,6 @@
       "basis_n": 79,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Giuleşti - bl. A, B20, B, B19, D2, E2, B21, D1, B3, C, B2, B1 • Str Plaviei - Imobil Str. Plaviei nr. 5"
-    },
-    {
-      "sector": 6,
-      "pt_name": "J Giulești",
-      "blocks": 15,
-      "service": "Deficienta ACC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum din cauza CET GRIVIȚA",
-      "estimated_restore": "2026-11-30T23:30",
-      "on_time_probability": 0.439,
-      "basis_n": 98,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Ruşeţu - bl. G15, G14, G13 • Bld Constructorilor - bl. G19+20, H3, J3, G17+18, G16, J1, I, H1, H2, 31, 29, 21, 23, 27, 33"
     },
     {
       "sector": 6,
