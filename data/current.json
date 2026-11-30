@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-11-30T21:15:08",
+  "scraped_at": "2026-11-30T22:00:08",
   "status": "ok",
   "outages": [
     {
@@ -15,30 +15,6 @@
       "basis_n": 193,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Ion Câmpineanu - Bl. 3, 6, 4, 5, 6A"
-    },
-    {
-      "sector": 2,
-      "pt_name": "6 Pantelimon",
-      "blocks": 10,
-      "service": "Deficienta ACC",
-      "cause": "Lipsa parametrii pentru furnizare apa calda de consum din cauza CTE SUD.",
-      "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.385,
-      "basis_n": 143,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Dobrina - bl. 49B, 49C; 49D1; 49C1 • Bld Chişinău - bl. 48A; 49 • Şos Pantelimon - bl.45, 48, 54 • Str Renului - bl. 49D"
-    },
-    {
-      "sector": 2,
-      "pt_name": "D11 Mihai Bravu",
-      "blocks": 5,
-      "service": "Deficienta ACC",
-      "cause": "Lipsa parametrii pentru furnizare apa calda de consum din cauza CTE SUD.",
-      "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.341,
-      "basis_n": 88,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Şos Mihai Bravu - bl.E1, D11, D10, imob.Nr.121A • Str Vatra Luminoasă - BL. D7"
     },
     {
       "sector": 2,
@@ -87,30 +63,6 @@
       "basis_n": 48,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Şos Dobroeşti - bl. H16, H17, H15, H3, H2, H1 • Str Hăţişului - bl. H8, H4, H7, H11, H13, H14, H12, H10, H5, H6, H9"
-    },
-    {
-      "sector": 2,
-      "pt_name": "202 Mihai Bravu",
-      "blocks": 13,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametrii pentru furnizare apa calda de consum si incalzire din cauza CTE SUD",
-      "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.373,
-      "basis_n": 177,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Mieilor - bl. 223, 224 • Str Matei Voievod - bl. 231 • Şos Mihai Bravu - bl. 228, 220, 221, 229, 213, 222, 211, 212, 230 • Str Orzari - bl. 210"
-    },
-    {
-      "sector": 2,
-      "pt_name": "24 Delfinului",
-      "blocks": 23,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire din cauza CTE SUD",
-      "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.344,
-      "basis_n": 154,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Delfinului - bl.D30, D21, D16, D20, D18, D19, D11, D17 • Ale Dobrina - bl. D10, D12 • Str Ciocârliei - bl.D25, D27, D26, D28, D13, D29, D15, D8, D14, D9, D24 • Şos Fundeni - bl.D22, D23"
     },
     {
       "sector": 2,
@@ -174,15 +126,15 @@
     },
     {
       "sector": 2,
-      "pt_name": "8 Pantelimon",
-      "blocks": 12,
+      "pt_name": "202 Mihai Bravu",
+      "blocks": 13,
       "service": "Deficienta INC",
       "cause": "Lipsa parametrii pentru livrare incalzire din cauza CTE SUD",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.323,
-      "basis_n": 99,
+      "on_time_probability": 0.373,
+      "basis_n": 177,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Biserica Mărcuţa - bl.34, 35Bis • Şos Fundeni - bl.11C, 11B, 11D; 11 sc.A+B • Şos Pantelimon - bl.11, 9, 10, 10A, 9A, 11A"
+      "zone_raw": "• Str Mieilor - bl. 223, 224 • Str Matei Voievod - bl. 231 • Şos Mihai Bravu - bl. 228, 220, 221, 229, 213, 222, 211, 212, 230 • Str Orzari - bl. 210"
     },
     {
       "sector": 2,
@@ -303,6 +255,18 @@
       "basis_n": 21,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Secuilor - bl. 24, 35, N24, N25 • Str Secuilor - bl. 34, 23 • Str Sg. Niţu Vasile - bl. 36 • Ale Mirea Mioara Luiza - bl. N7, N20, N22, N23, 20V, 33 • Ale Donea Diana Alexandra - bl. 19 • Ale Cricovul Dulce - bl. N21, 19V"
+    },
+    {
+      "sector": 4,
+      "pt_name": "1 Bis Zona I",
+      "blocks": 19,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
+      "estimated_restore": "2026-11-30T23:30",
+      "on_time_probability": 0.429,
+      "basis_n": 28,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Slt. p.m. Dragoş Mladinovici - bl. I15 • Ale Terasei - bl. R12A, R12B • Bld Alexandru Obregia - bl. I2A, I2B, I2C, I1, I4, M1, M2, M5, M6, M7, M8, R13A, R13B, R14, Scoala nr.194, Gradinita nr.29 • Str Emil Racoviţă - bl. R1, R18,U1"
     },
     {
       "sector": 4,
