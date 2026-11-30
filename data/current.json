@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-11-30T12:45:06",
+  "scraped_at": "2026-11-30T13:00:07",
   "status": "ok",
   "outages": [
     {
@@ -18,6 +18,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "5 Colentina",
+      "blocks": 18,
+      "service": "Deficienta INC",
+      "cause": "Lipsă parametrii pentru livrare încălzire",
+      "estimated_restore": "2026-11-30T16:00",
+      "on_time_probability": 0.413,
+      "basis_n": 46,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Petre Antonescu - Bl. OD51 • Str Ion Berindei - bl.60, 3; OD18; OD21B, OD21A, OD17,OD16 ;OD21C, 20; • Şos Colentina - bl.59, OD44, OD18, R12, OD46, R14, R11, R13, OD45, 83"
+    },
+    {
+      "sector": 2,
       "pt_name": "24 Delfinului",
       "blocks": 23,
       "service": "Deficienta INC",
@@ -30,6 +42,30 @@
     },
     {
       "sector": 2,
+      "pt_name": "7 Muncii",
+      "blocks": 9,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire",
+      "estimated_restore": "2026-11-30T16:00",
+      "on_time_probability": 0.203,
+      "basis_n": 64,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Carei - bl. A18Bis • Bld Basarabia - bl. A16A, A17, A16, A18, A20, A20A, A19, A18A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "C16 Mihai Bravu",
+      "blocks": 5,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire",
+      "estimated_restore": "2026-11-30T16:00",
+      "on_time_probability": 0.254,
+      "basis_n": 59,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Mihai Bravu - bl. C16, C17, C18, C, C19 • Str Avrig - bl. E2"
+    },
+    {
+      "sector": 2,
       "pt_name": "8 Pantelimon",
       "blocks": 12,
       "service": "Deficienta INC",
@@ -39,6 +75,18 @@
       "basis_n": 99,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Biserica Mărcuţa - bl.34, 35Bis • Şos Fundeni - bl.11C, 11B, 11D; 11 sc.A+B • Şos Pantelimon - bl.11, 9, 10, 10A, 9A, 11A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "D11 Mihai Bravu",
+      "blocks": 5,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire",
+      "estimated_restore": "2026-11-30T16:00",
+      "on_time_probability": 0.341,
+      "basis_n": 88,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Mihai Bravu - bl.E1, D11, D10, imob.Nr.121A • Str Vatra Luminoasă - BL. D7"
     },
     {
       "sector": 2,
