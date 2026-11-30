@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-11-30T15:15:13",
+  "scraped_at": "2026-11-30T15:45:07",
   "status": "ok",
   "outages": [
     {
@@ -234,18 +234,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "6 Zona II",
-      "blocks": 5,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
-      "estimated_restore": "2026-11-30T23:30",
-      "on_time_probability": 0.305,
-      "basis_n": 95,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Râul Mara - bl. M4, M5, Vila Antonescu • Bld Constantin Brâncoveanu - bl. M6 • Str Cimpoierilor - Sc British College,Vila Raduica"
-    },
-    {
-      "sector": 4,
       "pt_name": "3 Zona II",
       "blocks": 19,
       "service": "Deficienta INC",
@@ -279,18 +267,6 @@
       "basis_n": 27,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Sg. Gheorghe Tache - bl. 17 • Şos Olteniţei - bl. 1, 2, 3, 13, 14, 16, Parohie • Str Huşi - bl. PA1, PA2 • Str Dolhasca - Vila Serban"
-    },
-    {
-      "sector": 6,
-      "pt_name": "2/7 - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum - Str. Segarcea",
-      "estimated_restore": "2026-11-30T15:30",
-      "on_time_probability": 0.231,
-      "basis_n": 26,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Segarcea - bl.B13"
     },
     {
       "sector": 6,
