@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-01T07:45:07",
+  "scraped_at": "2026-12-01T08:00:07",
   "status": "ok",
   "outages": [
     {
@@ -18,6 +18,42 @@
     },
     {
       "sector": 2,
+      "pt_name": "ICB",
+      "blocks": 2,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-01T10:00",
+      "on_time_probability": 0.219,
+      "basis_n": 96,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Lacul Tei -"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Opanez",
+      "blocks": 22,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-01T10:00",
+      "on_time_probability": 0.385,
+      "basis_n": 179,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Vidin - bl. L5, 51, 50 • Str Opanez - L1, 70 72, C1, 71, 73, 75, 77, 74, 79BIS • Str Aromei - bl. L4; L3 • Str Zambilelor - bl. L2; C2,,16 63, 61; imobil"
+    },
+    {
+      "sector": 2,
+      "pt_name": "1 Cheile Zanoagei",
+      "blocks": 19,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-01T10:00",
+      "on_time_probability": 0.432,
+      "basis_n": 322,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Cristea Mateescu - bl.T4A, T6A, T4B • Str Petre Antonescu - bl.T3A, T3B, T3C • Str Grigore Ionescu - bl.T8A, T7A , T7B, T7C, T6B • Str Brebu - bl.T9B, T9A, T10, T11, T5 • Str Oteşani - bl.T1, T2, T8B"
+    },
+    {
+      "sector": 2,
       "pt_name": "Galvani Tei",
       "blocks": 9,
       "service": "Deficienta ACC/INC",
@@ -27,6 +63,18 @@
       "basis_n": 195,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Johannes K. Kepler - bl.K/4/1; 2 • Bld Lacul Tei - bl.7, 8, 5, 6 • Str Păstorului - bl.4, 3, 4Bis"
+    },
+    {
+      "sector": 2,
+      "pt_name": "7 Colentina",
+      "blocks": 7,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru furnizare incalzire.",
+      "estimated_restore": "2026-12-01T10:00",
+      "on_time_probability": 0.481,
+      "basis_n": 27,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Elena - bl.OD7C; OD7B • Str Litovoi Voievod - bl. OD7A • Şos Colentina - bl.3, 5S; 6; 58"
     },
     {
       "sector": 2,
@@ -51,18 +99,6 @@
       "basis_n": 179,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Mieilor - bl. 223, 224 • Str Matei Voievod - bl. 231 • Şos Mihai Bravu - bl. 228, 220, 221, 229, 213, 222, 211, 212, 230 • Str Orzari - bl. 210"
-    },
-    {
-      "sector": 2,
-      "pt_name": "7 Colentina",
-      "blocks": 7,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru furnizare apă caldă de consum și încălzire.",
-      "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.481,
-      "basis_n": 27,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Elena - bl.OD7C; OD7B • Str Litovoi Voievod - bl. OD7A • Şos Colentina - bl.3, 5S; 6; 58"
     },
     {
       "sector": 2,
