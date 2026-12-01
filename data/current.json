@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-01T00:00:07",
+  "scraped_at": "2026-12-01T05:30:07",
   "status": "ok",
   "outages": [
     {
@@ -195,6 +195,18 @@
       "basis_n": 81,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Matei Basarab - bl. L111A, L109, L108, L109bis, L110"
+    },
+    {
+      "sector": 3,
+      "pt_name": "10 C5/2",
+      "blocks": 15,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru furnizare incalzire din cauza CTE SUD",
+      "estimated_restore": "2026-12-01T10:00",
+      "on_time_probability": 0.2,
+      "basis_n": 30,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Feteşti - bl. F1, F2, F3,J16, I25 • Str Feteşti - bl.V12,F4,F5 • Str Jean-Alexandru Steriadi - bl. J14, L17,I19 ,I21 • Ale Ciucea - bl. L18, L19, L20"
     },
     {
       "sector": 3,
