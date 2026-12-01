@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-02T00:00:07",
+  "scraped_at": "2026-12-02T00:30:08",
   "status": "ok",
   "outages": [
     {
@@ -298,11 +298,35 @@
       "blocks": 12,
       "service": "Deficienta INC",
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD.",
-      "estimated_restore": "2026-12-02T23:00",
+      "estimated_restore": "2026-12-02T23:30",
       "on_time_probability": 0.54,
       "basis_n": 3147,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Textiliştilor - bl. MY1, MY2, MY11, MY12 • Bld Basarabia - bl. MY5, MY6, MY7, MY8 • Str Lucreţiu Pătrăşcanu - bl. MY3, MY4 • Bld 1 Decembrie 1918 - bl. MY9, M10"
+    },
+    {
+      "sector": 3,
+      "pt_name": "5X",
+      "blocks": 11,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD.",
+      "estimated_restore": "2026-12-02T23:30",
+      "on_time_probability": 0.211,
+      "basis_n": 38,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Lucreţiu Pătrăşcanu - bl. T1 • Str Constantin Brâncuşi - bl. A13, A13bis • Ale Barajul Uzului - bl. Y14, Y15, Y16 • Ale Barajul Sadului - bl. T2, M4A2, M4A3, Y10 • Ale Barajul Cucuteni - bl. A14"
+    },
+    {
+      "sector": 3,
+      "pt_name": "1L. Patrascanu",
+      "blocks": 10,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD.",
+      "estimated_restore": "2026-12-02T23:30",
+      "on_time_probability": 0.414,
+      "basis_n": 29,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Int Muncii - bl. M8 • Bld Basarabia - bl. M11, M14, M15, MC17A • Str Lucreţiu Pătrăşcanu - bl. G1, MC18,MC18A, MC18B, MC19"
     },
     {
       "sector": 4,
