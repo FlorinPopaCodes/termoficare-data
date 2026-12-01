@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-01T09:45:06",
+  "scraped_at": "2026-12-01T10:00:07",
   "status": "ok",
   "outages": [
     {
@@ -22,7 +22,7 @@
       "blocks": 9,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-01T10:00",
+      "estimated_restore": "2026-12-01T23:30",
       "on_time_probability": 0.379,
       "basis_n": 195,
       "basis_bucket": "pt_cause_slip",
@@ -34,7 +34,7 @@
       "blocks": 22,
       "service": "Deficienta ACC/INC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-01T10:00",
+      "estimated_restore": "2026-12-01T23:30",
       "on_time_probability": 0.385,
       "basis_n": 179,
       "basis_bucket": "pt_cause_slip",
@@ -46,7 +46,7 @@
       "blocks": 7,
       "service": "Deficienta INC",
       "cause": "Lipsa parametrii pentru furnizare incalzire.",
-      "estimated_restore": "2026-12-01T10:00",
+      "estimated_restore": "2026-12-01T23:30",
       "on_time_probability": 0.481,
       "basis_n": 27,
       "basis_bucket": "pt_cause_slip",
@@ -58,7 +58,7 @@
       "blocks": 12,
       "service": "Deficienta INC",
       "cause": "Lipsa parametrii pentru furnizare incalzire.",
-      "estimated_restore": "2026-12-01T10:00",
+      "estimated_restore": "2026-12-01T23:30",
       "on_time_probability": 0.322,
       "basis_n": 233,
       "basis_bucket": "pt_cause_slip",
@@ -71,9 +71,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.374,
-      "basis_n": 179,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Mieilor - bl. 223, 224 • Str Matei Voievod - bl. 231 • Şos Mihai Bravu - bl. 228, 220, 221, 229, 213, 222, 211, 212, 230 • Str Orzari - bl. 210"
     },
     {
@@ -82,7 +82,7 @@
       "blocks": 27,
       "service": "Deficienta ACC/INC",
       "cause": "Lipsa parametri pentru furnizare apă caldă de consum și încălzire.",
-      "estimated_restore": "2026-12-01T10:00",
+      "estimated_restore": "2026-12-01T23:30",
       "on_time_probability": 0.2,
       "basis_n": 70,
       "basis_bucket": "pt_cause_slip",
@@ -94,7 +94,7 @@
       "blocks": 3,
       "service": "Deficienta ACC/INC",
       "cause": "Lipsa parametri pentru furnizare apă caldă de consum și încălzire.",
-      "estimated_restore": "2026-12-01T10:00",
+      "estimated_restore": "2026-12-01T23:30",
       "on_time_probability": 0.457,
       "basis_n": 35,
       "basis_bucket": "pt_cause_slip",
@@ -106,7 +106,7 @@
       "blocks": 15,
       "service": "Deficienta ACC/INC",
       "cause": "Lipsa parametri pentru furnizare apă caldă de consum și încălzire.",
-      "estimated_restore": "2026-12-01T10:00",
+      "estimated_restore": "2026-12-01T23:30",
       "on_time_probability": 0.248,
       "basis_n": 105,
       "basis_bucket": "pt_cause_slip",
@@ -118,7 +118,7 @@
       "blocks": 18,
       "service": "Deficienta ACC/INC",
       "cause": "Lipsa parametri pentru furnizare apă caldă de consum și încălzire.",
-      "estimated_restore": "2026-12-01T10:00",
+      "estimated_restore": "2026-12-01T23:30",
       "on_time_probability": 0.446,
       "basis_n": 92,
       "basis_bucket": "pt_cause_slip",
@@ -130,7 +130,7 @@
       "blocks": 3,
       "service": "Deficienta ACC/INC",
       "cause": "Lipsa parametri pentru furnizare apă caldă de consum și încălzire.",
-      "estimated_restore": "2026-12-01T10:00",
+      "estimated_restore": "2026-12-01T23:30",
       "on_time_probability": 0.229,
       "basis_n": 48,
       "basis_bucket": "pt_cause_slip",
@@ -143,9 +143,9 @@
       "service": "Deficienta ACC/INC",
       "cause": "Lipsa parametrii pentru livrare apă caldă de consum și încălzire .",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.306,
-      "basis_n": 49,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Matei Basarab - bl. L111A, L109, L108, L109bis, L110"
     },
     {
@@ -239,9 +239,9 @@
       "service": "Deficienta ACC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum din cauza CET GRIVIȚA",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.488,
-      "basis_n": 43,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Cal Giuleşti - bl. 1, 5 • Str George Vâlsan - bl. 2"
     },
     {
@@ -251,9 +251,9 @@
       "service": "Deficienta ACC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum din cauza CET GRIVIȚA",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.355,
-      "basis_n": 31,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Cal Giuleşti - bl. A, B20, B, B19, D2, E2, B21, D1, B3, C, B2, B1 • Str Plaviei - Imobil Str. Plaviei nr. 5"
     },
     {
@@ -263,9 +263,9 @@
       "service": "Deficienta ACC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum din cauza CET GRIVIȚA",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.425,
-      "basis_n": 40,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Finta - bl. 1, Imobil Str. Finta nr. 4, Imobil Str. Finta nr. 5 • Str Porumbacu - Colegiul Tehnic Carol I • Str Tabla Butii - Imobil Str. Tabla Butii nr. 80 • Cal Giuleşti - bl. 6, 10, 11"
     },
     {
@@ -275,9 +275,9 @@
       "service": "Deficienta ACC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum din cauza CET GRIVIȚA",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.493,
-      "basis_n": 67,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Cal Giuleşti - bl. Z1, Z2, Z3, OD4 • Str Prunaru - bl. 6, 7, 9, OD5,8"
     },
     {
@@ -287,9 +287,9 @@
       "service": "Deficienta ACC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum din cauza CET GRIVIȚA",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.514,
-      "basis_n": 72,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Nicolae Oncescu - Imobil N. Oncescu nr. 50, Imobil N. Oncescu nr. 52 • Cal Giuleşti - bl. 3, 4+4ANEXA, 7, 8 • Str Măgura Odobeşti - Imobil M. Odobești nr. 6 • Str Haltei - Imobil Haltei nr. 25 • Str Prunaru - bl. 9"
     },
     {
@@ -299,9 +299,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire din cauza CET GRIVIȚA",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.224,
-      "basis_n": 49,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Cal Giuleşti - bl. 1, 5 • Str George Vâlsan - bl. 2"
     },
     {
@@ -311,9 +311,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire din cauza CET GRIVIȚA",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.104,
-      "basis_n": 48,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Cal Giuleşti - bl. A, B20, B, B19, D2, E2, B21, D1, B3, C, B2, B1 • Str Plaviei - Imobil Str. Plaviei nr. 5"
     },
     {
@@ -323,9 +323,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire din cauza CET GRIVIȚA",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.167,
-      "basis_n": 84,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Nicolae Oncescu - bl. 104A, 100, 105, 101, 114, 110, 111, 112,113 • Str Zboina Neagră - bl. 91-95, 116 • Str Porumbacu - bl. 89 • Str Simion Mehedinţi - bl. 98, 99, 117, 90 • Str George Vâlsan - bl. 109, 107, 108 • Str George Mihail Zamfirescu - bl. 102 • Str Grigore Preoteasa - bl. 115A, 115, 97, 96, 118 • Str Ceahlăul - bl. 104, 103, 24, 106, 102A"
     },
     {
@@ -335,9 +335,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire din cauza CET GRIVIȚA",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.136,
-      "basis_n": 59,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Finta - bl. 1, Imobil Str. Finta nr. 4, Imobil Str. Finta nr. 5 • Str Porumbacu - Colegiul Tehnic Carol I • Str Tabla Butii - Imobil Str. Tabla Butii nr. 80 • Cal Giuleşti - bl. 6, 10, 11"
     },
     {
@@ -347,9 +347,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire din cauza CET GRIVIȚA",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.493,
-      "basis_n": 67,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Cal Giuleşti - bl. Z1, Z2, Z3, OD4 • Str Prunaru - bl. 6, 7, 9, OD5,8"
     },
     {
@@ -359,9 +359,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire din cauza CET GRIVIȚA",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.178,
-      "basis_n": 45,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Olăneşti - bl. 76A, 83 • Str Pădureni - bl. 51, 52, 58D, 53A, 53B, 53C, 52 • Str Vintilă Mihăilescu - bl. 78, 54, 55, 56, 57, 58, 59, 77, 80, 79, 44 • Str Zboina Neagră - bl. 81, 74 • Str Ceahlăul - bl. 82, 75, 76 • Cal Crângaşi - bl. 46, 48, 49, 45, 50, 47"
     },
     {
@@ -371,9 +371,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire din cauza CET GRIVIȚA",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.169,
-      "basis_n": 77,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Nicolae Oncescu - Imobil N. Oncescu nr. 50, Imobil N. Oncescu nr. 52 • Cal Giuleşti - bl. 3, 4+4ANEXA, 7, 8 • Str Măgura Odobeşti - Imobil M. Odobești nr. 6 • Str Haltei - Imobil Haltei nr. 25 • Str Prunaru - bl. 9"
     },
     {
@@ -383,9 +383,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire din cauza CET GRIVIȚA",
       "estimated_restore": "2026-12-01T10:00",
-      "on_time_probability": 0.435,
-      "basis_n": 4974,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Cal Giuleşti - Atelier Complex Giulești"
     }
   ]
