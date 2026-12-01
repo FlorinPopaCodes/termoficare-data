@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-01T12:45:07",
+  "scraped_at": "2026-12-01T14:00:06",
   "status": "ok",
   "outages": [
     {
@@ -414,6 +414,30 @@
     },
     {
       "sector": 6,
+      "pt_name": "G3 Giulești",
+      "blocks": 17,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire din cauza CET GRIVIȚA",
+      "estimated_restore": "2026-12-01T23:30",
+      "on_time_probability": 0.261,
+      "basis_n": 138,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Ruşeţu - bl. A1+A2, G11, G8, CFR • Int Craiovei - bl. A5 • Bld Constructorilor - bl. A3, A4, G4, G7, G2, G3, 4(G5), G6, G12, G1, G10, F2, 10"
+    },
+    {
+      "sector": 6,
+      "pt_name": "2 Crivina",
+      "blocks": 33,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire din cauza CET GRIVIȚA",
+      "estimated_restore": "2026-12-01T23:30",
+      "on_time_probability": 0.302,
+      "basis_n": 116,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Lt. Gheorghe Saidac - bl. 24, 25, 35, 20, 26, 27, 34, 33, 36, 28, 23, 12 ICEM, 12A, 29, 30 • Str Nucşoara - bl. 31, 32, 38, 39, 40, 37 • Str Mehadiei - bl. 4 ICEM, 1 ICEM • Cal Crângaşi - bl. 13 ICEM, 11 ICEM, 10, 9 ICEM, 6-7 ICEM, 8 ICEM, 2 ICEM, 3 ICEM, 4A ICEM, 5 ICEM"
+    },
+    {
+      "sector": 6,
       "pt_name": "8 Crivina",
       "blocks": 29,
       "service": "Deficienta INC",
@@ -447,6 +471,18 @@
       "basis_n": 67,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Giuleşti - bl. Z1, Z2, Z3, OD4 • Str Prunaru - bl. 6, 7, 9, OD5,8"
+    },
+    {
+      "sector": 6,
+      "pt_name": "J Giulești",
+      "blocks": 15,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire din cauza CET GRIVIȚA",
+      "estimated_restore": "2026-12-01T23:30",
+      "on_time_probability": 0.444,
+      "basis_n": 99,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Ruşeţu - bl. G15, G14, G13 • Bld Constructorilor - bl. G19+20, H3, J3, G17+18, G16, J1, I, H1, H2, 31, 29, 21, 23, 27, 33"
     },
     {
       "sector": 6,
