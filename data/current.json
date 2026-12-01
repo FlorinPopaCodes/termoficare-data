@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-01T22:15:07",
+  "scraped_at": "2026-12-01T22:30:06",
   "status": "ok",
   "outages": [
     {
@@ -183,6 +183,18 @@
       "basis_n": 35,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Pâncota - bl.11 Nord, 12 Nord,13 Nord"
+    },
+    {
+      "sector": 2,
+      "pt_name": "3 Fundeni",
+      "blocks": 17,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsă parametri pentru livrare apă caldă de consum și încălzire furnizați de către CTE SUD",
+      "estimated_restore": "2026-12-01T23:30",
+      "on_time_probability": 0.413,
+      "basis_n": 138,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Maior Vasile Băcilă - bl.33, 33A, 34, 34A, 32, 32A, 31A • Str Pescarilor - bl.36, • Str Răscoala 1907 - bl.31 • Str Radovanu - bl.37, 38, 39, 41, 42, 43, 44, 45"
     },
     {
       "sector": 2,
