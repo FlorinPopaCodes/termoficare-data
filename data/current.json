@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-01T10:15:08",
+  "scraped_at": "2026-12-01T10:30:07",
   "status": "ok",
   "outages": [
     {
@@ -15,18 +15,6 @@
       "basis_n": 193,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Ion Câmpineanu - Bl. 3, 6, 4, 5, 6A"
-    },
-    {
-      "sector": 2,
-      "pt_name": "Galvani Tei",
-      "blocks": 9,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-01T23:30",
-      "on_time_probability": 0.379,
-      "basis_n": 195,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Johannes K. Kepler - bl.K/4/1; 2 • Bld Lacul Tei - bl.7, 8, 5, 6 • Str Păstorului - bl.4, 3, 4Bis"
     },
     {
       "sector": 2,
@@ -291,6 +279,18 @@
       "basis_n": 1032,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Sg. Gheorghe Tache - bl. 17 • Şos Olteniţei - bl. 1, 2, 3, 13, 14, 16, Parohie • Str Huşi - bl. PA1, PA2 • Str Dolhasca - Vila Serban"
+    },
+    {
+      "sector": 6,
+      "pt_name": "STUDENTI 2",
+      "blocks": 5,
+      "service": "Oprire ACC",
+      "cause": "Lucrari apa rece cd, executate de firma VLADOV",
+      "estimated_restore": "2026-12-01T15:00",
+      "on_time_probability": 0.366,
+      "basis_n": 2362,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Spl Independenţei - CAMIN P18, P19, P17, P16, P15"
     },
     {
       "sector": 6,
