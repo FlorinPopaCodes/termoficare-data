@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-01T11:45:08",
+  "scraped_at": "2026-12-01T12:45:07",
   "status": "ok",
   "outages": [
     {
@@ -20,7 +20,7 @@
       "sector": 2,
       "pt_name": "Opanez",
       "blocks": 22,
-      "service": "Deficienta ACC/INC",
+      "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
       "estimated_restore": "2026-12-01T23:30",
       "on_time_probability": 0.385,
@@ -54,6 +54,30 @@
     },
     {
       "sector": 2,
+      "pt_name": "1 Socului",
+      "blocks": 14,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
+      "estimated_restore": "2026-12-01T23:30",
+      "on_time_probability": 0.32,
+      "basis_n": 103,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Mozaicului - bl.B1, B2, B3 sc.A+B,C; B5, B4, B7, B8, B9 sc.A,B,C • Bld Chişinău - bl. B6 sc.A,B,C; A7, A7 bis, A8 • Str Cernăuţi - bl. A9 • Str Dimitrie Hârlescu - bl. A6"
+    },
+    {
+      "sector": 2,
+      "pt_name": "7 Muncii",
+      "blocks": 9,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
+      "estimated_restore": "2026-12-01T23:30",
+      "on_time_probability": 0.2,
+      "basis_n": 65,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Carei - bl. A18Bis • Bld Basarabia - bl. A16A, A17, A16, A18, A20, A20A, A19, A18A"
+    },
+    {
+      "sector": 2,
       "pt_name": "1 Carei",
       "blocks": 16,
       "service": "Deficienta INC",
@@ -66,6 +90,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "4 Socului",
+      "blocks": 11,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
+      "estimated_restore": "2026-12-01T23:30",
+      "on_time_probability": 0.391,
+      "basis_n": 87,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Chişinău - bl.M15, M13, M14.sc.1,2, M23 • Str Cernăuţi - bl.M12, M11Bis • Bld Basarabia - bl.M22, M21 • Str Pescăruşului - .bl.M16, M11, M20"
+    },
+    {
+      "sector": 2,
       "pt_name": "8 Pantelimon",
       "blocks": 12,
       "service": "Deficienta INC",
@@ -75,18 +111,6 @@
       "basis_n": 100,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Biserica Mărcuţa - bl.34, 35Bis • Şos Fundeni - bl.11C, 11B, 11D; 11 sc.A+B • Şos Pantelimon - bl.11, 9, 10, 10A, 9A, 11A"
-    },
-    {
-      "sector": 2,
-      "pt_name": "202 Mihai Bravu",
-      "blocks": 13,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
-      "estimated_restore": "2026-12-01T23:30",
-      "on_time_probability": 0.374,
-      "basis_n": 179,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Mieilor - bl. 223, 224 • Str Matei Voievod - bl. 231 • Şos Mihai Bravu - bl. 228, 220, 221, 229, 213, 222, 211, 212, 230 • Str Orzari - bl. 210"
     },
     {
       "sector": 2,
@@ -339,6 +363,18 @@
       "basis_n": 67,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Giuleşti - bl. Z1, Z2, Z3, OD4 • Str Prunaru - bl. 6, 7, 9, OD5,8"
+    },
+    {
+      "sector": 6,
+      "pt_name": "J Giulești",
+      "blocks": 15,
+      "service": "Deficienta ACC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum din cauza CET GRIVIȚA",
+      "estimated_restore": "2026-12-01T23:30",
+      "on_time_probability": 0.444,
+      "basis_n": 99,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Ruşeţu - bl. G15, G14, G13 • Bld Constructorilor - bl. G19+20, H3, J3, G17+18, G16, J1, I, H1, H2, 31, 29, 21, 23, 27, 33"
     },
     {
       "sector": 6,
