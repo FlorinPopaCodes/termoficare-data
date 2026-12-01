@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-01T17:30:08",
+  "scraped_at": "2026-12-01T19:00:08",
   "status": "ok",
   "outages": [
     {
@@ -219,6 +219,18 @@
       "basis_n": 48,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Sinaia - bl. 16 sc. A-B • Str Pâncota - bl.14, 16 sc. 3-4-5; 15"
+    },
+    {
+      "sector": 3,
+      "pt_name": "9 Catelu - Partial",
+      "blocks": 3,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
+      "estimated_restore": "2026-12-02T18:30",
+      "on_time_probability": 0.474,
+      "basis_n": 10449,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Gheorghe Petraşcu - bl.9A,A9B,B10"
     },
     {
       "sector": 3,
