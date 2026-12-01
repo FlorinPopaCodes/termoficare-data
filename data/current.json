@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-01T14:45:07",
+  "scraped_at": "2026-12-01T16:15:08",
   "status": "ok",
   "outages": [
     {
@@ -87,18 +87,6 @@
       "basis_n": 87,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Bld Chişinău - bl.M15, M13, M14.sc.1,2, M23 • Str Cernăuţi - bl.M12, M11Bis • Bld Basarabia - bl.M22, M21 • Str Pescăruşului - .bl.M16, M11, M20"
-    },
-    {
-      "sector": 2,
-      "pt_name": "8 Pantelimon",
-      "blocks": 12,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
-      "estimated_restore": "2026-12-01T23:30",
-      "on_time_probability": 0.32,
-      "basis_n": 100,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Biserica Mărcuţa - bl.34, 35Bis • Şos Fundeni - bl.11C, 11B, 11D; 11 sc.A+B • Şos Pantelimon - bl.11, 9, 10, 10A, 9A, 11A"
     },
     {
       "sector": 2,
@@ -299,9 +287,9 @@
       "service": "Oprire ACC",
       "cause": "Lucrari apa rece cd, executate de firma VLADOV",
       "estimated_restore": "2026-12-01T15:00",
-      "on_time_probability": 0.366,
-      "basis_n": 2362,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Spl Independenţei - CAMIN P18, P19, P17, P16, P15"
     },
     {
