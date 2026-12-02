@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-02T15:15:05",
+  "scraped_at": "2026-12-02T15:30:05",
   "status": "ok",
   "outages": [
     {
@@ -15,6 +15,18 @@
       "basis_n": 193,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Ion Câmpineanu - Bl. 3, 6, 4, 5, 6A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "7 Colentina",
+      "blocks": 7,
+      "service": "Deficienta INC",
+      "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
+      "estimated_restore": "2026-12-02T23:30",
+      "on_time_probability": 0.5,
+      "basis_n": 28,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Elena - bl.OD7C; OD7B • Str Litovoi Voievod - bl. OD7A • Şos Colentina - bl.3, 5S; 6; 58"
     },
     {
       "sector": 2,
@@ -39,18 +51,6 @@
       "basis_n": 50,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Doamna Ghica - bl.2, 3, 3A SC.A • Str Ion Berindei - bl.1 SC.A,B,C; 1 SC.D • Str Luntrei - bl.7, 8A, 8B, 10 • Str Lăptari Tei - bl..4; 3A SC.B • Str Ripiceni - bl.11, 12, 6, 9, 5"
-    },
-    {
-      "sector": 2,
-      "pt_name": "7 Doamna Ghica",
-      "blocks": 3,
-      "service": "Deficienta INC",
-      "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
-      "estimated_restore": "2026-12-02T23:30",
-      "on_time_probability": 0.229,
-      "basis_n": 48,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Sinaia - bl. 16 sc. A-B • Str Pâncota - bl.14, 16 sc. 3-4-5; 15"
     },
     {
       "sector": 2,
@@ -186,23 +186,11 @@
     },
     {
       "sector": 3,
-      "pt_name": "Ct Republicii",
-      "blocks": 4,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie Distrigaz ,lipsa alimentare cu gaze naturale la Centrala Termica",
-      "estimated_restore": "2026-12-02T18:00",
-      "on_time_probability": 0.474,
-      "basis_n": 10449,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Carol I - Bl. 23 • Str Jean Louis Calderon - Bl.1-5 Nr. 4-6 Bl 4; Nr. 6, Bl TA 1-3"
-    },
-    {
-      "sector": 3,
       "pt_name": "1 Călăraşi",
       "blocks": 8,
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum bl 68",
-      "estimated_restore": "2026-12-02T15:30",
+      "estimated_restore": "2026-12-02T17:30",
       "on_time_probability": 0.431,
       "basis_n": 65,
       "basis_bucket": "pt_cause_slip",
@@ -211,14 +199,14 @@
     {
       "sector": 3,
       "pt_name": "9 Catelu - Partial",
-      "blocks": 3,
+      "blocks": 1,
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-02T18:30",
+      "estimated_restore": "2026-12-02T20:30",
       "on_time_probability": 0.474,
       "basis_n": 10449,
       "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Gheorghe Petraşcu - bl.9A,A9B,B10"
+      "zone_raw": "• Str Gheorghe Petraşcu - bl.A9B,"
     },
     {
       "sector": 3,
@@ -395,9 +383,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie circuit primar",
       "estimated_restore": "2026-12-02T15:30",
-      "on_time_probability": 0.411,
-      "basis_n": 10901,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Drumul Taberei - bl. OS2, OS4, GIIB4/3, GIIB4/4, GIIB4/5, F3 • Str Braşov - bl. OD1, Z132A, Z132B • Ale Poiana Muntelui - bl.OD3 • Str Crinul de Pădure - bl. G5, G6, G7, F2"
     },
     {
@@ -407,9 +395,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie circuit primar",
       "estimated_restore": "2026-12-02T15:30",
-      "on_time_probability": 0.411,
-      "basis_n": 10901,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Braşov - bl.1S14, 2S14, 3S14, F1 • Bld Timişoara - bl. F7, C2, GIIC8/14 ,GIIC8/13 • Ale Sănduleşti - bl C1, E16, E15, E17, OD7"
     },
     {
