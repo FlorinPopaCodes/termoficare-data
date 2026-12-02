@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-02T16:45:08",
+  "scraped_at": "2026-12-02T17:30:08",
   "status": "ok",
   "outages": [
     {
@@ -15,6 +15,42 @@
       "basis_n": 193,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Ion Câmpineanu - Bl. 3, 6, 4, 5, 6A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Vila 71A",
+      "blocks": 0,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
+      "estimated_restore": "2026-12-02T23:30",
+      "on_time_probability": 0.429,
+      "basis_n": 21,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Lt. Victor Manu - vila 71"
+    },
+    {
+      "sector": 2,
+      "pt_name": "17 Pantelimon",
+      "blocks": 5,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie circuit primar",
+      "estimated_restore": "2026-12-02T23:30",
+      "on_time_probability": 0.681,
+      "basis_n": 91,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Hobiţa - bl.300, 301 • Str Fântânica - • Şos Pantelimon - bl.66, 70, 200-201-202"
+    },
+    {
+      "sector": 2,
+      "pt_name": "4' Pantelimon",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie circuit primar",
+      "estimated_restore": "2026-12-02T23:30",
+      "on_time_probability": 0.69,
+      "basis_n": 71,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Pantelimon - bl.69T"
     },
     {
       "sector": 2,
@@ -226,7 +262,7 @@
       "blocks": 8,
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum bl 68",
-      "estimated_restore": "2026-12-02T17:30",
+      "estimated_restore": "2026-12-02T18:30",
       "on_time_probability": 0.431,
       "basis_n": 65,
       "basis_bucket": "pt_cause_slip",
@@ -243,18 +279,6 @@
       "basis_n": 10449,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Gheorghe Petraşcu - bl.A9B,"
-    },
-    {
-      "sector": 3,
-      "pt_name": "3 Labirint",
-      "blocks": 7,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare apă caldă de consum și încălzire furnizați de către CTE SUD.",
-      "estimated_restore": "2026-12-02T23:30",
-      "on_time_probability": 0.5,
-      "basis_n": 20,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Matei Basarab - bl. 119bis, L121, L118A, L116A • Str Labirint - bl. L117, L119, L117bis"
     },
     {
       "sector": 3,
@@ -404,8 +428,8 @@
       "sector": 5,
       "pt_name": "1 Salaj",
       "blocks": 25,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-02T23:00",
       "on_time_probability": 0.409,
       "basis_n": 22,
