@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-02T20:30:07",
+  "scraped_at": "2026-12-02T20:45:08",
   "status": "ok",
   "outages": [
     {
@@ -718,10 +718,10 @@
       "blocks": 1,
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-02T20:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-02T22:30",
+      "on_time_probability": 0.474,
+      "basis_n": 10449,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Gheorghe Petraşcu - bl.A9B,"
     },
     {
