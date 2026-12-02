@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-02T16:00:08",
+  "scraped_at": "2026-12-02T16:15:07",
   "status": "ok",
   "outages": [
     {
@@ -75,18 +75,6 @@
       "basis_n": 83,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Şos Ştefan cel Mare - bl. 30A, 30B, 27A, 27, 26A, 26, 24A, 24B, 26 • Str Vasile Lascăr - bl. 31A, 31B; imobil 203 • Str Tunari - bl. 24C, 24D • Str Serg. Năstase Pamfil - bl. 29, 32; imobil 38 • Str Ghiocei - bl. 30C"
-    },
-    {
-      "sector": 2,
-      "pt_name": "Vila 71A",
-      "blocks": 0,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie retea primara",
-      "estimated_restore": "2026-12-02T23:00",
-      "on_time_probability": 0.567,
-      "basis_n": 60,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Lt. Victor Manu - vila 71"
     },
     {
       "sector": 2,
