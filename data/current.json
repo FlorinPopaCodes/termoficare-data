@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-02T19:15:07",
+  "scraped_at": "2026-12-02T19:45:08",
   "status": "ok",
   "outages": [
     {
@@ -296,7 +296,7 @@
       "sector": 4,
       "pt_name": "1 Vacaresti",
       "blocks": 15,
-      "service": "Deficienta INC",
+      "service": "Deficienta ACC/INC",
       "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
       "estimated_restore": "2026-12-02T23:00",
       "on_time_probability": 0.36,
