@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-02T12:00:08",
+  "scraped_at": "2026-12-02T12:15:07",
   "status": "ok",
   "outages": [
     {
@@ -63,18 +63,6 @@
       "basis_n": 60,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Lt. Victor Manu - vila 71"
-    },
-    {
-      "sector": 2,
-      "pt_name": "24 Delfinului",
-      "blocks": 23,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
-      "estimated_restore": "2026-12-02T23:30",
-      "on_time_probability": 0.563,
-      "basis_n": 64,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Delfinului - bl.D30, D21, D16, D20, D18, D19, D11, D17 • Ale Dobrina - bl. D10, D12 • Str Ciocârliei - bl.D25, D27, D26, D28, D13, D29, D15, D8, D14, D9, D24 • Şos Fundeni - bl.D22, D23"
     },
     {
       "sector": 2,
@@ -198,30 +186,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "5 Socului",
-      "blocks": 8,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
-      "estimated_restore": "2026-12-02T23:30",
-      "on_time_probability": 0.735,
-      "basis_n": 34,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Chişinău - bl.A1, A5, A5Bis, A3Bis, A4, A2, A3 • Str Dimitrie Hârlescu - bl.A5A"
-    },
-    {
-      "sector": 2,
-      "pt_name": "8 Muncii",
-      "blocks": 4,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
-      "estimated_restore": "2026-12-02T23:30",
-      "on_time_probability": 0.369,
-      "basis_n": 65,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Carei - bl. MR7 • Bld Basarabia - bl.MR3, MR2, MR1"
-    },
-    {
-      "sector": 2,
       "pt_name": "13 Pantelimon",
       "blocks": 3,
       "service": "Deficienta INC",
@@ -231,18 +195,6 @@
       "basis_n": 36,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Şos Pantelimon - bl.41, 46, 47"
-    },
-    {
-      "sector": 2,
-      "pt_name": "D11 Mihai Bravu",
-      "blocks": 5,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
-      "estimated_restore": "2026-12-02T23:30",
-      "on_time_probability": 0.276,
-      "basis_n": 29,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Şos Mihai Bravu - bl.E1, D11, D10, imob.Nr.121A • Str Vatra Luminoasă - BL. D7"
     },
     {
       "sector": 2,
