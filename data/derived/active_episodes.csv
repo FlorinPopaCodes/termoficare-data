@@ -1,47 +1,55 @@
 episode_id,sector,pt_name,utility,slip_count
 26efeb1d47a0,1,Ct Luterana,ACC,9
-405c50baa3c8,2,7 Colentina,INC,5
-a0f533aa65e7,2,17-18 Petricani,INC,3
-1e4c9196d69b,4,17 Dolhasca,INC,2
-e5eed24937fb,4,3 Zona II,INC,2
-48393b157061,4,4 Nitu Vasile,INC,2
-b291e344ea39,4,2 Zona I,INC,2
-9f524ed1a43c,4,5 Zona I,INC,2
-2d79907206f9,6,1 Giulești,INC,3
-38437ff0192e,6,10 Giulești,INC,3
-d7b7155a87d7,6,4 Crivina,INC,3
-6201f8b8d8bb,6,7 Giulești,INC,3
-8f039e2d577e,6,8 Crivina,INC,3
-faaa05c6a93c,6,B Giulești,INC,3
-642e7b64110f,2,7 Colentina,ACC,3
-a60064201529,2,7 Doamna Ghica,ACC,3
-ba1cc7d6e995,2,7 Doamna Ghica,INC,3
-1564e381c1ab,2,1 Teiul Doamnei,ACC,3
-ff843fa9a57a,2,1 Teiul Doamnei,INC,3
-219ea4a1e82a,2,8 Doamna Ghica,INC,2
-84fbc4446876,2,8 Doamna Ghica,ACC,2
-7a056c6527db,6,B Giulești,ACC,1
-ec395faaf26a,3,MY,INC,1
-f8f9a8691e49,6,1 Giulești,ACC,1
-d455e886d589,3,1 Labirint,ACC,1
-81f730aeb546,3,1 Labirint,INC,1
-f23f3a8fcaf7,2,C16 Mihai Bravu,INC,2
-02bf13c05d9f,6,ARTIM SOCOM,INC,1
-8e89396a8f22,2,2 Teiul Doamnei,ACC,1
-4c4b1dc9140f,2,2 Teiul Doamnei,INC,1
-f59f2825760b,6,10 Giulești,ACC,1
-af89fef80870,6,7 Giulești,ACC,1
-cda6ecc8f887,2,1 Carei,INC,0
-e484ea84d829,2,17-18 Petricani,ACC,0
-63eb08cd6efb,2,2 Voiniceni,INC,0
-dfc16024edec,2,7 Muncii,INC,0
-f73c3d0c0ffc,2,202 Mihai Bravu,INC,0
-21f198efbd89,2,U1 Avrig,ACC,0
-88cef0c7cf25,2,U1 Avrig,INC,0
-ed8c3ea4f701,2,U2 Avrig,ACC,0
-2200f08bc344,2,U2 Avrig,INC,0
-8817bd09962a,6,Prunaru,ACC,1
-da3c74bd9c69,6,Prunaru,INC,1
-59c32893bacb,4,1 Bis Zona I,INC,1
-7f1486972403,2,3 Petricani,INC,0
-e30b018feef4,3,10 C5/2,INC,0
+405c50baa3c8,2,7 Colentina,INC,7
+a0f533aa65e7,2,17-18 Petricani,INC,5
+1e4c9196d69b,4,17 Dolhasca,INC,3
+e5eed24937fb,4,3 Zona II,INC,3
+48393b157061,4,4 Nitu Vasile,INC,3
+b291e344ea39,4,2 Zona I,INC,3
+9f524ed1a43c,4,5 Zona I,INC,3
+38437ff0192e,6,10 Giulești,INC,5
+d7b7155a87d7,6,4 Crivina,INC,5
+8f039e2d577e,6,8 Crivina,INC,5
+faaa05c6a93c,6,B Giulești,INC,5
+a60064201529,2,7 Doamna Ghica,ACC,5
+ba1cc7d6e995,2,7 Doamna Ghica,INC,5
+1564e381c1ab,2,1 Teiul Doamnei,ACC,5
+ff843fa9a57a,2,1 Teiul Doamnei,INC,5
+219ea4a1e82a,2,8 Doamna Ghica,INC,4
+84fbc4446876,2,8 Doamna Ghica,ACC,4
+ec395faaf26a,3,MY,INC,4
+d455e886d589,3,1 Labirint,ACC,3
+81f730aeb546,3,1 Labirint,INC,3
+02bf13c05d9f,6,ARTIM SOCOM,INC,3
+8e89396a8f22,2,2 Teiul Doamnei,ACC,3
+4c4b1dc9140f,2,2 Teiul Doamnei,INC,3
+e484ea84d829,2,17-18 Petricani,ACC,2
+da3c74bd9c69,6,Prunaru,INC,3
+59c32893bacb,4,1 Bis Zona I,INC,2
+7f1486972403,2,3 Petricani,INC,2
+208c0101e056,2,1 Carei,INC,1
+86be3d319b41,2,24 Delfinului,INC,1
+51d992d5d32b,3,3 Labirint,ACC,1
+d054adb0d3d9,3,3 Labirint,INC,1
+396e5fab0133,3,4 Labirint,ACC,1
+bb98db1bc374,3,4 Labirint,INC,1
+96a93c664f8c,2,7 Colentina,ACC,1
+dabf3a75379a,2,1 Socului,INC,1
+dead0a62de98,2,4 Socului,INC,1
+8d99d6251745,2,7 Muncii,INC,1
+9f38f71d67c8,6,2 Crivina,INC,1
+4e2d7002b833,6,G3 Giulești,INC,1
+8df27a7558be,6,J Giulești,INC,1
+898385b8b829,2,19 Pantelimon,INC,1
+c2de77a66ccd,2,2 Voiniceni,INC,1
+341c23d7ccba,2,20 Pantelimon,INC,1
+d2d25c10b0de,2,3 Petricani,ACC,1
+fabab06e8191,2,5 Socului,INC,1
+7a1fff19fbe5,2,D11 Mihai Bravu,INC,1
+218cf34794b0,3,9 Catelu - Partial,INC,0
+a05fb460165c,5,1 Salaj,ACC,0
+6da400821c40,5,1 Salaj,INC,0
+631d7bb65297,2,3 Fundeni,ACC,1
+9eea61ddaf01,2,3 Fundeni,INC,1
+4fbe15422f8c,3,1L. Patrascanu,INC,0
+58ff22744bda,3,16 C5/2,INC,0
