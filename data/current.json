@@ -1,9 +1,81 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-02T09:00:08",
+  "scraped_at": "2026-12-02T09:15:09",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "6-1 Mai",
+      "blocks": 17,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-02T15:30",
+      "on_time_probability": 0.458,
+      "basis_n": 24,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Turda - bl. 39, 37, 34, 35, 36, 38 • Str Gala Galaction - imob.Nr.89, 90, 88 • Str Abrud - bl. 12C • Bld Ion Mihalache - bl. 12A, 13A, 14, 11 • Str Ing. Zablovschi - bl. 12B, 13B, imob.Nr.6A"
+    },
+    {
+      "sector": 1,
+      "pt_name": "Nicolae Racotă",
+      "blocks": 21,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-02T15:30",
+      "on_time_probability": 0.259,
+      "basis_n": 27,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Medelnicerului - imob.Nr. 2, 6,10 • Str Niculae Racotă - bl. 67, 69, 76A, 80, 65, 16-18, 12-14 • Str Paharnicului - bl. 43 • Str Clucerului - imob.Nr. 49, 62-66 • Bld Ion Mihalache - bl. 85, 84 • Str Radu Boiangiu - bl. 38, 39, 42A, 39A, 60 • Bld I. V. Miciurin - bl.80A"
+    },
+    {
+      "sector": 1,
+      "pt_name": "Miciurin",
+      "blocks": 7,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-02T15:30",
+      "on_time_probability": 0.348,
+      "basis_n": 23,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Mareşal Alexandru Averescu - bl. 1, 2, 3, 4, 5, 6, 7"
+    },
+    {
+      "sector": 1,
+      "pt_name": "2-1 Mai",
+      "blocks": 9,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-02T15:30",
+      "on_time_probability": 0.348,
+      "basis_n": 23,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Turda - bl.10A3 • Bld Ion Mihalache - bl.10A1,10A2,10,9,6,8 • Str Sfânta Maria - bl.10A4,9A"
+    },
+    {
+      "sector": 1,
+      "pt_name": "2 Turda",
+      "blocks": 6,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-02T15:30",
+      "on_time_probability": 0.269,
+      "basis_n": 1693,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Turda - bl. 33, 31, 32, 30A, 30B • Str Iordache Golescu - bl. 29"
+    },
+    {
+      "sector": 1,
+      "pt_name": "1 Turda",
+      "blocks": 9,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-02T15:30",
+      "on_time_probability": 0.269,
+      "basis_n": 1693,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Turda - bl. 1, 2, 3, 4, 5, 6 • Str Cluj - bl. 9, 8B, imob.Nr.77-79"
+    },
     {
       "sector": 1,
       "pt_name": "Ct Luterana",
