@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-02T22:30:08",
+  "scraped_at": "2026-12-02T22:45:08",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "N Chibrit",
+      "blocks": 7,
+      "service": "Oprire INC",
+      "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la punctul termic -",
+      "estimated_restore": "2026-12-03T01:00",
+      "on_time_probability": 0.426,
+      "basis_n": 54,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Cal Griviţei - bl. M, N, P, R, S • Str Bucegi - imob. Nr.54, 52"
+    },
     {
       "sector": 1,
       "pt_name": "Ct Luterana",
@@ -255,18 +267,6 @@
       "basis_n": 70,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Cristea Mateescu - bl.T4A, T6A, T4B • Str Petre Antonescu - bl.T3A, T3B, T3C • Str Grigore Ionescu - bl.T8A, T7A , T7B, T7C, T6B • Str Brebu - bl.T9B, T9A, T10, T11, T5 • Str Oteşani - bl.T1, T2, T8B"
-    },
-    {
-      "sector": 2,
-      "pt_name": "3 Stefan cel Mare",
-      "blocks": 18,
-      "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-02T23:30",
-      "on_time_probability": 0.457,
-      "basis_n": 2749,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Şos Ştefan cel Mare - bl. 30A, 30B, 27A, 27, 26A, 26, 24A, 24B, 26 • Str Vasile Lascăr - bl. 31A, 31B; imobil 203 • Str Tunari - bl. 24C, 24D • Str Serg. Năstase Pamfil - bl. 29, 32; imobil 38 • Str Ghiocei - bl. 30C"
     },
     {
       "sector": 2,
@@ -1071,6 +1071,18 @@
       "basis_n": 155,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Apeductului - bl. C4A • Ale Arheologilor - bl. C5, C6, C7, C9 • Şos Virtuţii - bl. R2, R3, R4 • Str Veteranilor - bl. C4B, C4C, C8 • Bld Uverturii - bl. C1, C2, C3, R1, R2A, • Str Dealul Ţugulea - bl. 16"
+    },
+    {
+      "sector": 6,
+      "pt_name": "MILITARI - 8 Placare",
+      "blocks": 17,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-02T23:30",
+      "on_time_probability": 0.301,
+      "basis_n": 176,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Liniei - bl. 6C • Str Azurului - bl. 114A, 118A • Str Răsăritului - bl. 1, 4C, 5C, 7C, 116, 117, 118 • Str Velei - bl. 2, 3 • Str George Calboreanu - bl. 115, 119, 120, 122"
     },
     {
       "sector": 6,
