@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-02T20:15:08",
+  "scraped_at": "2026-12-02T20:30:07",
   "status": "ok",
   "outages": [
     {
@@ -30,18 +30,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "Vila 71A",
-      "blocks": 0,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
-      "estimated_restore": "2026-12-02T23:30",
-      "on_time_probability": 0.429,
-      "basis_n": 21,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Lt. Victor Manu - vila 71"
-    },
-    {
-      "sector": 2,
       "pt_name": "17 Pantelimon",
       "blocks": 5,
       "service": "Oprire ACC/INC",
@@ -66,18 +54,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "ICB",
-      "blocks": 2,
-      "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-02T23:30",
-      "on_time_probability": 0.457,
-      "basis_n": 2749,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Lacul Tei -"
-    },
-    {
-      "sector": 2,
       "pt_name": "1 Cheile Zanoagei",
       "blocks": 19,
       "service": "Deficienta INC",
@@ -99,6 +75,30 @@
       "basis_n": 2749,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Şos Ştefan cel Mare - bl. 30A, 30B, 27A, 27, 26A, 26, 24A, 24B, 26 • Str Vasile Lascăr - bl. 31A, 31B; imobil 203 • Str Tunari - bl. 24C, 24D • Str Serg. Năstase Pamfil - bl. 29, 32; imobil 38 • Str Ghiocei - bl. 30C"
+    },
+    {
+      "sector": 2,
+      "pt_name": "ICB",
+      "blocks": 2,
+      "service": "Deficienta ACC/INC",
+      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-02T23:30",
+      "on_time_probability": 0.457,
+      "basis_n": 2749,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Bld Lacul Tei -"
+    },
+    {
+      "sector": 2,
+      "pt_name": "ALMO",
+      "blocks": 5,
+      "service": "Deficienta ACC/INC",
+      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-02T23:30",
+      "on_time_probability": 0.417,
+      "basis_n": 36,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Câmpul Moşilor - bl.ALMO4; ALMO5 • Şos Mihai Bravu - bl.ALMO2; ALMO3 • Şos Colentina - bl.ALMO 1"
     },
     {
       "sector": 2,
@@ -138,15 +138,15 @@
     },
     {
       "sector": 2,
-      "pt_name": "3 Petricani",
-      "blocks": 12,
+      "pt_name": "6 Mosilor",
+      "blocks": 8,
       "service": "Deficienta INC",
       "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
       "estimated_restore": "2026-12-02T23:30",
-      "on_time_probability": 0.3,
-      "basis_n": 50,
+      "on_time_probability": 0.368,
+      "basis_n": 87,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Doamna Ghica - bl.2, 3, 3A SC.A • Str Ion Berindei - bl.1 SC.A,B,C; 1 SC.D • Str Luntrei - bl.7, 8A, 8B, 10 • Str Lăptari Tei - bl..4; 3A SC.B • Str Ripiceni - bl.11, 12, 6, 9, 5"
+      "zone_raw": "• Str Cercului - bl.5-7 • Cal Moşilor - bl. 9, 3, 1Bis, 1 ( nr. 145 ), 11, 11B, 15; 1 ( nr. 189)"
     },
     {
       "sector": 2,
@@ -183,18 +183,6 @@
       "basis_n": 54,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Amiral Ioan Murgescu - bl.401 • Şos Pantelimon - bl.404-405, 400, 402A, 403A, 402, 403 • Str Baicului - bl.401A"
-    },
-    {
-      "sector": 2,
-      "pt_name": "7 Muncii",
-      "blocks": 9,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
-      "estimated_restore": "2026-12-02T23:30",
-      "on_time_probability": 0.516,
-      "basis_n": 31,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Carei - bl. A18Bis • Bld Basarabia - bl. A16A, A17, A16, A18, A20, A20A, A19, A18A"
     },
     {
       "sector": 2,
@@ -243,6 +231,30 @@
       "basis_n": 64,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Slt. Gheorghe Stănescu - bl.219, 213, 212 • Str Slt. Dima Cristescu - bl.216, 215, 218, 217, 222, 221, 220, 214 • Şos Iancului - bl.104, 105A • Şos Pantelimon - bl.211, 209A, 210, 209, 210A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Bl.100",
+      "blocks": 1,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
+      "estimated_restore": "2026-12-02T23:30",
+      "on_time_probability": 0.439,
+      "basis_n": 41,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Pantelimon - bl. 100"
+    },
+    {
+      "sector": 2,
+      "pt_name": "3 Petricani",
+      "blocks": 12,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsă parametrii pentru livrare apă caldă de consum și încălzire furnizați de către CTE SUD",
+      "estimated_restore": "2026-12-02T23:30",
+      "on_time_probability": 0.3,
+      "basis_n": 50,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Doamna Ghica - bl.2, 3, 3A SC.A • Str Ion Berindei - bl.1 SC.A,B,C; 1 SC.D • Str Luntrei - bl.7, 8A, 8B, 10 • Str Lăptari Tei - bl..4; 3A SC.B • Str Ripiceni - bl.11, 12, 6, 9, 5"
     },
     {
       "sector": 2,
@@ -707,9 +719,9 @@
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
       "estimated_restore": "2026-12-02T20:30",
-      "on_time_probability": 0.474,
-      "basis_n": 10449,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Gheorghe Petraşcu - bl.A9B,"
     },
     {
@@ -851,9 +863,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie circuit primar",
       "estimated_restore": "2026-12-02T20:30",
-      "on_time_probability": 0.411,
-      "basis_n": 10901,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Drumul Taberei - bl. OS2, OS4, GIIB4/3, GIIB4/4, GIIB4/5, F3 • Str Braşov - bl. OD1, Z132A, Z132B • Ale Poiana Muntelui - bl.OD3 • Str Crinul de Pădure - bl. G5, G6, G7, F2"
     },
     {
@@ -863,9 +875,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie circuit primar",
       "estimated_restore": "2026-12-02T20:30",
-      "on_time_probability": 0.411,
-      "basis_n": 10901,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Braşov - bl.1S14, 2S14, 3S14, F1 • Bld Timişoara - bl. F7, C2, GIIC8/14 ,GIIC8/13 • Ale Sănduleşti - bl C1, E16, E15, E17, OD7"
     },
     {
