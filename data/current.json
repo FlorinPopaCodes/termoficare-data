@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-02T13:45:11",
+  "scraped_at": "2026-12-02T14:45:08",
   "status": "ok",
   "outages": [
     {
@@ -75,18 +75,6 @@
       "basis_n": 3560,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Bodeşti - bl. K8"
-    },
-    {
-      "sector": 2,
-      "pt_name": "1 Carei",
-      "blocks": 16,
-      "service": "Oprire ACC",
-      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de apa calda de consum",
-      "estimated_restore": "2026-12-02T14:30",
-      "on_time_probability": 0.333,
-      "basis_n": 36,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Carei - bl. A11, B30, A12, B32, B31 • Bld Chişinău - bl. A12Bis, A14, A13 • Str Cernăuţi - bl. A15, A15Bis, D8 • Bld Basarabia - bl. M28, M29A, M29, M27A, M27"
     },
     {
       "sector": 2,
@@ -222,6 +210,18 @@
     },
     {
       "sector": 3,
+      "pt_name": "Ct Republicii",
+      "blocks": 4,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie Distrigaz ,lipsa alimentare cu gaze naturale la Centrala Termica",
+      "estimated_restore": "2026-12-02T18:00",
+      "on_time_probability": 0.474,
+      "basis_n": 10449,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Bld Carol I - Bl. 23 • Str Jean Louis Calderon - Bl.1-5 Nr. 4-6 Bl 4; Nr. 6, Bl TA 1-3"
+    },
+    {
+      "sector": 3,
       "pt_name": "1 Călăraşi",
       "blocks": 8,
       "service": "Oprire ACC",
@@ -308,9 +308,9 @@
       "sector": 4,
       "pt_name": "Plugarilor",
       "blocks": 12,
-      "service": "Deficienta ACC/INC",
+      "service": "Deficienta INC",
       "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-02T14:00",
+      "estimated_restore": "2026-12-02T18:00",
       "on_time_probability": 0.36,
       "basis_n": 617,
       "basis_bucket": "sector_cause_slip",
@@ -320,9 +320,9 @@
       "sector": 4,
       "pt_name": "1 Vacaresti",
       "blocks": 15,
-      "service": "Deficienta ACC/INC",
+      "service": "Deficienta INC",
       "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-02T14:00",
+      "estimated_restore": "2026-12-02T18:00",
       "on_time_probability": 0.36,
       "basis_n": 617,
       "basis_bucket": "sector_cause_slip",
@@ -332,9 +332,9 @@
       "sector": 4,
       "pt_name": "4 Tineretului",
       "blocks": 23,
-      "service": "Deficienta ACC/INC",
+      "service": "Deficienta INC",
       "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-02T14:00",
+      "estimated_restore": "2026-12-02T18:00",
       "on_time_probability": 0.36,
       "basis_n": 617,
       "basis_bucket": "sector_cause_slip",
@@ -344,9 +344,9 @@
       "sector": 4,
       "pt_name": "2 Vacaresti",
       "blocks": 21,
-      "service": "Deficienta ACC/INC",
+      "service": "Deficienta INC",
       "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-02T14:00",
+      "estimated_restore": "2026-12-02T18:00",
       "on_time_probability": 0.36,
       "basis_n": 617,
       "basis_bucket": "sector_cause_slip",
@@ -459,18 +459,6 @@
       "basis_n": 10901,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Braşov - bl.1S14, 2S14, 3S14, F1 • Bld Timişoara - bl. F7, C2, GIIC8/14 ,GIIC8/13 • Ale Sănduleşti - bl C1, E16, E15, E17, OD7"
-    },
-    {
-      "sector": 6,
-      "pt_name": "2 Virtuții - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum (Bd.Uverturii)",
-      "estimated_restore": "2026-12-02T14:30",
-      "on_time_probability": 0.411,
-      "basis_n": 10901,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Uverturii - bl. B2"
     },
     {
       "sector": 6,
