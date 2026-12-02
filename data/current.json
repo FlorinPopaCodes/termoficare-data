@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-02T18:30:08",
+  "scraped_at": "2026-12-02T19:15:07",
   "status": "ok",
   "outages": [
     {
@@ -298,10 +298,10 @@
       "blocks": 15,
       "service": "Deficienta INC",
       "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-02T18:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-02T23:00",
+      "on_time_probability": 0.36,
+      "basis_n": 617,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Stamate Costache - 3C, 3E • Str Pridvorului - bl. 1A, 4, 5, 6 • Cal Văcăreşti - bl. 1B, 1C, 1D, 1E, 2A, 2B, 2C, 3A, 3B"
     },
     {
