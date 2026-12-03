@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T17:30:06",
+  "scraped_at": "2026-12-03T17:45:07",
   "status": "ok",
   "outages": [
     {
@@ -63,6 +63,18 @@
       "basis_n": 1699,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Bld Ion Mihalache - bl. 138, 140, 142"
+    },
+    {
+      "sector": 1,
+      "pt_name": "8-1 Mai",
+      "blocks": 11,
+      "service": "Deficienta INC",
+      "cause": "Manevre de echilibrare hidraulică a rețelei primare",
+      "estimated_restore": "2026-12-03T21:00",
+      "on_time_probability": 0.391,
+      "basis_n": 23,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Barbu Delavrancea - bl. 33D, 33C • Bld Banul Manta - imob.Nr.79 • Bld Ion Mihalache - bl. 35, 33A, 33B, 35A, 101, imob.Nr.54A, 54B, 54"
     },
     {
       "sector": 1,
@@ -214,10 +226,10 @@
       "blocks": 5,
       "service": "Oprire ACC",
       "cause": "Remediere avarie în punctul termic pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-03T17:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-03T19:30",
+      "on_time_probability": 0.48,
+      "basis_n": 75,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Şos Mihai Bravu - bl. C16, C17, C18, C, C19 • Str Avrig - bl. E2"
     },
     {
@@ -339,18 +351,6 @@
       "basis_n": 0,
       "basis_bucket": "overdue",
       "zone_raw": "• Str Râmnicu Vâlcea - bl. 22B, 22C"
-    },
-    {
-      "sector": 3,
-      "pt_name": "4 Theodor Speranţia",
-      "blocks": 32,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie rețea primara",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.432,
-      "basis_n": 1470,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Voroneţ - bl. A15+A15bis, A22, D8, D7, D6, D5A, D4, D5, D2, D3, D1 • Str Meşterul Manole - bl. D17, D10, D9, D11, D15 • Str Negoiu - bl. D18, D16, D14, D12 • Str Ion Păunescu-Paltin - bl. D13 • Str Dristorului - bl. A21, B14, A23, B13, A20, B7, B14, B20 • Int Arenei - bl. B2, B3"
     },
     {
       "sector": 3,
