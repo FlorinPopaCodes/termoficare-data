@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T19:00:08",
+  "scraped_at": "2026-12-03T19:15:08",
   "status": "ok",
   "outages": [
     {
@@ -267,18 +267,6 @@
       "basis_n": 2753,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Petre Antonescu - Bl. OD51 • Str Ion Berindei - bl.60, 3; OD18; OD21B, OD21A, OD17,OD16 ;OD21C, 20; • Şos Colentina - bl.59, OD44, OD18, R12, OD46, R14, R11, R13, OD45, 83"
-    },
-    {
-      "sector": 2,
-      "pt_name": "Ziduri Mosi",
-      "blocks": 7,
-      "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.314,
-      "basis_n": 35,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Câmpul Moşilor - bl. 2; 1 • Şos Colentina - bl. 4A; 3; 4; 5 • Str Ziduri Moşi - bl. 6"
     },
     {
       "sector": 2,
