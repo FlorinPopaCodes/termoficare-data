@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T15:30:08",
+  "scraped_at": "2026-12-03T15:45:08",
   "status": "ok",
   "outages": [
     {
@@ -198,6 +198,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "Mecanica Fina",
+      "blocks": 9,
+      "service": "Oprire ACC/INC",
+      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
+      "estimated_restore": "2026-12-03T19:30",
+      "on_time_probability": 0.515,
+      "basis_n": 97,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Popa Lazăr - bl. Aversa • Şos Pantelimon - bl. P2, 5D, 5C, 5A, 5B, • Bld Ferdinand I - bl. E1- E4, G1- G3, imob.Nr.125"
+    },
+    {
+      "sector": 2,
       "pt_name": "3 Petricani",
       "blocks": 12,
       "service": "Deficienta INC",
@@ -231,30 +243,6 @@
       "basis_n": 65,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Carei - bl. MR7 • Bld Basarabia - bl.MR3, MR2, MR1"
-    },
-    {
-      "sector": 2,
-      "pt_name": "Ziduri Mosi",
-      "blocks": 7,
-      "service": "Oprire ACC/INC",
-      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de incalzire",
-      "estimated_restore": "2026-12-03T15:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Ale Câmpul Moşilor - bl. 2; 1 • Şos Colentina - bl. 4A; 3; 4; 5 • Str Ziduri Moşi - bl. 6"
-    },
-    {
-      "sector": 2,
-      "pt_name": "ALMO",
-      "blocks": 5,
-      "service": "Oprire INC",
-      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit incalzire",
-      "estimated_restore": "2026-12-03T15:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Ale Câmpul Moşilor - bl.ALMO4; ALMO5 • Şos Mihai Bravu - bl.ALMO2; ALMO3 • Şos Colentina - bl.ALMO 1"
     },
     {
       "sector": 2,
@@ -975,30 +963,6 @@
       "basis_n": 892,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Pricopan - 51 • Şos Sălaj - 50A,122B, • Str Dunavăţ - 57,58,59,60,61A,65,60A,61 • Str Teliţa - 52A,56,66A,120,121,116,122A,119C • Cal Ferentari - 117,119A,70A+B,119B,119D,117A"
-    },
-    {
-      "sector": 5,
-      "pt_name": "Palatul Parlamentului",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie racord primar",
-      "estimated_restore": "2026-12-03T23:00",
-      "on_time_probability": 0.481,
-      "basis_n": 52,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Izvor - Nr. 2-4 - instituţie"
-    },
-    {
-      "sector": 5,
-      "pt_name": "Garajul Parlamentului",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie racord primar",
-      "estimated_restore": "2026-12-03T23:00",
-      "on_time_probability": 0.511,
-      "basis_n": 47,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Izvor - Nr. 2-4 - instituţie"
     },
     {
       "sector": 5,
