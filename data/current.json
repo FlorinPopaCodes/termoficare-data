@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T20:15:07",
+  "scraped_at": "2026-12-03T20:30:08",
   "status": "ok",
   "outages": [
     {
@@ -154,7 +154,7 @@
       "blocks": 9,
       "service": "Oprire ACC/INC",
       "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
-      "estimated_restore": "2026-12-22T22:00",
+      "estimated_restore": "2026-12-03T22:00",
       "on_time_probability": 0.515,
       "basis_n": 97,
       "basis_bucket": "pt_cause_slip",
@@ -423,18 +423,6 @@
       "basis_n": 3159,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Brăiliţa - bl. D9B, D9A"
-    },
-    {
-      "sector": 4,
-      "pt_name": "6 Zona II",
-      "blocks": 5,
-      "service": "Oprire ACC/INC",
-      "cause": "Lucrari POIM-Reabilitarea sistemului de termoficare",
-      "estimated_restore": "2026-12-03T23:00",
-      "on_time_probability": 0.392,
-      "basis_n": 1635,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Râul Mara - bl. M4, M5, Vila Antonescu • Bld Constantin Brâncoveanu - bl. M6 • Str Cimpoierilor - Sc British College,Vila Raduica"
     },
     {
       "sector": 4,
