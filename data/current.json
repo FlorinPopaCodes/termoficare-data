@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T19:45:07",
+  "scraped_at": "2026-12-03T20:00:07",
   "status": "ok",
   "outages": [
     {
@@ -142,10 +142,10 @@
       "blocks": 9,
       "service": "Oprire ACC/INC",
       "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
-      "estimated_restore": "2026-12-03T19:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-22T22:00",
+      "on_time_probability": 0.515,
+      "basis_n": 97,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Popa Lazăr - bl. Aversa • Şos Pantelimon - bl. P2, 5D, 5C, 5A, 5B, • Bld Ferdinand I - bl. E1- E4, G1- G3, imob.Nr.125"
     },
     {
@@ -198,6 +198,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "Barbu Vacarescu",
+      "blocks": 6,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-03T23:30",
+      "on_time_probability": 0.391,
+      "basis_n": 23,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Dinu Vintilă - bl.3, 4, 5 • Str Barbu Văcărescu - bl.1,2; 7"
+    },
+    {
+      "sector": 2,
       "pt_name": "ALMO",
       "blocks": 5,
       "service": "Deficienta INC",
@@ -207,18 +219,6 @@
       "basis_n": 1660,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Câmpul Moşilor - bl.ALMO4; ALMO5 • Şos Mihai Bravu - bl.ALMO2; ALMO3 • Şos Colentina - bl.ALMO 1"
-    },
-    {
-      "sector": 2,
-      "pt_name": "5 Colentina",
-      "blocks": 18,
-      "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.457,
-      "basis_n": 2753,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Petre Antonescu - Bl. OD51 • Str Ion Berindei - bl.60, 3; OD18; OD21B, OD21A, OD17,OD16 ;OD21C, 20; • Şos Colentina - bl.59, OD44, OD18, R12, OD46, R14, R11, R13, OD45, 83"
     },
     {
       "sector": 2,
@@ -411,30 +411,6 @@
       "basis_n": 3159,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Brăiliţa - bl. D9B, D9A"
-    },
-    {
-      "sector": 3,
-      "pt_name": "1 Labirint",
-      "blocks": 5,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare apă caldă de consum și încălzire furnizați de către CTE SUD.",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.209,
-      "basis_n": 43,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Matei Basarab - bl. L111A, L109, L108, L109bis, L110"
-    },
-    {
-      "sector": 3,
-      "pt_name": "4 Labirint",
-      "blocks": 5,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare apă caldă de consum și încălzire furnizați de către CTE SUD.",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.485,
-      "basis_n": 1230,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Matei Basarab - bl. L112, L112A, L113A, L113 • Str Traian - bl. L112B"
     },
     {
       "sector": 4,
