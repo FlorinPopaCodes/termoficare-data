@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T14:15:06",
+  "scraped_at": "2026-12-03T14:30:08",
   "status": "ok",
   "outages": [
     {
@@ -1071,30 +1071,6 @@
       "basis_n": 39,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Lujerului - bl. 22C, 100 • Bld Iuliu Maniu - bl. 17, 17A, 18P, 22A • Int Vagonetului - bl. 101 • Str Cupolei - bl. 105, 106"
-    },
-    {
-      "sector": 6,
-      "pt_name": "MILITARI - 2 Placare - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-03T15:30",
-      "on_time_probability": 0.132,
-      "basis_n": 38,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Hanul Ancuţei - bl. 148"
-    },
-    {
-      "sector": 6,
-      "pt_name": "1 Uverturii - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-03T15:30",
-      "on_time_probability": 0.217,
-      "basis_n": 46,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Arinii Dornei - bl. I9"
     },
     {
       "sector": 6,
