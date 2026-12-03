@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T14:30:08",
+  "scraped_at": "2026-12-03T15:30:08",
   "status": "ok",
   "outages": [
     {
@@ -198,18 +198,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "6 Mosilor",
-      "blocks": 8,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare incalzire de catre CTE SUD",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.436,
-      "basis_n": 2921,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Cercului - bl.5-7 • Cal Moşilor - bl. 9, 3, 1Bis, 1 ( nr. 145 ), 11, 11B, 15; 1 ( nr. 189)"
-    },
-    {
-      "sector": 2,
       "pt_name": "3 Petricani",
       "blocks": 12,
       "service": "Deficienta INC",
@@ -251,9 +239,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de incalzire",
       "estimated_restore": "2026-12-03T15:30",
-      "on_time_probability": 0.25,
-      "basis_n": 24,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Ale Câmpul Moşilor - bl. 2; 1 • Şos Colentina - bl. 4A; 3; 4; 5 • Str Ziduri Moşi - bl. 6"
     },
     {
@@ -263,9 +251,9 @@
       "service": "Oprire INC",
       "cause": "Mentenanță instalație interioară în punctul termic pentru circuit incalzire",
       "estimated_restore": "2026-12-03T15:30",
-      "on_time_probability": 0.365,
-      "basis_n": 1042,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Ale Câmpul Moşilor - bl.ALMO4; ALMO5 • Şos Mihai Bravu - bl.ALMO2; ALMO3 • Şos Colentina - bl.ALMO 1"
     },
     {
@@ -291,30 +279,6 @@
       "basis_n": 2921,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Amiral Ioan Murgescu - bl.401 • Şos Pantelimon - bl.404-405, 400, 402A, 403A, 402, 403 • Str Baicului - bl.401A"
-    },
-    {
-      "sector": 2,
-      "pt_name": "U2 Avrig",
-      "blocks": 1,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare apa calda de consum si încălzire furnizați de către CTE SUD",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.463,
-      "basis_n": 121,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Avrig - bl.U2"
-    },
-    {
-      "sector": 2,
-      "pt_name": "U1 Avrig",
-      "blocks": 1,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare apa calda de consum si încălzire furnizați de către CTE SUD",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.389,
-      "basis_n": 95,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Avrig - bl.U1"
     },
     {
       "sector": 2,
@@ -451,14 +415,14 @@
     {
       "sector": 3,
       "pt_name": "12Tomis - Partial",
-      "blocks": 26,
+      "blocks": 2,
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-03T15:30",
+      "estimated_restore": "2026-12-03T17:30",
       "on_time_probability": 0.474,
       "basis_n": 10453,
       "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Râmnicu Vâlcea - bl. 20C, 22B,"
+      "zone_raw": "• Str Râmnicu Vâlcea - bl. 22B, 22C"
     },
     {
       "sector": 3,
@@ -1042,7 +1006,7 @@
       "blocks": 16,
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-03T15:30",
+      "estimated_restore": "2026-12-03T23:00",
       "on_time_probability": 0.522,
       "basis_n": 90,
       "basis_bucket": "pt_cause_slip",
@@ -1052,25 +1016,13 @@
       "sector": 6,
       "pt_name": "MILITARI - 5A Placare",
       "blocks": 3,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie racord primar, conductă Dn 200mm",
-      "estimated_restore": "2026-12-03T21:00",
-      "on_time_probability": 0.31,
-      "basis_n": 29,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-03T23:30",
+      "on_time_probability": 0.427,
+      "basis_n": 82,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Bld Iuliu Maniu - bl. 22B A+B, 22B C, 22B D"
-    },
-    {
-      "sector": 6,
-      "pt_name": "MILITARI - 5 Placare",
-      "blocks": 9,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie racord primar, conductă Dn 200mm",
-      "estimated_restore": "2026-12-03T21:00",
-      "on_time_probability": 0.359,
-      "basis_n": 39,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Lujerului - bl. 22C, 100 • Bld Iuliu Maniu - bl. 17, 17A, 18P, 22A • Int Vagonetului - bl. 101 • Str Cupolei - bl. 105, 106"
     },
     {
       "sector": 6,
@@ -1083,6 +1035,18 @@
       "basis_n": 41,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Apeductului - bl. C4A • Ale Arheologilor - bl. C5, C6, C7, C9 • Şos Virtuţii - bl. R2, R3, R4 • Str Veteranilor - bl. C4B, C4C, C8 • Bld Uverturii - bl. C1, C2, C3, R1, R2A, • Str Dealul Ţugulea - bl. 16"
+    },
+    {
+      "sector": 6,
+      "pt_name": "2 Virtuții",
+      "blocks": 22,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-03T23:30",
+      "on_time_probability": 0.529,
+      "basis_n": 34,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Cal Apeductului - bl. A1, A3A, B5A, B7, B4 A+B, A4B, A4A • Str Dreptăţii - bl. A6, A3B • Şos Virtuţii - bl. R4A • Str Veteranilor - bl. B3, B4, B6, B8 • Bld Uverturii - bl. B1, B2, A2 • Str Dealul Ţugulea - bl. A4, A5, B5B, B5C, B9"
     }
   ]
 }
