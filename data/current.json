@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T13:15:08",
+  "scraped_at": "2026-12-03T13:30:08",
   "status": "ok",
   "outages": [
     {
@@ -258,27 +258,39 @@
     },
     {
       "sector": 2,
-      "pt_name": "7 Colentina - Partial",
-      "blocks": 5,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-03T15:30",
-      "on_time_probability": 0.496,
-      "basis_n": 11805,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Elena - bl.OD7C; OD7B • Str Litovoi Voievod - bl. OD7A • Şos Colentina - bl. 6; 58"
-    },
-    {
-      "sector": 2,
-      "pt_name": "33 Muncii",
-      "blocks": 3,
+      "pt_name": "20 Pantelimon",
+      "blocks": 8,
       "service": "Deficienta ACC/INC",
       "cause": "Lipsă parametrii pentru livrare apa calda de consum si încălzire furnizați de către CTE SUD",
       "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.571,
-      "basis_n": 28,
+      "on_time_probability": 0.436,
+      "basis_n": 2921,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Amiral Ioan Murgescu - bl.401 • Şos Pantelimon - bl.404-405, 400, 402A, 403A, 402, 403 • Str Baicului - bl.401A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "U2 Avrig",
+      "blocks": 1,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsă parametrii pentru livrare apa calda de consum si încălzire furnizați de către CTE SUD",
+      "estimated_restore": "2026-12-03T23:30",
+      "on_time_probability": 0.463,
+      "basis_n": 121,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Basarabia - bl.31, 32, 33"
+      "zone_raw": "• Str Avrig - bl.U2"
+    },
+    {
+      "sector": 2,
+      "pt_name": "U1 Avrig",
+      "blocks": 1,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsă parametrii pentru livrare apa calda de consum si încălzire furnizați de către CTE SUD",
+      "estimated_restore": "2026-12-03T23:30",
+      "on_time_probability": 0.389,
+      "basis_n": 95,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Avrig - bl.U1"
     },
     {
       "sector": 2,
@@ -306,18 +318,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "3 Cheile Zanoagei",
-      "blocks": 8,
-      "service": "Deficienta ACC/INC",
-      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.538,
-      "basis_n": 39,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Berechet - bl.T31A • Str Inginerilor Tei - bl.T31B, T30C, T30B, T30A • Bld Ghica Tei - bl.T32, T33, • Str Oteşani - Camin C7 (Bl.T29)"
-    },
-    {
-      "sector": 2,
       "pt_name": "4 Cheile Zanoagei",
       "blocks": 26,
       "service": "Deficienta ACC/INC",
@@ -327,6 +327,18 @@
       "basis_n": 28,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Alexandru cel Bun - BL.T61; T50 sc.1 • Str Deleni - bl.T69, T65, T63; T66, T74, T64 • Str Grigore Ionescu - bl.T71, T75, T72, T59, T60, T73 • Str Maica Domnului - bl.T56, T57, T58, T54, T55, T52, T53, T51, T50 sc.2 • Str Oteşani - bl.T70, T68, T67, T62"
+    },
+    {
+      "sector": 2,
+      "pt_name": "4 Colentina",
+      "blocks": 12,
+      "service": "Deficienta ACC/INC",
+      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-03T23:30",
+      "on_time_probability": 0.684,
+      "basis_n": 38,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Maşina de Pâine - bl.OD23 • Str Ion Berindei - bl.S22, OD19, OD47 • Str Oteşani - bl.OD53A, OD52-54 • Str Teiul Doamnei - bl. 10 • Şos Colentina - bl.R49, OD42, R15, OD43, R48"
     },
     {
       "sector": 2,
@@ -378,27 +390,27 @@
     },
     {
       "sector": 2,
-      "pt_name": "20 Pantelimon",
-      "blocks": 8,
+      "pt_name": "33 Muncii",
+      "blocks": 3,
       "service": "Deficienta INC",
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
       "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.436,
-      "basis_n": 2921,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Amiral Ioan Murgescu - bl.401 • Şos Pantelimon - bl.404-405, 400, 402A, 403A, 402, 403 • Str Baicului - bl.401A"
+      "on_time_probability": 0.571,
+      "basis_n": 28,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Basarabia - bl.31, 32, 33"
     },
     {
       "sector": 2,
-      "pt_name": "U2 Avrig",
-      "blocks": 1,
+      "pt_name": "C16 Mihai Bravu",
+      "blocks": 5,
       "service": "Deficienta INC",
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
       "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.463,
-      "basis_n": 121,
+      "on_time_probability": 0.486,
+      "basis_n": 35,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Avrig - bl.U2"
+      "zone_raw": "• Şos Mihai Bravu - bl. C16, C17, C18, C, C19 • Str Avrig - bl. E2"
     },
     {
       "sector": 2,
@@ -411,18 +423,6 @@
       "basis_n": 26,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Slt. Gheorghe Stănescu - bl.219, 213, 212 • Str Slt. Dima Cristescu - bl.216, 215, 218, 217, 222, 221, 220, 214 • Şos Iancului - bl.104, 105A • Şos Pantelimon - bl.211, 209A, 210, 209, 210A"
-    },
-    {
-      "sector": 2,
-      "pt_name": "3 Petricani",
-      "blocks": 12,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare apă caldă de consum și încălzire furnizați de către CTE SUD",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.345,
-      "basis_n": 87,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Doamna Ghica - bl.2, 3, 3A SC.A • Str Ion Berindei - bl.1 SC.A,B,C; 1 SC.D • Str Luntrei - bl.7, 8A, 8B, 10 • Str Lăptari Tei - bl..4; 3A SC.B • Str Ripiceni - bl.11, 12, 6, 9, 5"
     },
     {
       "sector": 2,
