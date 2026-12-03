@@ -1,21 +1,9 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T18:30:06",
+  "scraped_at": "2026-12-03T19:00:08",
   "status": "ok",
   "outages": [
-    {
-      "sector": 1,
-      "pt_name": "Ct Magheru 7-9",
-      "blocks": 3,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie in Centrala Termica, circuitul de incalzire",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.333,
-      "basis_n": 21,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld G-ral Gheorghe Magheru - Bl 7 • Str Cosmonauţilor - Bl 9 ,Bl Plomba"
-    },
     {
       "sector": 1,
       "pt_name": "MODUL TERMIC Vila 10",
@@ -522,6 +510,18 @@
     },
     {
       "sector": 4,
+      "pt_name": "4 Nitu Vasile",
+      "blocks": 16,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
+      "estimated_restore": "2026-12-03T23:30",
+      "on_time_probability": 0.176,
+      "basis_n": 34,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Secuilor - bl. 24, 35, N24, N25 • Str Secuilor - bl. 34, 23 • Str Sg. Niţu Vasile - bl. 36 • Ale Mirea Mioara Luiza - bl. N7, N20, N22, N23, 20V, 33 • Ale Donea Diana Alexandra - bl. 19 • Ale Cricovul Dulce - bl. N21, 19V"
+    },
+    {
+      "sector": 4,
       "pt_name": "1 Bis Zona I",
       "blocks": 19,
       "service": "Deficienta INC",
@@ -531,6 +531,30 @@
       "basis_n": 20,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Slt. p.m. Dragoş Mladinovici - bl. I15 • Ale Terasei - bl. R12A, R12B • Bld Alexandru Obregia - bl. I2A, I2B, I2C, I1, I4, M1, M2, M5, M6, M7, M8, R13A, R13B, R14, Scoala nr.194, Gradinita nr.29 • Str Emil Racoviţă - bl. R1, R18,U1"
+    },
+    {
+      "sector": 4,
+      "pt_name": "2 Zona I",
+      "blocks": 14,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
+      "estimated_restore": "2026-12-03T23:30",
+      "on_time_probability": 0.236,
+      "basis_n": 1565,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Străduinţei - bl. R4, R20 • Ale Niculiţel - bl. 1, 2, D4, E4, E5, E6, P1, P2 • Str Aliorului - bl. D5, D6 • Str Emil Racoviţă - bl. I11, R3, R21, U2"
+    },
+    {
+      "sector": 4,
+      "pt_name": "17 Dolhasca",
+      "blocks": 11,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
+      "estimated_restore": "2026-12-03T23:30",
+      "on_time_probability": 0.163,
+      "basis_n": 43,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Sg. Gheorghe Tache - bl. 17 • Şos Olteniţei - bl. 1, 2, 3, 13, 14, 16, Parohie • Str Huşi - bl. PA1, PA2 • Str Dolhasca - Vila Serban"
     },
     {
       "sector": 4,
