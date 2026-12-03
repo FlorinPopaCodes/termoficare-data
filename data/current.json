@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T11:15:07",
+  "scraped_at": "2026-12-03T12:00:08",
   "status": "ok",
   "outages": [
     {
@@ -282,30 +282,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "1 Cheile Zanoagei",
-      "blocks": 19,
-      "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.5,
-      "basis_n": 22,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Cristea Mateescu - bl.T4A, T6A, T4B • Str Petre Antonescu - bl.T3A, T3B, T3C • Str Grigore Ionescu - bl.T8A, T7A , T7B, T7C, T6B • Str Brebu - bl.T9B, T9A, T10, T11, T5 • Str Oteşani - bl.T1, T2, T8B"
-    },
-    {
-      "sector": 2,
-      "pt_name": "Galvani Tei",
-      "blocks": 9,
-      "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.447,
-      "basis_n": 47,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Johannes K. Kepler - bl.K/4/1; 2 • Bld Lacul Tei - bl.7, 8, 5, 6 • Str Păstorului - bl.4, 3, 4Bis"
-    },
-    {
-      "sector": 2,
       "pt_name": "ICB",
       "blocks": 2,
       "service": "Deficienta ACC/INC",
@@ -435,18 +411,6 @@
       "basis_n": 26,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Slt. Gheorghe Stănescu - bl.219, 213, 212 • Str Slt. Dima Cristescu - bl.216, 215, 218, 217, 222, 221, 220, 214 • Şos Iancului - bl.104, 105A • Şos Pantelimon - bl.211, 209A, 210, 209, 210A"
-    },
-    {
-      "sector": 2,
-      "pt_name": "8 Doamna Ghica",
-      "blocks": 3,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare apă caldă de consum și încălzire furnizați de către CTE SUD",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.494,
-      "basis_n": 166,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Pâncota - bl.11 Nord, 12 Nord,13 Nord"
     },
     {
       "sector": 2,
@@ -894,30 +858,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "3 Tineretului",
-      "blocks": 18,
-      "service": "Oprire ACC",
-      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de apa calda de consum",
-      "estimated_restore": "2026-12-03T12:00",
-      "on_time_probability": 0.292,
-      "basis_n": 24,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Tineretului - bl. 52 • Bld Pionierilor - bl. 51 • Str Piscului - bl. 49, 50, 77, 78, 79, 80, 81 • Str V. V. Stanciu - bl. 69A • Cal Văcăreşti - bl. 69B, 70B, 83, 84 • Str Cărămidarii de Jos - bl. 48, 75, 76"
-    },
-    {
-      "sector": 4,
-      "pt_name": "2 Vacaresti",
-      "blocks": 21,
-      "service": "Oprire ACC",
-      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de apa calda de consum",
-      "estimated_restore": "2026-12-03T12:00",
-      "on_time_probability": 0.392,
-      "basis_n": 1635,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Stamate Costache - bl. 8A, 8C • Str Pridvorului - bl. 11, 12, 13, 14, 18, 19, 20 • Cal Văcăreşti - bl. 8D, 8E, 9A, 9B, 9C, 10A, 10B, 10C, 10D, 15, 16, 17"
-    },
-    {
-      "sector": 4,
       "pt_name": "6 Zona II",
       "blocks": 5,
       "service": "Oprire ACC/INC",
@@ -1167,42 +1107,6 @@
       "basis_n": 37,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Sănduleşti - bl. OD7"
-    },
-    {
-      "sector": 6,
-      "pt_name": "8 Crivina",
-      "blocks": 29,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire din cauza CET GRIVIȚA",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.167,
-      "basis_n": 84,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Nicolae Oncescu - bl. 104A, 100, 105, 101, 114, 110, 111, 112,113 • Str Zboina Neagră - bl. 91-95, 116 • Str Porumbacu - bl. 89 • Str Simion Mehedinţi - bl. 98, 99, 117, 90 • Str George Vâlsan - bl. 109, 107, 108 • Str George Mihail Zamfirescu - bl. 102 • Str Grigore Preoteasa - bl. 115A, 115, 97, 96, 118 • Str Ceahlăul - bl. 104, 103, 24, 106, 102A"
-    },
-    {
-      "sector": 6,
-      "pt_name": "4 Crivina",
-      "blocks": 31,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire din cauza CET GRIVIȚA",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.178,
-      "basis_n": 45,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Olăneşti - bl. 76A, 83 • Str Pădureni - bl. 51, 52, 58D, 53A, 53B, 53C, 52 • Str Vintilă Mihăilescu - bl. 78, 54, 55, 56, 57, 58, 59, 77, 80, 79, 44 • Str Zboina Neagră - bl. 81, 74 • Str Ceahlăul - bl. 82, 75, 76 • Cal Crângaşi - bl. 46, 48, 49, 45, 50, 47"
-    },
-    {
-      "sector": 6,
-      "pt_name": "ARTIM SOCOM",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire din cauza CET GRIVIȚA",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.182,
-      "basis_n": 3882,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Cal Giuleşti - Atelier Complex Giulești"
     }
   ]
 }
