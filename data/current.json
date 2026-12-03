@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T17:45:07",
+  "scraped_at": "2026-12-03T18:30:06",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "Ct Magheru 7-9",
+      "blocks": 3,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie in Centrala Termica, circuitul de incalzire",
+      "estimated_restore": "2026-12-03T23:30",
+      "on_time_probability": 0.333,
+      "basis_n": 21,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld G-ral Gheorghe Magheru - Bl 7 • Str Cosmonauţilor - Bl 9 ,Bl Plomba"
+    },
     {
       "sector": 1,
       "pt_name": "MODUL TERMIC Vila 10",
@@ -342,18 +354,6 @@
     },
     {
       "sector": 3,
-      "pt_name": "12Tomis - Partial",
-      "blocks": 2,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-03T17:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Râmnicu Vâlcea - bl. 22B, 22C"
-    },
-    {
-      "sector": 3,
       "pt_name": "M107",
       "blocks": 25,
       "service": "Deficienta INC",
@@ -519,42 +519,6 @@
       "basis_n": 1635,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Râul Mara - bl. M4, M5, Vila Antonescu • Bld Constantin Brâncoveanu - bl. M6 • Str Cimpoierilor - Sc British College,Vila Raduica"
-    },
-    {
-      "sector": 4,
-      "pt_name": "Metalurgiei",
-      "blocks": 5,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie retea primara",
-      "estimated_restore": "2026-12-03T23:00",
-      "on_time_probability": 0.481,
-      "basis_n": 54,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Alexandru Obregia - bl. OD1, 2B, 2A, M1, OD2"
-    },
-    {
-      "sector": 4,
-      "pt_name": "Modul Termic - Colegiul National Octav Onicescu",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie retea primara",
-      "estimated_restore": "2026-12-03T23:00",
-      "on_time_probability": 0.486,
-      "basis_n": 37,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Trivale -"
-    },
-    {
-      "sector": 4,
-      "pt_name": "2 A Metalurgiei",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie retea primara",
-      "estimated_restore": "2026-12-03T23:00",
-      "on_time_probability": 0.406,
-      "basis_n": 69,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Alexandru Obregia - 2A"
     },
     {
       "sector": 4,
