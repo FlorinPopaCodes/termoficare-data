@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T14:00:07",
+  "scraped_at": "2026-12-03T14:15:06",
   "status": "ok",
   "outages": [
     {
@@ -99,18 +99,6 @@
       "basis_n": 27,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Clucerului - bl. 36, 50 • Bld Ion Mihalache - bl. 40"
-    },
-    {
-      "sector": 1,
-      "pt_name": "1 Aviatiei",
-      "blocks": 49,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-03T15:00",
-      "on_time_probability": 0.34,
-      "basis_n": 100,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Măguricea - bl. 3K, 3F, 8H, 8J, 8G • Str Nicolae G. Caramfil - bl. 1B, 1C, 10B, 10C, 10D • Str Elena Caragiani - bl. 8A-2, 8A-3, 2G, 3B, 8C, 2H, 3J, 3I, 8B • Şos Pipera - bl. 1D, 1E, 2D, 2E, 2F, 3E, 3D, 3C • Str Borşa - bl. 1A, 1B, 2 I, 2J, 8D, 8E, 3H, 3A, 8F, 3B, 10E, 10F, 3G • Str Smaranda Brăescu - bl. 2C, 1H, 1 I, 1G, 2K, 2B, 1F, 10G, 10 H • Str Feleacu - bl. 8I, 8A-1, 10A, 10I, FELEACU 2"
     },
     {
       "sector": 1,
@@ -262,10 +250,10 @@
       "blocks": 7,
       "service": "Oprire ACC/INC",
       "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de incalzire",
-      "estimated_restore": "2026-12-03T14:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-03T15:30",
+      "on_time_probability": 0.25,
+      "basis_n": 24,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Câmpul Moşilor - bl. 2; 1 • Şos Colentina - bl. 4A; 3; 4; 5 • Str Ziduri Moşi - bl. 6"
     },
     {
@@ -274,10 +262,10 @@
       "blocks": 5,
       "service": "Oprire INC",
       "cause": "Mentenanță instalație interioară în punctul termic pentru circuit incalzire",
-      "estimated_restore": "2026-12-03T14:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-03T15:30",
+      "on_time_probability": 0.365,
+      "basis_n": 1042,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Câmpul Moşilor - bl.ALMO4; ALMO5 • Şos Mihai Bravu - bl.ALMO2; ALMO3 • Şos Colentina - bl.ALMO 1"
     },
     {
@@ -450,6 +438,18 @@
     },
     {
       "sector": 3,
+      "pt_name": "7 Vitan",
+      "blocks": 12,
+      "service": "Oprire ACC/INC",
+      "cause": "Depistare si remediere avarie retea primara rac PT 7 vitan",
+      "estimated_restore": "2026-12-03T22:30",
+      "on_time_probability": 0.25,
+      "basis_n": 32,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Vlad Judeţul - bl. V12, V13, V14A, V11 • Cal Vitan - bl. V14B, V16B, V16A, V15 • Str Agatha Bârsescu - bl. V19 • Str Brăiliţa - bl. V17, V10, V18"
+    },
+    {
+      "sector": 3,
       "pt_name": "12Tomis - Partial",
       "blocks": 26,
       "service": "Oprire ACC",
@@ -459,18 +459,6 @@
       "basis_n": 10453,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Râmnicu Vâlcea - bl. 20C, 22B,"
-    },
-    {
-      "sector": 3,
-      "pt_name": "C3 Căuzaşi",
-      "blocks": 11,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-03T15:30",
-      "on_time_probability": 0.443,
-      "basis_n": 115,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Negru Vodă - C3, C4, C3A • Str Mămulari - C1, C2 • Bld Unirii - A1, A2, A3, A4 • Str Sfânta Vineri - A6, A5"
     },
     {
       "sector": 3,
@@ -1119,18 +1107,6 @@
       "basis_n": 41,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Apeductului - bl. C4A • Ale Arheologilor - bl. C5, C6, C7, C9 • Şos Virtuţii - bl. R2, R3, R4 • Str Veteranilor - bl. C4B, C4C, C8 • Bld Uverturii - bl. C1, C2, C3, R1, R2A, • Str Dealul Ţugulea - bl. 16"
-    },
-    {
-      "sector": 6,
-      "pt_name": "SC 3/3 -MODULE TERMICE - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar",
-      "estimated_restore": "2026-12-03T15:30",
-      "on_time_probability": 0.595,
-      "basis_n": 37,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Sănduleşti - bl. OD7"
     }
   ]
 }
