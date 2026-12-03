@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T16:15:07",
+  "scraped_at": "2026-12-03T16:30:08",
   "status": "ok",
   "outages": [
     {
@@ -570,18 +570,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "V.S.Sud",
-      "blocks": 11,
-      "service": "Oprire ACC/INC",
-      "cause": "Lucrari POIM-Reabilitarea sistemului de termoficare",
-      "estimated_restore": "2026-12-03T23:00",
-      "on_time_probability": 0.392,
-      "basis_n": 1635,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str George Georgescu - Liceul Mihai Eminescu • Pţa Unirii - 5A, 5B, 5C, 6, 7A, 7B, 7C, 8A, 8B, 8C • Bld Regina Maria - 5D"
-    },
-    {
-      "sector": 4,
       "pt_name": "Metalurgiei",
       "blocks": 5,
       "service": "Oprire ACC/INC",
@@ -663,18 +651,6 @@
       "basis_n": 90,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Petre Ispirescu - bl. P22B, P22C, P22 • Str Cobadin - bl. P21C1, P21C2, P24 • Str Dumbrava Nouă - bl. P22A,P21B, P25, P41 • Str Moţoc - bl. P21A2, P21A1 • Str Elev Nicolae Popovici - bl. P42 • Str Sg.maj. Vasile Topliceanu - bl. P42B, P42A • Str Sg. maj. Ion Nedeleanu - bl. P40"
-    },
-    {
-      "sector": 6,
-      "pt_name": "MILITARI - 5A Placare",
-      "blocks": 3,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.427,
-      "basis_n": 82,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Iuliu Maniu - bl. 22B A+B, 22B C, 22B D"
     },
     {
       "sector": 6,
