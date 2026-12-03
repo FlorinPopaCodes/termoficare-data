@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T16:45:08",
+  "scraped_at": "2026-12-03T17:00:08",
   "status": "ok",
   "outages": [
     {
@@ -138,54 +138,6 @@
     },
     {
       "sector": 1,
-      "pt_name": "150 Grivita",
-      "blocks": 3,
-      "service": "Oprire ACC/INC",
-      "cause": "Lucrari de modernizare Retea Termica Primara, lucrari programate in cadrul POIM, Lotul 2 obiectiv 9 executate de firma Elsaco",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.377,
-      "basis_n": 2401,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Cal Griviţei - bl. 150 • Str Alexandru Depărăţeanu - imob.Nr.4, 6"
-    },
-    {
-      "sector": 1,
-      "pt_name": "148 Grivita",
-      "blocks": 3,
-      "service": "Oprire ACC/INC",
-      "cause": "Lucrari de modernizare Retea Termica Primara, lucrari programate in cadrul POIM, Lotul 2 obiectiv 9 executate de firma Elsaco",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.377,
-      "basis_n": 2401,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Cal Griviţei - bl. 1B • Str Constantin Disescu - imobil Nr.7"
-    },
-    {
-      "sector": 1,
-      "pt_name": "146 Grivita",
-      "blocks": 5,
-      "service": "Oprire ACC/INC",
-      "cause": "Lucrari de modernizare Retea Termica Primara, lucrari programate in cadrul POIM, Lotul 2 obiectiv 9 executate de firma Elsaco",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.377,
-      "basis_n": 2401,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Cal Griviţei - bl. 146 • Str Constantin Disescu - imobil Nr.2A, 2 • Str Pandele Ţăruşanu - imob.Nr.3, 5, 11"
-    },
-    {
-      "sector": 1,
-      "pt_name": "3-11 Duca",
-      "blocks": 8,
-      "service": "Oprire ACC/INC",
-      "cause": "Lucrari de modernizare Retea Termica Primara, lucrari programate in cadrul POIM, Lotul 2 obiectiv 9 executate de firma Elsaco",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.377,
-      "basis_n": 2401,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Petru Poni - bl.1 • Cal Griviţei - bl.142 • Bld Gheorghe Duca - bl.3-11 • Str Pandele Ţăruşanu - imobile.18, 6, 14, 6Bis,12"
-    },
-    {
-      "sector": 1,
       "pt_name": "Ct Luterana",
       "blocks": 5,
       "service": "Oprire ACC",
@@ -195,6 +147,18 @@
       "basis_n": 193,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Ion Câmpineanu - Bl. 3, 6, 4, 5, 6A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "4 Colentina",
+      "blocks": 12,
+      "service": "Deficienta ACC/INC",
+      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-03T23:30",
+      "on_time_probability": 0.684,
+      "basis_n": 38,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Maşina de Pâine - bl.OD23 • Str Ion Berindei - bl.S22, OD19, OD47 • Str Oteşani - bl.OD53A, OD52-54 • Str Teiul Doamnei - bl. 10 • Şos Colentina - bl.R49, OD42, R15, OD43, R48"
     },
     {
       "sector": 2,
