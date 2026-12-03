@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T23:00:08",
+  "scraped_at": "2026-12-03T23:15:07",
   "status": "ok",
   "outages": [
     {
@@ -394,7 +394,7 @@
       "blocks": 16,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
-      "estimated_restore": "2026-12-03T23:30",
+      "estimated_restore": "2026-12-04T23:30",
       "on_time_probability": 0.176,
       "basis_n": 34,
       "basis_bucket": "pt_cause_slip",
@@ -406,7 +406,7 @@
       "blocks": 19,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
-      "estimated_restore": "2026-12-03T23:30",
+      "estimated_restore": "2026-12-04T23:30",
       "on_time_probability": 0.3,
       "basis_n": 20,
       "basis_bucket": "pt_cause_slip",
@@ -414,23 +414,11 @@
     },
     {
       "sector": 4,
-      "pt_name": "2 Zona I",
-      "blocks": 14,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
-      "estimated_restore": "2026-12-03T23:30",
-      "on_time_probability": 0.236,
-      "basis_n": 1565,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Străduinţei - bl. R4, R20 • Ale Niculiţel - bl. 1, 2, D4, E4, E5, E6, P1, P2 • Str Aliorului - bl. D5, D6 • Str Emil Racoviţă - bl. I11, R3, R21, U2"
-    },
-    {
-      "sector": 4,
       "pt_name": "17 Dolhasca",
       "blocks": 11,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
-      "estimated_restore": "2026-12-03T23:30",
+      "estimated_restore": "2026-12-04T23:30",
       "on_time_probability": 0.163,
       "basis_n": 43,
       "basis_bucket": "pt_cause_slip",
@@ -442,7 +430,7 @@
       "blocks": 17,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
-      "estimated_restore": "2026-12-03T23:30",
+      "estimated_restore": "2026-12-04T23:30",
       "on_time_probability": 0.289,
       "basis_n": 121,
       "basis_bucket": "pt_cause_slip",
@@ -450,15 +438,15 @@
     },
     {
       "sector": 5,
-      "pt_name": "3 Petre Ispirescu",
-      "blocks": 16,
+      "pt_name": "3 Petre Ispirescu - Partial",
+      "blocks": 1,
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-03T23:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Petre Ispirescu - bl. P22B, P22C, P22 • Str Cobadin - bl. P21C1, P21C2, P24 • Str Dumbrava Nouă - bl. P22A,P21B, P25, P41 • Str Moţoc - bl. P21A2, P21A1 • Str Elev Nicolae Popovici - bl. P42 • Str Sg.maj. Vasile Topliceanu - bl. P42B, P42A • Str Sg. maj. Ion Nedeleanu - bl. P40"
+      "estimated_restore": "2026-12-04T23:00",
+      "on_time_probability": 0.498,
+      "basis_n": 6598,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Sg.maj. Vasile Topliceanu - bl. P42B"
     }
   ]
 }
