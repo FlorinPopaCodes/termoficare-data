@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-03T00:15:07",
+  "scraped_at": "2026-12-03T02:00:08",
   "status": "ok",
   "outages": [
     {
@@ -10,7 +10,7 @@
       "blocks": 7,
       "service": "Oprire INC",
       "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la punctul termic -",
-      "estimated_restore": "2026-12-03T01:00",
+      "estimated_restore": "2026-12-03T05:00",
       "on_time_probability": 0.426,
       "basis_n": 54,
       "basis_bucket": "pt_cause_slip",
@@ -234,30 +234,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "17 Pantelimon",
-      "blocks": 5,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare apa calda de consum si încălzire furnizați de către CTE SUD",
-      "estimated_restore": "2026-12-03T10:00",
-      "on_time_probability": 0.282,
-      "basis_n": 202,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Hobiţa - bl.300, 301 • Str Fântânica - • Şos Pantelimon - bl.66, 70, 200-201-202"
-    },
-    {
-      "sector": 2,
-      "pt_name": "4' Pantelimon",
-      "blocks": 1,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare apa calda de consum si încălzire furnizați de către CTE SUD",
-      "estimated_restore": "2026-12-03T10:00",
-      "on_time_probability": 0.506,
-      "basis_n": 81,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Şos Pantelimon - bl.69T"
-    },
-    {
-      "sector": 2,
       "pt_name": "ALMO",
       "blocks": 5,
       "service": "Deficienta INC",
@@ -375,6 +351,18 @@
       "basis_n": 54,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Amiral Ioan Murgescu - bl.401 • Şos Pantelimon - bl.404-405, 400, 402A, 403A, 402, 403 • Str Baicului - bl.401A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "17 Pantelimon",
+      "blocks": 5,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
+      "estimated_restore": "2026-12-03T10:00",
+      "on_time_probability": 0.282,
+      "basis_n": 202,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Hobiţa - bl.300, 301 • Str Fântânica - • Şos Pantelimon - bl.66, 70, 200-201-202"
     },
     {
       "sector": 2,
@@ -975,6 +963,18 @@
       "basis_n": 22,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Pricopan - 51 • Şos Sălaj - 50A,122B, • Str Dunavăţ - 57,58,59,60,61A,65,60A,61 • Str Teliţa - 52A,56,66A,120,121,116,122A,119C • Cal Ferentari - 117,119A,70A+B,119B,119D,117A"
+    },
+    {
+      "sector": 6,
+      "pt_name": "ZAGANESCU",
+      "blocks": 8,
+      "service": "Oprire INC",
+      "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la punctul termic",
+      "estimated_restore": "2026-12-03T05:00",
+      "on_time_probability": 0.434,
+      "basis_n": 106,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Burlă Vasile - imobil 3,17,19, 21 • Str Cpt. Pavel Zăgănescu - imobil 3,4,5,8"
     },
     {
       "sector": 6,
