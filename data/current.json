@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-04T10:00:07",
+  "scraped_at": "2026-12-04T10:30:08",
   "status": "ok",
   "outages": [
     {
@@ -90,30 +90,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "33 Muncii",
-      "blocks": 3,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare apa calda de consum si încălzire furnizați de către CTE SUD",
-      "estimated_restore": "2026-12-04T23:30",
-      "on_time_probability": 0.334,
-      "basis_n": 4644,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Basarabia - bl.31, 32, 33"
-    },
-    {
-      "sector": 2,
-      "pt_name": "Barbu Vacarescu",
-      "blocks": 6,
-      "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-04T23:30",
-      "on_time_probability": 0.56,
-      "basis_n": 1674,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Dinu Vintilă - bl.3, 4, 5 • Str Barbu Văcărescu - bl.1,2; 7"
-    },
-    {
-      "sector": 2,
       "pt_name": "4 Colentina",
       "blocks": 12,
       "service": "Deficienta INC",
@@ -138,6 +114,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "33 Muncii",
+      "blocks": 3,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
+      "estimated_restore": "2026-12-04T23:30",
+      "on_time_probability": 0.334,
+      "basis_n": 4644,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Bld Basarabia - bl.31, 32, 33"
+    },
+    {
+      "sector": 2,
       "pt_name": "20 Pantelimon",
       "blocks": 8,
       "service": "Deficienta INC",
@@ -147,6 +135,30 @@
       "basis_n": 4644,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Amiral Ioan Murgescu - bl.401 • Şos Pantelimon - bl.404-405, 400, 402A, 403A, 402, 403 • Str Baicului - bl.401A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "U2 Avrig",
+      "blocks": 1,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
+      "estimated_restore": "2026-12-04T23:30",
+      "on_time_probability": 0.463,
+      "basis_n": 123,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Avrig - bl.U2"
+    },
+    {
+      "sector": 2,
+      "pt_name": "U1 Avrig",
+      "blocks": 1,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
+      "estimated_restore": "2026-12-04T23:30",
+      "on_time_probability": 0.402,
+      "basis_n": 97,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Avrig - bl.U1"
     },
     {
       "sector": 2,
@@ -423,6 +435,18 @@
       "basis_n": 20,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Slt. p.m. Dragoş Mladinovici - bl. I15 • Ale Terasei - bl. R12A, R12B • Bld Alexandru Obregia - bl. I2A, I2B, I2C, I1, I4, M1, M2, M5, M6, M7, M8, R13A, R13B, R14, Scoala nr.194, Gradinita nr.29 • Str Emil Racoviţă - bl. R1, R18,U1"
+    },
+    {
+      "sector": 4,
+      "pt_name": "6 Zona II",
+      "blocks": 5,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
+      "estimated_restore": "2026-12-04T23:30",
+      "on_time_probability": 0.309,
+      "basis_n": 97,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Râul Mara - bl. M4, M5, Vila Antonescu • Bld Constantin Brâncoveanu - bl. M6 • Str Cimpoierilor - Sc British College,Vila Raduica"
     },
     {
       "sector": 4,
