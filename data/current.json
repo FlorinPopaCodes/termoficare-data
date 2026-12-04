@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-04T19:30:08",
+  "scraped_at": "2026-12-04T19:45:10",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "Radu Beller",
+      "blocks": 25,
+      "service": "Oprire ACC/INC",
+      "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la punctul termic",
+      "estimated_restore": "2026-12-04T23:30",
+      "on_time_probability": 0.301,
+      "basis_n": 83,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str N. Constantinescu - bl. 15A, 14, 14A, 16, 16A, 13, 15, imob.Nr.60 • Str Lt. D. Darian - Nr.27 • Str George Călinescu - bl. 17, 17A, 19A, 20B, 20A • Str Gen. Andrei Popovici - bl. 8, 7, 8A, 7A, imob.Nr.65, 41 • Str Constantin D. Aricescu - bl. 21, 20 • Str Ştefan Protopopescu - bl. 3, 4, 2"
+    },
     {
       "sector": 1,
       "pt_name": "CT Floreasca",
