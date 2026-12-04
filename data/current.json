@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-04T21:00:07",
+  "scraped_at": "2026-12-04T21:30:08",
   "status": "ok",
   "outages": [
     {
@@ -23,9 +23,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la centrala termică",
       "estimated_restore": "2026-12-04T21:30",
-      "on_time_probability": 0.368,
-      "basis_n": 57,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Mihail Ivanovici Glinka - Nr. 2,,6,8, 12,15 A.L • Cal Floreasca - Nr. 146-148 ,150-152 A.L114-116, 118-120 • Str Giuseppe Garibaldi - Nr. 2, 4,8-10A • Str Gioacchino Rossini - Nr. ,6 • Str Ludwig Van Beethoven - Nr. 1,2 • Str Johann Sebastian Bach - Nr. 14 • Str Piotr Ilici Ceaikovski - Nr. 1, 2,3 ,4 ,5,6,7,8,9,10,11,12 ,14 ,Rasirom, Dispensar Floreasca • Str Frederic Chopin - Nr. 7,9 • Str Barbu Văcărescu - Nr. 139,141 • Str Wolfgang Amadeus Mozart - Nr.2,4,6"
     },
     {
@@ -303,6 +303,42 @@
       "basis_n": 6603,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Sg.maj. Vasile Topliceanu - bl. P42B"
+    },
+    {
+      "sector": 6,
+      "pt_name": "11 Mărgelelor",
+      "blocks": 21,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-04T23:30",
+      "on_time_probability": 0.384,
+      "basis_n": 112,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Lacul Zănoaga - bl. 1, 2, 3 • Str Apusului - bl. N27, N28, N29 • Str Mărgelelor - bl. N30, N31, N32, N34, N35, N36, N37 • Ale Petrăcheşti - bl. N33 • Str Ghirlandei - bl. 72,73, 74, 75, 76, 77"
+    },
+    {
+      "sector": 6,
+      "pt_name": "12 Maratonului",
+      "blocks": 20,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-04T23:30",
+      "on_time_probability": 0.297,
+      "basis_n": 239,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Int Maratonului - bl. N6 • Str Apusului - bl. 47, 48, 49, 69, 70, 71, 50 • Str Mărgelelor - bl. N2, N3 • Int Flotei - bl. N4 • Ale Ghirlandei - bl. N1, N5, N5A, 43, 44, 45, 46 • Str Castranova - Casa Ilie"
+    },
+    {
+      "sector": 6,
+      "pt_name": "15 Apusului",
+      "blocks": 9,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-04T23:30",
+      "on_time_probability": 0.299,
+      "basis_n": 214,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Lacul Zănoaga - bl. M6, M7, M8, M9 • Str Apusului - bl. D2, D3, D4, M5 • Str Ghirlandei - bl. D1"
     },
     {
       "sector": 6,
