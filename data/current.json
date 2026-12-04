@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-04T17:45:06",
+  "scraped_at": "2026-12-04T19:30:08",
   "status": "ok",
   "outages": [
     {
@@ -176,7 +176,7 @@
       "sector": 3,
       "pt_name": "1 Labirint",
       "blocks": 5,
-      "service": "Deficienta INC",
+      "service": "Deficienta ACC/INC",
       "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD.",
       "estimated_restore": "2026-12-04T23:30",
       "on_time_probability": 0.294,
