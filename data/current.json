@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-04T13:30:10",
+  "scraped_at": "2026-12-04T13:45:07",
   "status": "ok",
   "outages": [
     {
@@ -114,18 +114,6 @@
     },
     {
       "sector": 3,
-      "pt_name": "5 C3/2",
-      "blocks": 14,
-      "service": "Oprire ACC",
-      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic - Bj.Dunarii",
-      "estimated_restore": "2026-12-04T15:30",
-      "on_time_probability": 0.542,
-      "basis_n": 24,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Solidarităţii - bl. Y6, M17, M18, M19, M20, M31C • Ale Barajul Rovinari - bl. M21, M22 • Ale Barajul Dunării - bl. 21A, 21B, 21C, M37, M38, M39"
-    },
-    {
-      "sector": 3,
       "pt_name": "I3",
       "blocks": 6,
       "service": "Deficienta INC",
@@ -171,30 +159,6 @@
       "basis_n": 21,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Voroneţ - bl. A15+A15bis, A22, D8, D7, D6, D5A, D4, D5, D2, D3, D1 • Str Meşterul Manole - bl. D17, D10, D9, D11, D15 • Str Negoiu - bl. D18, D16, D14, D12 • Str Ion Păunescu-Paltin - bl. D13 • Str Dristorului - bl. A21, B14, A23, B13, A20, B7, B14, B20 • Int Arenei - bl. B2, B3"
-    },
-    {
-      "sector": 3,
-      "pt_name": "6 Mărășești",
-      "blocks": 19,
-      "service": "Deficienta INC",
-      "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD.",
-      "estimated_restore": "2026-12-04T23:30",
-      "on_time_probability": 0.37,
-      "basis_n": 1472,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Mircea Vodă - bl. M11, M14, M20bis, M9,M8, M1, M21, M22, M6, M20 • Str Panait Cerna - bl. M5 • Spl Unirii - bl. M3, M4, M12, M19, M10, M15, M7, M18, M16, M13"
-    },
-    {
-      "sector": 3,
-      "pt_name": "4 Dudești",
-      "blocks": 2,
-      "service": "Deficienta INC",
-      "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD.",
-      "estimated_restore": "2026-12-04T23:30",
-      "on_time_probability": 0.37,
-      "basis_n": 1472,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Brăiliţa - bl. D9B, D9A"
     },
     {
       "sector": 4,
