@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-04T15:00:07",
+  "scraped_at": "2026-12-04T16:45:08",
   "status": "ok",
   "outages": [
     {
@@ -35,9 +35,9 @@
       "service": "Oprire INC",
       "cause": "Lucrari in instalatia interioara apartin as. proprietari",
       "estimated_restore": "2026-12-04T16:00",
-      "on_time_probability": 0.333,
-      "basis_n": 3576,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Bodeşti - bl. K8"
     },
     {
@@ -171,18 +171,6 @@
       "basis_n": 6603,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Sg.maj. Vasile Topliceanu - bl. P42B"
-    },
-    {
-      "sector": 6,
-      "pt_name": "MILITARI - 5 Placare - Partial",
-      "blocks": 4,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire -",
-      "estimated_restore": "2026-12-04T19:30",
-      "on_time_probability": 0.259,
-      "basis_n": 27,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Lujerului - bl. 100 • Int Vagonetului - bl. 101 • Str Cupolei - bl. 105, 106"
     },
     {
       "sector": 6,
