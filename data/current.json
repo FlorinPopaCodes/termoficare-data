@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-04T12:00:08",
+  "scraped_at": "2026-12-04T12:15:07",
   "status": "ok",
   "outages": [
     {
@@ -102,18 +102,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "33 Muncii",
-      "blocks": 3,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
-      "estimated_restore": "2026-12-04T23:30",
-      "on_time_probability": 0.334,
-      "basis_n": 4644,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Basarabia - bl.31, 32, 33"
-    },
-    {
-      "sector": 2,
       "pt_name": "20 Pantelimon",
       "blocks": 8,
       "service": "Deficienta INC",
@@ -159,18 +147,6 @@
       "basis_n": 36,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Şos Mihai Bravu - bl. C16, C17, C18, C, C19 • Str Avrig - bl. E2"
-    },
-    {
-      "sector": 2,
-      "pt_name": "P16 Mihai Bravu",
-      "blocks": 8,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
-      "estimated_restore": "2026-12-04T23:30",
-      "on_time_probability": 0.374,
-      "basis_n": 155,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Şos Mihai Bravu - bl.P16-P16A, P16Bis • Bld Ferdinand I - bl.P32, P31, P33, P17 • Str Avrig - bl.P33A • Str Ziduri Între Vii - imob.Nr.11"
     },
     {
       "sector": 2,
