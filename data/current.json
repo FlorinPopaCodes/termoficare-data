@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-04T06:30:07",
+  "scraped_at": "2026-12-04T07:00:07",
   "status": "ok",
   "outages": [
     {
@@ -93,7 +93,7 @@
       "pt_name": "Barbu Vacarescu",
       "blocks": 6,
       "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
       "estimated_restore": "2026-12-04T23:30",
       "on_time_probability": 0.56,
       "basis_n": 1674,
