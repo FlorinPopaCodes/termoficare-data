@@ -1,100 +1,40 @@
 episode_id,sector,pt_name,utility,slip_count
 26efeb1d47a0,1,Ct Luterana,ACC,9
-a0f533aa65e7,2,17-18 Petricani,INC,6
-1e4c9196d69b,4,17 Dolhasca,INC,4
-e5eed24937fb,4,3 Zona II,INC,4
-48393b157061,4,4 Nitu Vasile,INC,4
-b291e344ea39,4,2 Zona I,INC,4
-9f524ed1a43c,4,5 Zona I,INC,4
-38437ff0192e,6,10 Giulești,INC,7
-d7b7155a87d7,6,4 Crivina,INC,7
-8f039e2d577e,6,8 Crivina,INC,7
-faaa05c6a93c,6,B Giulești,INC,7
-d455e886d589,3,1 Labirint,ACC,4
-81f730aeb546,3,1 Labirint,INC,4
-02bf13c05d9f,6,ARTIM SOCOM,INC,5
-e484ea84d829,2,17-18 Petricani,ACC,3
-da3c74bd9c69,6,Prunaru,INC,5
-59c32893bacb,4,1 Bis Zona I,INC,3
-7f1486972403,2,3 Petricani,INC,3
-396e5fab0133,3,4 Labirint,ACC,2
-bb98db1bc374,3,4 Labirint,INC,2
-9f38f71d67c8,6,2 Crivina,INC,3
-4e2d7002b833,6,G3 Giulești,INC,3
-8df27a7558be,6,J Giulești,INC,3
-898385b8b829,2,19 Pantelimon,INC,2
-341c23d7ccba,2,20 Pantelimon,INC,2
-6da400821c40,5,1 Salaj,INC,2
-48028dfeefa0,2,C16 Mihai Bravu,INC,1
-5be5303781dd,2,3 Stefan cel Mare,ACC,1
+a0f533aa65e7,2,17-18 Petricani,INC,8
+59c32893bacb,4,1 Bis Zona I,INC,5
+898385b8b829,2,19 Pantelimon,INC,4
+341c23d7ccba,2,20 Pantelimon,INC,4
 5343670d5568,2,16 Vergului - Partial,INC,0
-388d094a6c81,2,4 Mosilor,INC,2
-3a87f5ca775b,2,1 Cheile Zanoagei,INC,1
-a86a5b277ee9,2,2 Cheile Zanoagei,ACC,1
-af2ac22358e2,2,2 Cheile Zanoagei,INC,1
-0d59ada8e38d,2,3 Cheile Zanoagei,INC,1
-dc6365d14486,2,4 Cheile Zanoagei,INC,1
-5eeadaf56827,2,17 Pantelimon,INC,1
-7c0348ceb10c,2,3 Cheile Zanoagei,ACC,1
-605e4343c578,2,33 Muncii,ACC,1
-4f1e5ee6492d,2,33 Muncii,INC,1
-917498479887,2,4 Cheile Zanoagei,ACC,1
-5b871fd08c96,2,ICB,INC,1
-00088013d8b3,3,4 Theodor Speranţia,INC,2
-b4dba0e7edbb,3,1 Călăraşi,INC,1
-96676e5052c5,3,1 Laborator,INC,1
-56a76966e2a9,3,1 Mărăşeşti,INC,1
-f85cfc782cf5,3,10 Laborator,INC,1
-48b63825e541,3,11 Laborator,INC,1
-5ac8b579b010,3,12Tomis,INC,1
-2b9b7053dbf4,3,13 Foișor,INC,1
-d123c1269bda,3,16 Răcari,INC,1
-109dab8ff8b8,3,17 Răcari,INC,1
-f2f0f68f6710,3,2 Cornul Caprei,INC,1
-62473850e849,3,2 Mărășești,INC,1
-7e2e675bc314,3,2 Nicolae Pascu,INC,1
-84c86fa6ab8e,3,2 Vitan,INC,1
-96c6c51c7948,3,2 Șulea,INC,1
-dd565578e2aa,3,3 Mărăşeşti,INC,1
-f3981c4025c3,3,3 Papiu Ilarian,INC,1
-8213cd3187eb,3,4 Dudești,INC,1
-8c843853bc70,3,4 Mărăşeşti,INC,1
-122c27bcbf24,3,5 Cornul Caprei,INC,1
-140047ff895c,3,5 Mărăşeşti,INC,1
-85e1036d5cfc,3,6 Mărășești,INC,1
-1702c052b794,3,7 Vitan,INC,1
-431d300bc7d9,3,9 Vitan,INC,1
-7188be61d739,3,C3 Căuzaşi,INC,1
-266fcb855765,3,E1,INC,1
-10a58a17f75c,3,E6,INC,1
-b040e466da5e,3,J2 Unirii,INC,1
-5df606c822b6,3,M107,INC,1
-f142c6155771,3,Mihai Bravu Vest,INC,1
-2edc97fe845a,2,3 Petricani,ACC,1
-a12e84447cc1,2,6 Mosilor,INC,2
-7cf24c3a7e5a,2,ALMO,INC,1
-ac01e8b690a6,2,Bl.100,INC,1
-21582e2dfcad,2,ICB,ACC,1
-800a1a0b334e,2,7 Colentina - Partial,ACC,0
-ed12a5cd13dd,6,1 Virtuții,INC,1
-dbff581b5c96,6,13 Liniei,INC,1
-d88833041eaf,6,2 Politehnicii,INC,1
-fbd5402a8813,6,2 Virtuții,INC,1
-e5be16a9da9d,6,SC 3/3 -MODULE TERMICE - Partial,ACC,0
-08ab45ec7491,6,SC 3/3 -MODULE TERMICE - Partial,INC,0
-7470df58f8a1,2,1 Mosilor,ACC,0
-bbca504a6763,2,2 Mosilor,ACC,0
-1634c27baa1a,2,3 Mosilor,ACC,0
-2b05f179c4d7,2,4 Mosilor,ACC,0
-de6a5ac6e812,2,4 Stefan cel Mare,ACC,0
-b2cda14ee3b6,2,5 Mosilor,ACC,0
-b5b83385efe1,2,6 Mosilor,ACC,0
-3cba9025da82,2,7 Mosilor,ACC,0
-95775c644de7,2,Ion Maiorescu,ACC,0
-613f92aecbc4,2,Luncsoara,ACC,0
-ffd7b487ef6d,2,P10 Foisor,ACC,0
-ade98d98161e,2,P7 Foisor,ACC,0
-a0220a186cb0,2,P7A Foisor,ACC,0
-2baab2cf6063,2,P8 Foisor,ACC,0
-db274927ba80,6,MILITARI - 8 Placare,INC,1
-629f0cb6cc13,3,3 Unităţii,INC,0
+388d094a6c81,2,4 Mosilor,INC,4
+4f1e5ee6492d,2,33 Muncii,INC,3
+00088013d8b3,3,4 Theodor Speranţia,INC,5
+109dab8ff8b8,3,17 Răcari,INC,3
+f2f0f68f6710,3,2 Cornul Caprei,INC,3
+dd565578e2aa,3,3 Mărăşeşti,INC,3
+8213cd3187eb,3,4 Dudești,INC,3
+8c843853bc70,3,4 Mărăşeşti,INC,3
+122c27bcbf24,3,5 Cornul Caprei,INC,3
+85e1036d5cfc,3,6 Mărășești,INC,3
+1702c052b794,3,7 Vitan,INC,4
+7188be61d739,3,C3 Căuzaşi,INC,3
+266fcb855765,3,E1,INC,3
+10a58a17f75c,3,E6,INC,3
+5df606c822b6,3,M107,INC,3
+ea4d823cda06,4,1 Zona I,INC,1
+3b4866adb005,2,C16 Mihai Bravu,INC,1
+ad3e7d4f2dcb,2,3 Petricani,INC,1
+3eaabc5ed676,2,33 Muncii,ACC,1
+bd43061b79aa,2,4 Colentina,ACC,1
+dfb828e7596e,2,4 Colentina,INC,1
+ab05bf9c8b3e,4,17 Dolhasca,INC,1
+c8dd83cab7be,4,4 Nitu Vasile,INC,1
+901967b387d7,2,Barbu Vacarescu,INC,1
+12ee8037be45,3,1 Labirint,INC,1
+cde2629a2dd2,3,3 Tomis,INC,1
+17f2fd03842a,3,4 Labirint,INC,1
+a4fedd490dc5,5,3 Petre Ispirescu - Partial,INC,0
+f97fe581b819,1,126-1 Mai,ACC,0
+84c185a1809c,1,126-1 Mai,INC,0
+dfb47db75cc5,1,140 – 1 Mai,INC,0
+406eb2932bf3,1,7-1 Mai,INC,1
+9a94d5b245b2,1,Sandu Aldea,INC,0
