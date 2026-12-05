@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-05T23:30:05",
+  "scraped_at": "2026-12-05T23:45:08",
   "status": "ok",
   "outages": [
     {
@@ -778,10 +778,10 @@
       "blocks": 29,
       "service": "Deficienta INC",
       "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-05T23:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-06T12:00",
+      "on_time_probability": 0.206,
+      "basis_n": 34,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Nicolae Oncescu - bl. 104A, 100, 105, 101, 114, 110, 111, 112,113 • Str Zboina Neagră - bl. 91-95, 116 • Str Porumbacu - bl. 89 • Str Simion Mehedinţi - bl. 98, 99, 117, 90 • Str George Vâlsan - bl. 109, 107, 108 • Str George Mihail Zamfirescu - bl. 102 • Str Grigore Preoteasa - bl. 115A, 115, 97, 96, 118 • Str Ceahlăul - bl. 104, 103, 24, 106, 102A"
     },
     {
@@ -790,10 +790,10 @@
       "blocks": 17,
       "service": "Deficienta INC",
       "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-05T23:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-06T12:00",
+      "on_time_probability": 0.427,
+      "basis_n": 1547,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Liniei - bl. 6C • Str Azurului - bl. 114A, 118A • Str Răsăritului - bl. 1, 4C, 5C, 7C, 116, 117, 118 • Str Velei - bl. 2, 3 • Str George Calboreanu - bl. 115, 119, 120, 122"
     },
     {
@@ -802,10 +802,10 @@
       "blocks": 31,
       "service": "Deficienta INC",
       "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-05T23:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-06T12:00",
+      "on_time_probability": 0.2,
+      "basis_n": 20,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Olăneşti - bl. 76A, 83 • Str Pădureni - bl. 51, 52, 58D, 53A, 53B, 53C, 52 • Str Vintilă Mihăilescu - bl. 78, 54, 55, 56, 57, 58, 59, 77, 80, 79, 44 • Str Zboina Neagră - bl. 81, 74 • Str Ceahlăul - bl. 82, 75, 76 • Cal Crângaşi - bl. 46, 48, 49, 45, 50, 47"
     },
     {
@@ -814,10 +814,10 @@
       "blocks": 15,
       "service": "Deficienta INC",
       "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-05T23:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-06T12:00",
+      "on_time_probability": 0.427,
+      "basis_n": 1547,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Baia de Arieş - bl. 3 sc. 7+8, 7 • Str Baia de Arieş - bl. 5B, 10+10A, 11A+B, 12, 13 • Str Politehnicii - bl. 1, 8, 9, 6 • Ale Politehnicii - bl. 2, 3bis, 4, 5A, 3 sc. 1-6"
     }
   ]
