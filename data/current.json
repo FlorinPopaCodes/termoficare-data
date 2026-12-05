@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-05T18:45:07",
+  "scraped_at": "2026-12-05T19:30:07",
   "status": "ok",
   "outages": [
     {
@@ -522,18 +522,6 @@
     },
     {
       "sector": 3,
-      "pt_name": "10 C5/2",
-      "blocks": 15,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
-      "estimated_restore": "2026-12-05T23:30",
-      "on_time_probability": 0.226,
-      "basis_n": 31,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Feteşti - bl. F1, F2, F3,J16, I25 • Str Feteşti - bl.V12,F4,F5 • Str Jean-Alexandru Steriadi - bl. J14, L17,I19 ,I21 • Ale Ciucea - bl. L18, L19, L20"
-    },
-    {
-      "sector": 3,
       "pt_name": "SC.3C3/1 - Module Termice",
       "blocks": 5,
       "service": "Deficienta INC",
@@ -555,18 +543,6 @@
       "basis_n": 6295,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Solidarităţii - Modul bl.M36A • Str Liviu Rebreanu - Module bl.M13, M14, M15, M16, M24, M36 • Ale Barajul Bistriţei - Module bl. G2, G3, G4"
-    },
-    {
-      "sector": 3,
-      "pt_name": "8C3/2",
-      "blocks": 10,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
-      "estimated_restore": "2026-12-05T23:30",
-      "on_time_probability": 0.111,
-      "basis_n": 27,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Vasile Goldiş - bl.1 • Ale Barajul Rovinari - bl.Y12, Y13 • Ale Barajul Bistriţei - bl.4, Y4, Y5 • Bld 1 Decembrie 1918 - bl.2, 3, 5, Y11"
     },
     {
       "sector": 3,
@@ -594,18 +570,6 @@
     },
     {
       "sector": 3,
-      "pt_name": "U1",
-      "blocks": 4,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
-      "estimated_restore": "2026-12-05T23:30",
-      "on_time_probability": 0.235,
-      "basis_n": 34,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Baba Novac - bl. R1, T1, T2, U1"
-    },
-    {
-      "sector": 3,
       "pt_name": "SC.1Cornisa - Module Termice",
       "blocks": 8,
       "service": "Deficienta INC",
@@ -615,18 +579,6 @@
       "basis_n": 6295,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Barajul Iezeru - Module bl.M1A+B • Ale Barajul Bicaz - Module bl. M2A+B, M3A, M3B, M25A+B, M26 • Bld 1 Decembrie 1918 - Module bl.M27, M28"
-    },
-    {
-      "sector": 3,
-      "pt_name": "21 C5/2",
-      "blocks": 12,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
-      "estimated_restore": "2026-12-05T23:30",
-      "on_time_probability": 0.2,
-      "basis_n": 30,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Poştaşului - bl. 1, 9, 10, 11 • Str Gura Ialomiţei - bl. 8 • Ale Buhuşi - bl. 2, 3, 4, 5, 6, 7, 11"
     },
     {
       "sector": 3,
