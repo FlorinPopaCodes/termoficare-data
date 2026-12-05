@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-05T18:15:08",
+  "scraped_at": "2026-12-05T18:45:07",
   "status": "ok",
   "outages": [
     {
@@ -872,12 +872,12 @@
       "sector": 5,
       "pt_name": "3 Petre Ispirescu",
       "blocks": 16,
-      "service": "Oprire INC",
-      "cause": "Înlocuire conducte încălzire traversare canal distanță bloc P42A - P42B (str.Vasile Topliceanu)",
-      "estimated_restore": "2026-12-05T18:30",
-      "on_time_probability": 0.386,
-      "basis_n": 919,
-      "basis_bucket": "sector_cause_slip",
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-05T23:00",
+      "on_time_probability": 0.35,
+      "basis_n": 60,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Petre Ispirescu - bl. P22B, P22C, P22 • Str Cobadin - bl. P21C1, P21C2, P24 • Str Dumbrava Nouă - bl. P22A,P21B, P25, P41 • Str Moţoc - bl. P21A2, P21A1 • Str Elev Nicolae Popovici - bl. P42 • Str Sg.maj. Vasile Topliceanu - bl. P42B, P42A • Str Sg. maj. Ion Nedeleanu - bl. P40"
     },
     {
@@ -1071,6 +1071,18 @@
       "basis_n": 71,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Poiana Vadului - bl. OD8 • Ale Poiana Cernei - bl. E6, E26,E27 • Bld Timişoara - bl A, B, C, D, E, F, G, H"
+    },
+    {
+      "sector": 6,
+      "pt_name": "4/7",
+      "blocks": 27,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-05T23:30",
+      "on_time_probability": 0.318,
+      "basis_n": 85,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Paşcani - bl. D5, MIIB8/7, D6, 728B, D7, D8 MIIB8/10 • Ale Paşcani - bl. MIIB8/8, MIIB8/9 • Str Drumul Taberei - bl. R6, R5, R4, 727A, TD47, A6, TD48, TD46 • Str Târgu Neamţ - bl.R7, B31, D10 • Str Cetatea Histria - bl.MIIB8/13 • Str Delineşti - bl.B35, A5,TD45, MIIB8/11, MIIB8/12"
     },
     {
       "sector": 6,
