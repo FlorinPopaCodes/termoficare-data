@@ -1,40 +1,47 @@
 episode_id,sector,pt_name,utility,slip_count
-26efeb1d47a0,1,Ct Luterana,ACC,9
-a0f533aa65e7,2,17-18 Petricani,INC,8
-59c32893bacb,4,1 Bis Zona I,INC,5
-898385b8b829,2,19 Pantelimon,INC,4
-341c23d7ccba,2,20 Pantelimon,INC,4
-5343670d5568,2,16 Vergului - Partial,INC,0
-388d094a6c81,2,4 Mosilor,INC,4
-4f1e5ee6492d,2,33 Muncii,INC,3
-00088013d8b3,3,4 Theodor Speranţia,INC,5
-109dab8ff8b8,3,17 Răcari,INC,3
-f2f0f68f6710,3,2 Cornul Caprei,INC,3
-dd565578e2aa,3,3 Mărăşeşti,INC,3
-8213cd3187eb,3,4 Dudești,INC,3
-8c843853bc70,3,4 Mărăşeşti,INC,3
-122c27bcbf24,3,5 Cornul Caprei,INC,3
-85e1036d5cfc,3,6 Mărășești,INC,3
-1702c052b794,3,7 Vitan,INC,4
-7188be61d739,3,C3 Căuzaşi,INC,3
-266fcb855765,3,E1,INC,3
-10a58a17f75c,3,E6,INC,3
-5df606c822b6,3,M107,INC,3
-ea4d823cda06,4,1 Zona I,INC,1
-3b4866adb005,2,C16 Mihai Bravu,INC,1
-ad3e7d4f2dcb,2,3 Petricani,INC,1
-3eaabc5ed676,2,33 Muncii,ACC,1
-bd43061b79aa,2,4 Colentina,ACC,1
-dfb828e7596e,2,4 Colentina,INC,1
-ab05bf9c8b3e,4,17 Dolhasca,INC,1
-c8dd83cab7be,4,4 Nitu Vasile,INC,1
-901967b387d7,2,Barbu Vacarescu,INC,1
-12ee8037be45,3,1 Labirint,INC,1
-cde2629a2dd2,3,3 Tomis,INC,1
-17f2fd03842a,3,4 Labirint,INC,1
-a4fedd490dc5,5,3 Petre Ispirescu - Partial,INC,0
-f97fe581b819,1,126-1 Mai,ACC,0
-84c185a1809c,1,126-1 Mai,INC,0
-dfb47db75cc5,1,140 – 1 Mai,INC,0
-406eb2932bf3,1,7-1 Mai,INC,1
-9a94d5b245b2,1,Sandu Aldea,INC,0
+a0f533aa65e7,2,17-18 Petricani,INC,9
+59c32893bacb,4,1 Bis Zona I,INC,6
+898385b8b829,2,19 Pantelimon,INC,5
+341c23d7ccba,2,20 Pantelimon,INC,5
+ea4d823cda06,4,1 Zona I,INC,2
+3b4866adb005,2,C16 Mihai Bravu,INC,2
+ab05bf9c8b3e,4,17 Dolhasca,INC,2
+c8dd83cab7be,4,4 Nitu Vasile,INC,2
+12ee8037be45,3,1 Labirint,INC,2
+a4fedd490dc5,5,3 Petre Ispirescu - Partial,INC,1
+e388ec2d1852,6,11 Liniei,INC,2
+4fa9dc00bf8c,6,MILITARI - 2 Placare,INC,2
+3d9b1d56f60e,6,MILITARI - 9 Placare,INC,2
+1272751d946d,2,U1 Avrig,INC,1
+9adf4dda4dfb,2,U2 Avrig,INC,1
+cf875f191c68,2,2 Cheile Zanoagei,INC,1
+955d78bbb5b8,2,3 Cheile Zanoagei,INC,1
+307ce00f5b10,2,4 Cheile Zanoagei,INC,1
+33cdf86c0778,2,4 Socului,INC,1
+3ac7d36f0271,2,5 Colentina,INC,1
+3c4400926a93,3,1 Labirint,ACC,1
+f1f0ba00593a,2,1 Cheile Zanoagei,INC,1
+68183e3bc56b,2,2 Voiniceni,INC,1
+8e063cb93c1c,6,11 Mărgelelor,INC,1
+87072d62c09f,6,12 Maratonului,INC,1
+ed17d3a27815,6,15 Apusului,INC,1
+68de45f4f7f0,3,16 C5/2,INC,0
+5baddb8af563,3,21 C5/2,INC,0
+aa322091b5c6,3,4X,INC,0
+5ec65376785f,3,8C3/2,INC,0
+735e48b1d847,3,SC.1Cornisa - Module Termice,INC,0
+fc71b4a128f6,3,SC.2Viisoara - Module Termice,INC,0
+ee89b80e5a0b,3,SC.3C3/1 - Module Termice,INC,0
+901cea8c8652,3,SC.4C3/2 - Module Termice,INC,0
+518152c9d201,3,SC.6C3/2 - Module Termice,INC,0
+ace139dc20d1,3,SC.G2 - Module Termice,INC,0
+57629cbc5989,3,SC.G3 - Module Termice,INC,0
+2bcd143f2e3c,2,23 Baicului,INC,1
+49ed4075f8bf,2,3 Petricani,ACC,1
+7d58969c8091,2,3 Petricani,INC,1
+126f01e3bb2e,2,3 Vaselor,INC,0
+e90c225956cd,2,P16 Mihai Bravu,INC,0
+7e76a3b7eee9,3,3 Labirint,ACC,0
+467b9489bf06,3,3 Labirint,INC,0
+0227b398de0f,3,4 Labirint,ACC,0
+4115ba999c19,3,4 Labirint,INC,0
