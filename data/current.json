@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-05T06:30:08",
+  "scraped_at": "2026-12-05T07:30:09",
   "status": "ok",
   "outages": [
     {
@@ -99,6 +99,18 @@
       "basis_n": 4647,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Amiral Ioan Murgescu - bl.401 • Şos Pantelimon - bl.404-405, 400, 402A, 403A, 402, 403 • Str Baicului - bl.401A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "U2 Avrig",
+      "blocks": 1,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
+      "estimated_restore": "2026-12-05T12:00",
+      "on_time_probability": 0.479,
+      "basis_n": 48,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Avrig - bl.U2"
     },
     {
       "sector": 2,
