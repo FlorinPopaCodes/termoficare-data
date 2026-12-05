@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-06T00:30:08",
+  "scraped_at": "2026-12-06T01:15:08",
   "status": "ok",
   "outages": [
     {
@@ -366,18 +366,6 @@
     },
     {
       "sector": 3,
-      "pt_name": "S14",
-      "blocks": 11,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
-      "estimated_restore": "2026-12-07T12:00",
-      "on_time_probability": 0.492,
-      "basis_n": 63,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Theodor D. Speranţia - bl. S24, S25, S26, S27,S28 • Bld Decebal - bl. S12, S12A, S12B, S13, S14, S15"
-    },
-    {
-      "sector": 3,
       "pt_name": "3 Mărăşeşti",
       "blocks": 10,
       "service": "Deficienta INC",
@@ -423,30 +411,6 @@
       "basis_n": 53,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Vlad Judeţul - bl. V12, V13, V14A, V11 • Cal Vitan - bl. V14B, V16B, V16A, V15 • Str Agatha Bârsescu - bl. V19 • Str Brăiliţa - bl. V17, V10, V18"
-    },
-    {
-      "sector": 3,
-      "pt_name": "13 Tomis",
-      "blocks": 17,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
-      "estimated_restore": "2026-12-07T12:00",
-      "on_time_probability": 0.439,
-      "basis_n": 57,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Istriei - bl. 3A, 3E, 3D, 19D, 3E1, 19C, 3E2, C7 • Str Sold. Iosif Ion - bl. 3B • Ale Râmnicu Sărat - bl. 3C, 19, 19A, 20I, 20F, 19B, imob. Parohie • Str Segovia - bl. C8 • Str Schitului -"
-    },
-    {
-      "sector": 3,
-      "pt_name": "4 Mărăşeşti",
-      "blocks": 11,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
-      "estimated_restore": "2026-12-07T12:00",
-      "on_time_probability": 0.291,
-      "basis_n": 55,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Dimitrie Anghel - bl. M59 • Str Panait Cerna - bl. M43, M57, M56, M58, M28 • Str Nerva Traian - Grădinița nr. 81 • Bld Octavian Goga - bl. M60I, M24, M26, M25, M23"
     },
     {
       "sector": 3,
