@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-05T06:00:07",
+  "scraped_at": "2026-12-05T06:30:08",
   "status": "ok",
   "outages": [
     {
@@ -90,18 +90,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "2 Voiniceni",
-      "blocks": 26,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
-      "estimated_restore": "2026-12-05T12:00",
-      "on_time_probability": 0.543,
-      "basis_n": 35,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Chişinău - bl.M7; M8; M9 • Str Cernăuţi - bl. M10, B28, M10A; B27 • Str Herţa - bl.D2, B29, J2, X1, X2, X3, X4; • Str Pescăruşului - bl.B26, D6 ; J1; D5; B25; D4; B24 • Ale Codlea - bl.D3, D1, J3, D7"
-    },
-    {
-      "sector": 2,
       "pt_name": "20 Pantelimon",
       "blocks": 8,
       "service": "Deficienta INC",
@@ -111,30 +99,6 @@
       "basis_n": 4647,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Amiral Ioan Murgescu - bl.401 • Şos Pantelimon - bl.404-405, 400, 402A, 403A, 402, 403 • Str Baicului - bl.401A"
-    },
-    {
-      "sector": 2,
-      "pt_name": "U2 Avrig",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
-      "estimated_restore": "2026-12-05T12:00",
-      "on_time_probability": 0.479,
-      "basis_n": 48,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Avrig - bl.U2"
-    },
-    {
-      "sector": 2,
-      "pt_name": "U1 Avrig",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
-      "estimated_restore": "2026-12-05T12:00",
-      "on_time_probability": 0.533,
-      "basis_n": 45,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Avrig - bl.U1"
     },
     {
       "sector": 2,
@@ -173,40 +137,16 @@
       "zone_raw": "• Str Slt. Gheorghe Stănescu - bl.219, 213, 212 • Str Slt. Dima Cristescu - bl.216, 215, 218, 217, 222, 221, 220, 214 • Şos Iancului - bl.104, 105A • Şos Pantelimon - bl.211, 209A, 210, 209, 210A"
     },
     {
-      "sector": 2,
-      "pt_name": "4 Socului",
-      "blocks": 11,
+      "sector": 3,
+      "pt_name": "10 C5/2",
+      "blocks": 15,
       "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
       "estimated_restore": "2026-12-05T12:00",
-      "on_time_probability": 0.731,
-      "basis_n": 26,
+      "on_time_probability": 0.226,
+      "basis_n": 31,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Chişinău - bl.M15, M13, M14.sc.1,2, M23 • Str Cernăuţi - bl.M12, M11Bis • Bld Basarabia - bl.M22, M21 • Str Pescăruşului - .bl.M16, M11, M20"
-    },
-    {
-      "sector": 2,
-      "pt_name": "3 Vaselor",
-      "blocks": 18,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
-      "estimated_restore": "2026-12-05T12:00",
-      "on_time_probability": 0.45,
-      "basis_n": 151,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Şos Mihai Bravu - bl.P3, P30A, 4, 4Bis, P14, P12, P15Bis, P15, P13 • Str Pictor Oscar Obedeanu - imob.Nr.18 • Ale Avrig - bl.P4, P5, P6, P18Bis, P30, P18, P19Bis, P19"
-    },
-    {
-      "sector": 2,
-      "pt_name": "23 Baicului",
-      "blocks": 23,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CET SUD",
-      "estimated_restore": "2026-12-05T12:00",
-      "on_time_probability": 0.553,
-      "basis_n": 94,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Tâmpa - bl.1B, 1C, 3C,11 • Str Fântânica - bl.7B, 8 • Str Baicului - bl. 2, 4, 5B, 1A, 5A; 3A • Str Costache Conachi - bl.6C, 5E, 6B, 5C, 6A, 5D, 7A • Ale Cislău - bl.3B, 3D, 3E, 9B, 9C"
+      "zone_raw": "• Ale Feteşti - bl. F1, F2, F3,J16, I25 • Str Feteşti - bl.V12,F4,F5 • Str Jean-Alexandru Steriadi - bl. J14, L17,I19 ,I21 • Ale Ciucea - bl. L18, L19, L20"
     },
     {
       "sector": 3,
