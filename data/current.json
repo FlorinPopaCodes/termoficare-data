@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-06T19:30:08",
+  "scraped_at": "2026-12-06T20:00:08",
   "status": "ok",
   "outages": [
     {
@@ -80,7 +80,7 @@
       "sector": 2,
       "pt_name": "5 Mosilor",
       "blocks": 15,
-      "service": "Deficienta ACC",
+      "service": "Oprire ACC",
       "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
       "estimated_restore": "2026-12-06T23:00",
       "on_time_probability": 0.557,
@@ -786,10 +786,22 @@
     },
     {
       "sector": 5,
+      "pt_name": "5 Petre Ispirescu",
+      "blocks": 7,
+      "service": "Deficienta INC",
+      "cause": "Lipsă parametrii încălzire livrați de CTE Grozăvești",
+      "estimated_restore": "2026-12-07T12:00",
+      "on_time_probability": 0.444,
+      "basis_n": 72,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Conţeşti - bl. P83 • Str Dorneasca - bl. P79, P80, Liceul Odobleja • Str Mihail Sebastian - bl. S4, S5 • Str Sg. maj. Ion Nedeleanu - bl. P76"
+    },
+    {
+      "sector": 5,
       "pt_name": "2 Sălaj",
       "blocks": 14,
       "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare apă caldă de consum și încălzire",
+      "cause": "Lipsă parametrii apă caldă de consum și încălzire livrați de CTE Grozăvești",
       "estimated_restore": "2026-12-07T12:00",
       "on_time_probability": 0.327,
       "basis_n": 893,
@@ -801,12 +813,24 @@
       "pt_name": "1 Salaj",
       "blocks": 25,
       "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare apă caldă de consum și încălzire",
+      "cause": "Lipsă parametrii apă caldă de consum și încălzire livrați de CTE Grozăvești",
       "estimated_restore": "2026-12-07T12:00",
       "on_time_probability": 0.327,
       "basis_n": 893,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Pricopan - 51 • Şos Sălaj - 50A,122B, • Str Dunavăţ - 57,58,59,60,61A,65,60A,61 • Str Teliţa - 52A,56,66A,120,121,116,122A,119C • Cal Ferentari - 117,119A,70A+B,119B,119D,117A"
+    },
+    {
+      "sector": 5,
+      "pt_name": "3 Sebastian",
+      "blocks": 6,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsă parametrii apă caldă de consum și încălzire livrați de CTE Grozăvești",
+      "estimated_restore": "2026-12-07T12:00",
+      "on_time_probability": 0.309,
+      "basis_n": 55,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Int Aurel Ciurea - bl. S41 • Str Maria Cunţan - bl. S40, S42, S43, S44 • Str Samuil Vulcan - bl. S45"
     },
     {
       "sector": 6,
