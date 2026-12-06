@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-06T11:00:07",
+  "scraped_at": "2026-12-06T11:30:08",
   "status": "ok",
   "outages": [
     {
@@ -186,18 +186,6 @@
     },
     {
       "sector": 3,
-      "pt_name": "12Tomis",
-      "blocks": 26,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
-      "estimated_restore": "2026-12-07T12:00",
-      "on_time_probability": 0.714,
-      "basis_n": 21,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Tudor Gheorghe Bogdan - bl. 21G, 21, 21F, 20B, 20B1, 20A, 22C, • Str Istriei - bl. 21E, 21C, 21D, • Str Danubiu - bl. 20E, 17, 20H, 20G • Bld Râmnicu Sărat - bl. 21B, 21A, 16, 20, 20J • Str Râmnicu Vâlcea - bl. 20C, 23, 22A, 20D, 22B, 16, 17"
-    },
-    {
-      "sector": 3,
       "pt_name": "3 Mărăşeşti",
       "blocks": 10,
       "service": "Deficienta INC",
@@ -207,18 +195,6 @@
       "basis_n": 37,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Ştefan Octavian Iosif - bl. M51, M54 • Str Panait Cerna - bl. M53, M52 • Str Nerva Traian - bl. M37, M36, M39, M55, M38 • Bld Octavian Goga - bl. M42, M61 • Str Alexandru Vlahuţă - bl. M49, M50"
-    },
-    {
-      "sector": 3,
-      "pt_name": "1 Călăraşi",
-      "blocks": 8,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
-      "estimated_restore": "2026-12-07T12:00",
-      "on_time_probability": 0.333,
-      "basis_n": 27,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Cal Călăraşi - Cal. Călăraşi bl. 50, 70, 68, 65, 49, 71, 67, 66,"
     },
     {
       "sector": 3,
@@ -351,42 +327,6 @@
       "basis_n": 1263,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Perişoru - bl. H34, H35, H36 • Ale Giurgeni - bl.F6, F7, F8, F9, F10, F11, F12, F13, F14 • Str Gura Ialomiţei - bl. PC8, PC9, PC10, PC11,H33,H32 PC12, H28, H29, H30, H31 • Str Feteşti - bl. V13, H27"
-    },
-    {
-      "sector": 3,
-      "pt_name": "3 Labirint",
-      "blocks": 7,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare încălzire si apa calda de consum furnizați de către CTE SUD.",
-      "estimated_restore": "2026-12-07T12:00",
-      "on_time_probability": 0.485,
-      "basis_n": 1263,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Matei Basarab - bl. 119bis, L121, L118A, L116A • Str Labirint - bl. L117, L119, L117bis"
-    },
-    {
-      "sector": 3,
-      "pt_name": "1 Labirint",
-      "blocks": 5,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare încălzire si apa calda de consum furnizați de către CTE SUD.",
-      "estimated_restore": "2026-12-07T12:00",
-      "on_time_probability": 0.224,
-      "basis_n": 49,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Matei Basarab - bl. L111A, L109, L108, L109bis, L110"
-    },
-    {
-      "sector": 3,
-      "pt_name": "4 Labirint",
-      "blocks": 5,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametrii pentru livrare încălzire si apa calda de consum furnizați de către CTE SUD.",
-      "estimated_restore": "2026-12-07T12:00",
-      "on_time_probability": 0.238,
-      "basis_n": 21,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Matei Basarab - bl. L112, L112A, L113A, L113 • Str Traian - bl. L112B"
     },
     {
       "sector": 4,
