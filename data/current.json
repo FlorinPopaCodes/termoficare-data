@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-06T14:45:08",
+  "scraped_at": "2026-12-06T15:00:08",
   "status": "ok",
   "outages": [
     {
@@ -441,8 +441,8 @@
       "pt_name": "SC 6/2 - MODULE TERMICE - Partial",
       "blocks": 8,
       "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar - BL. Z27-Str Braşov",
-      "estimated_restore": "2026-12-06T15:00",
+      "cause": "Depistare si remediere avarie retea primara conducta preizolata",
+      "estimated_restore": "2026-12-07T00:00",
       "on_time_probability": 0.388,
       "basis_n": 49,
       "basis_bucket": "pt_cause_slip",
@@ -453,8 +453,8 @@
       "pt_name": "SC 5/2 - MODULE TERMICE - Partial",
       "blocks": 2,
       "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar - BL. Z27-Str Braşov",
-      "estimated_restore": "2026-12-06T15:00",
+      "cause": "Depistare si remediere avarie retea primara conducta preizolata",
+      "estimated_restore": "2026-12-07T00:00",
       "on_time_probability": 0.561,
       "basis_n": 41,
       "basis_bucket": "pt_cause_slip",
