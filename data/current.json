@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-06T15:00:08",
+  "scraped_at": "2026-12-06T15:15:08",
   "status": "ok",
   "outages": [
     {
@@ -442,7 +442,7 @@
       "blocks": 8,
       "service": "Oprire ACC/INC",
       "cause": "Depistare si remediere avarie retea primara conducta preizolata",
-      "estimated_restore": "2026-12-07T00:00",
+      "estimated_restore": "2026-12-07T23:30",
       "on_time_probability": 0.388,
       "basis_n": 49,
       "basis_bucket": "pt_cause_slip",
@@ -454,7 +454,7 @@
       "blocks": 2,
       "service": "Oprire ACC/INC",
       "cause": "Depistare si remediere avarie retea primara conducta preizolata",
-      "estimated_restore": "2026-12-07T00:00",
+      "estimated_restore": "2026-12-07T23:30",
       "on_time_probability": 0.561,
       "basis_n": 41,
       "basis_bucket": "pt_cause_slip",
