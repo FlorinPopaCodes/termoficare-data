@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-06T11:45:07",
+  "scraped_at": "2026-12-06T12:30:08",
   "status": "ok",
   "outages": [
     {
@@ -411,6 +411,30 @@
       "basis_n": 1580,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Străduinţei - bl. A3, A4, A5, D2, D3, PE1, R5 • Ale Terasei - bl. A1, A2, D1, E1, E2, E3, PE2, PE3, R2 • Str Emil Racoviţă - bl. I9, R19, U1"
+    },
+    {
+      "sector": 6,
+      "pt_name": "SC 6/2 - MODULE TERMICE - Partial",
+      "blocks": 8,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie circuit primar - BL. Z27-Str Braşov",
+      "estimated_restore": "2026-12-06T15:00",
+      "on_time_probability": 0.388,
+      "basis_n": 49,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Bucşeneşti - bl.E8 • Str Braşov - bl.E9, E10, Z27 • Ale Valea Florilor - bl. E7, Z7"
+    },
+    {
+      "sector": 6,
+      "pt_name": "SC 5/2 - MODULE TERMICE - Partial",
+      "blocks": 2,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie circuit primar - BL. Z27-Str Braşov",
+      "estimated_restore": "2026-12-06T15:00",
+      "on_time_probability": 0.561,
+      "basis_n": 41,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Braşov - bl.P12 • Ale Valea Florilor - bl. P11"
     },
     {
       "sector": 6,
