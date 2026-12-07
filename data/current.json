@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-07T06:30:08",
+  "scraped_at": "2026-12-07T07:00:18",
   "status": "ok",
   "outages": [
     {
@@ -54,18 +54,6 @@
     },
     {
       "sector": 1,
-      "pt_name": "Floreasca",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii livrati de CTE GROZAVESTI",
-      "estimated_restore": "2026-12-07T09:00",
-      "on_time_probability": 0.25,
-      "basis_n": 72,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Cal Floreasca - bl.1F"
-    },
-    {
-      "sector": 1,
       "pt_name": "1 Banu Manta",
       "blocks": 10,
       "service": "Deficienta INC",
@@ -75,18 +63,6 @@
       "basis_n": 26,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Maior Alexandru Câmpeanu - bl. 37 • Bld Banul Manta - bl. 34, 32, 30, 31, imobil Nr.33, 61 • Str Frosa Sarandy - bl. 33 • Str G-ral Barbu Vlădoianu - bl. 35, 36"
-    },
-    {
-      "sector": 1,
-      "pt_name": "Beller Bitolia",
-      "blocks": 11,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii livrati de CTE GROZAVESTI",
-      "estimated_restore": "2026-12-07T09:00",
-      "on_time_probability": 0.25,
-      "basis_n": 48,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str N. Constantinescu - bl. 9, 11, 11A • Str Lt. D. Darian - bl. 11B, 23 • Str Lt. Radu Beller - bl. 20, 22 • Str Gen. Andrei Popovici - bl. 6, 1+1B • Str Ştefan Protopopescu - bl. 24 • Str Puţul lui Zamfir - bl. 20A"
     },
     {
       "sector": 1,
