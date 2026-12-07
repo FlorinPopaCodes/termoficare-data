@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-07T13:15:08",
+  "scraped_at": "2026-12-07T13:30:09",
   "status": "ok",
   "outages": [
     {
@@ -15,30 +15,6 @@
       "basis_n": 29,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Giuleşti -"
-    },
-    {
-      "sector": 1,
-      "pt_name": "3 Aviatiei",
-      "blocks": 27,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri livrati de CTE GROZAVESTI",
-      "estimated_restore": "2026-12-07T14:00",
-      "on_time_probability": 0.277,
-      "basis_n": 166,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Căpâlna - bl. 15M, 14D+14E, 15B, 15J, 15K, 15A, 15L, 16H, 16I • Str Cpt. Alexandru Şerbănescu - bl. 14B, SERBANESCU 12-14, 14C, 16A, 16C • Str Avionului - bl. 16J, 15H, 15D, 15F, 15E • Str Aripilor - bl. 15C , STAR • Str Siriului - bl. 16J, 16F, 16E • Str Prometeu - bl. 14F, 16G, 16D"
-    },
-    {
-      "sector": 1,
-      "pt_name": "5 Aviatiei",
-      "blocks": 12,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri livrati de CTE GROZAVESTI",
-      "estimated_restore": "2026-12-07T14:00",
-      "on_time_probability": 0.274,
-      "basis_n": 212,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Cpt. Alexandru Şerbănescu - bl. 17A, 17B, 18A, 19A, 19B, 19F, 19G • Str Siriului - bl. 17C, 17D, 18B, 19D, 19E"
     },
     {
       "sector": 2,
@@ -834,18 +810,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "3 Nitu Vasile - Partial",
-      "blocks": 23,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-07T15:00",
-      "on_time_probability": 0.466,
-      "basis_n": 6094,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Donea Diana Alexandra - bl. 32"
-    },
-    {
-      "sector": 4,
       "pt_name": "3 Zona I - Partial",
       "blocks": 2,
       "service": "Oprire ACC",
@@ -1227,30 +1191,6 @@
       "basis_n": 72,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Nicolae Filimon - bl. 15 sc. 2, 16, 17, 18 • Str George Mihail Zamfirescu - bl. 19A, 22, 22A • Str Ceahlăul - bl. 14, 15 sc. 1, 18, 19 • Cal Crângaşi - bl. 1, 2, 3, 4, 5, 6, 7, 11, 11A, 11B, 12, 13, 20, 21"
-    },
-    {
-      "sector": 6,
-      "pt_name": "SC 2/3 - MODULE TERMICE - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie în modulul termic pe circuitul primar",
-      "estimated_restore": "2026-12-07T13:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Drumul Taberei - bl. OS6"
-    },
-    {
-      "sector": 6,
-      "pt_name": "11/4 - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-07T12:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Valea Oltului - bl.M41"
     },
     {
       "sector": 6,
