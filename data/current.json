@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-07T18:15:08",
+  "scraped_at": "2026-12-07T18:45:08",
   "status": "ok",
   "outages": [
     {
@@ -990,18 +990,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "3 Zona I - Partial",
-      "blocks": 2,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-07T18:30",
-      "on_time_probability": 0.466,
-      "basis_n": 6094,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Ornamentului - bl. E7 • Str Emil Racoviţă - bl. U3"
-    },
-    {
-      "sector": 4,
       "pt_name": "Complex Comercial",
       "blocks": 4,
       "service": "Oprire ACC/INC",
@@ -1278,6 +1266,18 @@
     },
     {
       "sector": 5,
+      "pt_name": "4 Petre Ispirescu",
+      "blocks": 11,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie circuit primar",
+      "estimated_restore": "2026-12-08T23:00",
+      "on_time_probability": 0.414,
+      "basis_n": 58,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Lacul Plopului - bl. P75 • Str Dorneasca - bl. P78 , P58, P62, P59, P63 • Str Novaci - bl. P78A, P60, P57, P61, P65"
+    },
+    {
+      "sector": 5,
       "pt_name": "SRI PARCHET",
       "blocks": 1,
       "service": "Oprire ACC/INC",
@@ -1287,6 +1287,18 @@
       "basis_n": 55,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Libertăţii - Nr. 14 - instituţie"
+    },
+    {
+      "sector": 5,
+      "pt_name": "5 Petre Ispirescu",
+      "blocks": 7,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie circuit primar",
+      "estimated_restore": "2026-12-08T23:00",
+      "on_time_probability": 0.556,
+      "basis_n": 54,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Conţeşti - bl. P83 • Str Dorneasca - bl. P79, P80, Liceul Odobleja • Str Mihail Sebastian - bl. S4, S5 • Str Sg. maj. Ion Nedeleanu - bl. P76"
     },
     {
       "sector": 5,
