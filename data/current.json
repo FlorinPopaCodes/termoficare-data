@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-07T15:15:07",
+  "scraped_at": "2026-12-07T15:30:08",
   "status": "ok",
   "outages": [
     {
@@ -726,6 +726,18 @@
     },
     {
       "sector": 4,
+      "pt_name": "6 Mărășești",
+      "blocks": 19,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie in CentralaTermica, circuit apa calda de consum",
+      "estimated_restore": "2026-12-07T21:30",
+      "on_time_probability": 0.466,
+      "basis_n": 6094,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Bld Mircea Vodă - bl. M11, M14, M20bis, M9,M8, M1, M21, M22, M6, M20 • Str Panait Cerna - bl. M5 • Spl Unirii - bl. M3, M4, M12, M19, M10, M15, M7, M18, M16, M13"
+    },
+    {
+      "sector": 4,
       "pt_name": "V.S.Sud",
       "blocks": 11,
       "service": "Oprire ACC/INC",
@@ -887,9 +899,9 @@
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
       "estimated_restore": "2026-12-07T15:30",
-      "on_time_probability": 0.466,
-      "basis_n": 6094,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Ale Ornamentului - bl. E7 • Str Emil Racoviţă - bl. U3"
     },
     {
