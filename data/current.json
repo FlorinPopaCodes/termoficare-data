@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-07T10:00:07",
+  "scraped_at": "2026-12-07T10:15:08",
   "status": "ok",
   "outages": [
     {
@@ -639,6 +639,18 @@
       "basis_n": 37,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Şos Pantelimon - bl.41, 46, 47"
+    },
+    {
+      "sector": 3,
+      "pt_name": "2Catelu",
+      "blocks": 9,
+      "service": "Oprire INC",
+      "cause": "Lipsă alimentare cu energie electrică la punctul termic",
+      "estimated_restore": "2026-12-07T12:00",
+      "on_time_probability": 0.291,
+      "basis_n": 1699,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Int Tropicelor - • Str Gruiul Argeşului - bl. 31A, 31B, MC5 • Str Câmpia Libertăţii - bl. 1C3, MC1, MC2, MC3, MC4, MC6"
     },
     {
       "sector": 3,
