@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-07T21:15:08",
+  "scraped_at": "2026-12-07T22:00:07",
   "status": "ok",
   "outages": [
     {
@@ -183,18 +183,6 @@
       "basis_n": 69,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Şos Ştefan cel Mare - bl.32, 37, 31, 30"
-    },
-    {
-      "sector": 2,
-      "pt_name": "6 Colentina",
-      "blocks": 29,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
-      "estimated_restore": "2026-12-07T23:30",
-      "on_time_probability": 0.427,
-      "basis_n": 143,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Doamna Ghica - bl.62 • Str Deva - imob. Nr. 5, 7, 3 • Str Trei Scaune - imob. Nr. 4, 7, 9, 11, 13, 17, 19, 21, 12 • Str Oradea - imob. Nr.5, 16, 54, 52, 56, 66 • Str Odorhei - imob. Nr. 12, 16, 60, 62, 64, • Şos Colentina - bl.10, 9A,9B, 9C"
     },
     {
       "sector": 2,
@@ -651,6 +639,18 @@
       "basis_n": 183,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Tâmpa - bl.1B, 1C, 3C,11 • Str Fântânica - bl.7B, 8 • Str Baicului - bl. 2, 4, 5B, 1A, 5A; 3A • Str Costache Conachi - bl.6C, 5E, 6B, 5C, 6A, 5D, 7A • Ale Cislău - bl.3B, 3D, 3E, 9B, 9C"
+    },
+    {
+      "sector": 3,
+      "pt_name": "1 C3/1",
+      "blocks": 20,
+      "service": "Oprire ACC",
+      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic - Int. Bădeni",
+      "estimated_restore": "2026-12-08T05:00",
+      "on_time_probability": 0.565,
+      "basis_n": 46,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Int Horbotei - bl. M1, M2, T3, T4, G5, M10 • Int Bârsei - bl. G3, G4, G6, G7, G8 • Int Bădeni - bl. G1, G2, T5, T6, M13, M13A, M18, M19, M61"
     },
     {
       "sector": 3,
@@ -1722,6 +1722,18 @@
     },
     {
       "sector": 6,
+      "pt_name": "B Giulești",
+      "blocks": 14,
+      "service": "Deficienta ACC",
+      "cause": "Lipsa parametri pentru livrare apa calda de consum din cauza CET Grivita.",
+      "estimated_restore": "2026-12-07T23:30",
+      "on_time_probability": 0.383,
+      "basis_n": 81,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Cal Giuleşti - bl. A, B20, B, B19, D2, E2, B21, D1, B3, C, B2, B1 • Str Plaviei - Imobil Str. Plaviei nr. 5"
+    },
+    {
+      "sector": 6,
       "pt_name": "8 Crivina",
       "blocks": 29,
       "service": "Deficienta ACC",
@@ -1731,6 +1743,18 @@
       "basis_n": 195,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Nicolae Oncescu - bl. 104A, 100, 105, 101, 114, 110, 111, 112,113 • Str Zboina Neagră - bl. 91-95, 116 • Str Porumbacu - bl. 89 • Str Simion Mehedinţi - bl. 98, 99, 117, 90 • Str George Vâlsan - bl. 109, 107, 108 • Str George Mihail Zamfirescu - bl. 102 • Str Grigore Preoteasa - bl. 115A, 115, 97, 96, 118 • Str Ceahlăul - bl. 104, 103, 24, 106, 102A"
+    },
+    {
+      "sector": 6,
+      "pt_name": "4 Crivina",
+      "blocks": 31,
+      "service": "Deficienta ACC",
+      "cause": "Lipsa parametri pentru livrare apa calda de consum din cauza CET Grivita.",
+      "estimated_restore": "2026-12-07T23:30",
+      "on_time_probability": 0.304,
+      "basis_n": 125,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Olăneşti - bl. 76A, 83 • Str Pădureni - bl. 51, 52, 58D, 53A, 53B, 53C, 52 • Str Vintilă Mihăilescu - bl. 78, 54, 55, 56, 57, 58, 59, 77, 80, 79, 44 • Str Zboina Neagră - bl. 81, 74 • Str Ceahlăul - bl. 82, 75, 76 • Cal Crângaşi - bl. 46, 48, 49, 45, 50, 47"
     },
     {
       "sector": 6,
@@ -1938,6 +1962,18 @@
     },
     {
       "sector": 6,
+      "pt_name": "B Giulești",
+      "blocks": 14,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire din cauza CET Grivita",
+      "estimated_restore": "2026-12-07T23:00",
+      "on_time_probability": 0.383,
+      "basis_n": 81,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Cal Giuleşti - bl. A, B20, B, B19, D2, E2, B21, D1, B3, C, B2, B1 • Str Plaviei - Imobil Str. Plaviei nr. 5"
+    },
+    {
+      "sector": 6,
       "pt_name": "2 Crivina",
       "blocks": 33,
       "service": "Deficienta INC",
@@ -1983,6 +2019,18 @@
       "basis_n": 181,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Giuleşti - bl. Z1, Z2, Z3, OD4 • Str Prunaru - bl. 6, 7, 9, OD5,8"
+    },
+    {
+      "sector": 6,
+      "pt_name": "J Giulești",
+      "blocks": 15,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire din cauza CET Grivita",
+      "estimated_restore": "2026-12-07T23:00",
+      "on_time_probability": 0.436,
+      "basis_n": 101,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Ruşeţu - bl. G15, G14, G13 • Bld Constructorilor - bl. G19+20, H3, J3, G17+18, G16, J1, I, H1, H2, 31, 29, 21, 23, 27, 33"
     },
     {
       "sector": 6,
