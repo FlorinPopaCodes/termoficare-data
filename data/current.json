@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T12:45:09",
+  "scraped_at": "2026-12-08T13:00:10",
   "status": "ok",
   "outages": [
     {
@@ -779,9 +779,9 @@
       "service": "Oprire ACC",
       "cause": "Remediere avarie în punctul termic pe circuitul de apă caldă de consum",
       "estimated_restore": "2026-12-08T13:00",
-      "on_time_probability": 0.438,
-      "basis_n": 96,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Bld Tineretului - bl. 53, 54, 57, 58, 64, 65, 66 • Str Baladei - bl. 55, 56, 59, 60, 61, 61A, 73 • Cal Văcăreşti - bl. 62, 63, 67, 68, 71, 72A, 72B • Str Cărămidarii de Jos - bl. 74A, 74B"
     },
     {
@@ -1359,30 +1359,6 @@
       "basis_n": 41,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Dumbrava Nouă - bl. S16, S17, S18, S19, S22 • Str Mihail Sebastian - bl. S6, S7, S8, S10, S10A, S11, S12, S13, S14, S20, S21 • Str Novaci - bl. S9, S9A, S15, S23"
-    },
-    {
-      "sector": 6,
-      "pt_name": "SC 6/2 - MODULE TERMICE - Partial",
-      "blocks": 1,
-      "service": "Oprire INC",
-      "cause": "Mentenanță instalație interioară în modul termic pentru circuit incalzire",
-      "estimated_restore": "2026-12-08T13:00",
-      "on_time_probability": 0.366,
-      "basis_n": 2364,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Braşov - bl. Z27"
-    },
-    {
-      "sector": 6,
-      "pt_name": "SC 1/2 - MODULE TERMICE - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie în modul termic pe circuitul primar",
-      "estimated_restore": "2026-12-08T13:00",
-      "on_time_probability": 0.415,
-      "basis_n": 11021,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Poiana Cernei - bl. Z4"
     },
     {
       "sector": 6,
