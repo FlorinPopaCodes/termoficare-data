@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T13:15:08",
+  "scraped_at": "2026-12-08T13:45:08",
   "status": "ok",
   "outages": [
     {
@@ -15,18 +15,6 @@
       "basis_n": 85,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str N. Constantinescu - bl. 15A, 14, 14A, 16, 16A, 13, 15, imob.Nr.60 • Str Lt. D. Darian - Nr.27 • Str George Călinescu - bl. 17, 17A, 19A, 20B, 20A • Str Gen. Andrei Popovici - bl. 8, 7, 8A, 7A, imob.Nr.65, 41 • Str Constantin D. Aricescu - bl. 21, 20 • Str Ştefan Protopopescu - bl. 3, 4, 2"
-    },
-    {
-      "sector": 1,
-      "pt_name": "2 Aviatiei - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-08T15:30",
-      "on_time_probability": 0.406,
-      "basis_n": 32,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Aripilor - bl. 6F"
     },
     {
       "sector": 1,
@@ -1367,9 +1355,9 @@
       "service": "Oprire ACC",
       "cause": "Avarie Apa Nova , lipsa alimentare cu apa rece la Centrala Termica",
       "estimated_restore": "2026-12-08T13:30",
-      "on_time_probability": 0.415,
-      "basis_n": 11021,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Cetatea de Baltă - Bl 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11"
     },
     {
