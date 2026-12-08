@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T22:45:08",
+  "scraped_at": "2026-12-08T23:00:08",
   "status": "ok",
   "outages": [
     {
@@ -2559,30 +2559,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "6 Zona II",
-      "blocks": 5,
-      "service": "Deficienta ACC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum-Lucrari POIM Lot 4-Obiectiv 17",
-      "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.309,
-      "basis_n": 97,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Râul Mara - bl. M4, M5, Vila Antonescu • Bld Constantin Brâncoveanu - bl. M6 • Str Cimpoierilor - Sc British College,Vila Raduica"
-    },
-    {
-      "sector": 4,
-      "pt_name": "5 Zona II",
-      "blocks": 16,
-      "service": "Deficienta ACC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum-Lucrari POIM Lot 4-Obiectiv 17",
-      "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.3,
-      "basis_n": 90,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Alexandru Obregia - bl. 10-14, 16 • Str Râul Mara - bl. E1, M2 • Str Podarului - bl. F1, F3 • Str Vatra Dornei - bl. A14, E2, E3, E4, E5, F2, F4, F5, M1 • Str Târnava Mică - bl. M3"
-    },
-    {
-      "sector": 4,
       "pt_name": "1 Vacaresti",
       "blocks": 15,
       "service": "Deficienta INC",
@@ -2624,9 +2600,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
       "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.189,
-      "basis_n": 37,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Ale Secuilor - bl. 24, 35, N24, N25 • Str Secuilor - bl. 34, 23 • Str Sg. Niţu Vasile - bl. 36 • Ale Mirea Mioara Luiza - bl. N7, N20, N22, N23, 20V, 33 • Ale Donea Diana Alexandra - bl. 19 • Ale Cricovul Dulce - bl. N21, 19V"
     },
     {
@@ -2636,9 +2612,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
       "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.3,
-      "basis_n": 20,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Ale Slt. p.m. Dragoş Mladinovici - bl. I15 • Ale Terasei - bl. R12A, R12B • Bld Alexandru Obregia - bl. I2A, I2B, I2C, I1, I4, M1, M2, M5, M6, M7, M8, R13A, R13B, R14, Scoala nr.194, Gradinita nr.29 • Str Emil Racoviţă - bl. R1, R18,U1"
     },
     {
@@ -2648,34 +2624,10 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
       "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.237,
-      "basis_n": 1580,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Străduinţei - bl. R4, R20 • Ale Niculiţel - bl. 1, 2, D4, E4, E5, E6, P1, P2 • Str Aliorului - bl. D5, D6 • Str Emil Racoviţă - bl. I11, R3, R21, U2"
-    },
-    {
-      "sector": 4,
-      "pt_name": "6 Zona II",
-      "blocks": 5,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
-      "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.309,
-      "basis_n": 97,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Râul Mara - bl. M4, M5, Vila Antonescu • Bld Constantin Brâncoveanu - bl. M6 • Str Cimpoierilor - Sc British College,Vila Raduica"
-    },
-    {
-      "sector": 4,
-      "pt_name": "5 Zona II",
-      "blocks": 16,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
-      "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.3,
-      "basis_n": 90,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Alexandru Obregia - bl. 10-14, 16 • Str Râul Mara - bl. E1, M2 • Str Podarului - bl. F1, F3 • Str Vatra Dornei - bl. A14, E2, E3, E4, E5, F2, F4, F5, M1 • Str Târnava Mică - bl. M3"
     },
     {
       "sector": 4,
@@ -2684,9 +2636,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
       "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.237,
-      "basis_n": 1580,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Străduinţei - bl. O4 • Str Aliorului - bl. E11, Gradinita 101 Dalmatieni • Bld Alexandru Obregia - bl. O3 • Ale Ciceu - bl. 5B, E12, E13, E14, R10"
     },
     {
@@ -2696,9 +2648,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
       "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.174,
-      "basis_n": 46,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Sg. Gheorghe Tache - bl. 17 • Şos Olteniţei - bl. 1, 2, 3, 13, 14, 16, Parohie • Str Huşi - bl. PA1, PA2 • Str Dolhasca - Vila Serban"
     },
     {
@@ -2708,9 +2660,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
       "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.237,
-      "basis_n": 1580,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Străduinţei - bl. A3, A4, A5, D2, D3, PE1, R5 • Ale Terasei - bl. A1, A2, D1, E1, E2, E3, PE2, PE3, R2 • Str Emil Racoviţă - bl. I9, R19, U1"
     },
     {
@@ -2921,9 +2873,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.386,
-      "basis_n": 114,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Lacul Zănoaga - bl. 1, 2, 3 • Str Apusului - bl. N27, N28, N29 • Str Mărgelelor - bl. N30, N31, N32, N34, N35, N36, N37 • Ale Petrăcheşti - bl. N33 • Str Ghirlandei - bl. 72,73, 74, 75, 76, 77"
     },
     {
@@ -2933,9 +2885,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.312,
-      "basis_n": 154,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Peştera Dâmbovicioara - bl. Colegiul Economic Costin C. Kirițescu • Str Partizanilor - bl. M3A. M10, M11, M3, M12 • Bld Iuliu Maniu - bl. 3, 4, 5 • Str Veteranilor - bl. M13, M14, M15 • Bld Uverturii - bl. 1, 9, 10"
     },
     {
@@ -2945,9 +2897,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.299,
-      "basis_n": 241,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Int Maratonului - bl. N6 • Str Apusului - bl. 47, 48, 49, 69, 70, 71, 50 • Str Mărgelelor - bl. N2, N3 • Int Flotei - bl. N4 • Ale Ghirlandei - bl. N1, N5, N5A, 43, 44, 45, 46 • Str Castranova - Casa Ilie"
     },
     {
@@ -2957,9 +2909,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.3,
-      "basis_n": 217,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Lacul Zănoaga - bl. M6, M7, M8, M9 • Str Apusului - bl. D2, D3, D4, M5 • Str Ghirlandei - bl. D1"
     },
     {
@@ -2969,9 +2921,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.292,
-      "basis_n": 65,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Partizanilor - bl.M3 • Str Veteranilor - bl. M6, M16, 6, 7 • Bld Uverturii - bl. M8, 11 • Str Dealul Ţugulea - bl. 8, 12, 13, 14, 15, 16, Școala Gimnazială nr. 156"
     },
     {
@@ -2981,9 +2933,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.305,
-      "basis_n": 177,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Ale Aleşd - bl. N18, N20, N22, N23, N24 • Str Aragonitului - bl. N17 • Str Apusului - bl. N19, N21 • Str Partiturii - bl. 66 • Str Floare Roşie - bl. 65 • Str Estacadei - bl. 80, 81, 82, N14, N15, N25 • Ale Brădişului - bl. N16 • Str Ghirlandei - bl. 64, 78, 79"
     },
     {
@@ -2993,9 +2945,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire din cauza CET Grivita",
       "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.167,
-      "basis_n": 90,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Nicolae Oncescu - bl. 104A, 100, 105, 101, 114, 110, 111, 112,113 • Str Zboina Neagră - bl. 91-95, 116 • Str Porumbacu - bl. 89 • Str Simion Mehedinţi - bl. 98, 99, 117, 90 • Str George Vâlsan - bl. 109, 107, 108 • Str George Mihail Zamfirescu - bl. 102 • Str Grigore Preoteasa - bl. 115A, 115, 97, 96, 118 • Str Ceahlăul - bl. 104, 103, 24, 106, 102A"
     },
     {
@@ -3005,9 +2957,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire din cauza CET Grivita",
       "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.176,
-      "basis_n": 51,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Olăneşti - bl. 76A, 83 • Str Pădureni - bl. 51, 52, 58D, 53A, 53B, 53C, 52 • Str Vintilă Mihăilescu - bl. 78, 54, 55, 56, 57, 58, 59, 77, 80, 79, 44 • Str Zboina Neagră - bl. 81, 74 • Str Ceahlăul - bl. 82, 75, 76 • Cal Crângaşi - bl. 46, 48, 49, 45, 50, 47"
     },
     {
