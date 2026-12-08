@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T21:45:08",
+  "scraped_at": "2026-12-08T22:15:12",
   "status": "ok",
   "outages": [
     {
@@ -3033,42 +3033,6 @@
       "basis_n": 177,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Aleşd - bl. N18, N20, N22, N23, N24 • Str Aragonitului - bl. N17 • Str Apusului - bl. N19, N21 • Str Partiturii - bl. 66 • Str Floare Roşie - bl. 65 • Str Estacadei - bl. 80, 81, 82, N14, N15, N25 • Ale Brădişului - bl. N16 • Str Ghirlandei - bl. 64, 78, 79"
-    },
-    {
-      "sector": 6,
-      "pt_name": "5 Crivina",
-      "blocks": 30,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire în urma punerii în funcțiunii",
-      "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.37,
-      "basis_n": 81,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Olăneşti - bl. 38, 43 • Str Fraţilor - bl. 85 • Str Vintilă Mihăilescu - bl. 42A • Str Zboina Neagră - bl. 88 • Str Porumbacu - bl. 33, 30, 35, 34, 87, 86, 31 • Str 9 Mai - bl. 24, 36, 37, 25, 25bis • Str Ceahlăul - bl. 28, 29, 32, 38A, 39,27, 26 sc. 1 • Cal Crângaşi - bl. 42, 26 sc. 2+3, 40, 41, 84, 43A"
-    },
-    {
-      "sector": 6,
-      "pt_name": "S.G.A. Ilfov-Bucureşti, Administratia Nationala Apele Romane)",
-      "blocks": 1,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire în urma punerii în funcțiunii",
-      "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.308,
-      "basis_n": 13907,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Spl Independenţei - Instituție"
-    },
-    {
-      "sector": 6,
-      "pt_name": "7 Crivina",
-      "blocks": 14,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire în urma punerii în funcțiunii",
-      "estimated_restore": "2026-12-08T23:00",
-      "on_time_probability": 0.35,
-      "basis_n": 20,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str 9 Mai - bl. 20A, 23A, 22A, 10A, 11B • Cal Giuleşti - bl. 12A, 13A, 11A, 14A • Cal Crângaşi - bl. 19A, 18A, 16A, 17A, 15"
     },
     {
       "sector": 6,
