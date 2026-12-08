@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T12:30:07",
+  "scraped_at": "2026-12-08T12:45:09",
   "status": "ok",
   "outages": [
     {
@@ -27,18 +27,6 @@
       "basis_n": 32,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Aripilor - bl. 6F"
-    },
-    {
-      "sector": 1,
-      "pt_name": "Ct Dorobanti - Partial",
-      "blocks": 8,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie canal distanta pe circuitul de încălzire (BL.7)",
-      "estimated_restore": "2026-12-08T20:00",
-      "on_time_probability": 0.47,
-      "basis_n": 9870,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Naum Râmniceanu - Bl 5 • Str Hatmanul Arbore - Bl 1 • Cal Dorobanţilor - Bl 2, 6, 8 • Str Axinte Uricariul - Bl 3 • Str Amman - Bl.4,7"
     },
     {
       "sector": 1,
@@ -495,18 +483,6 @@
       "basis_n": 107,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Doamna Ghica - bl.1, 2, 3 ,4 • Str Lăptari Tei - bl.26,25 • Bld Lacul Tei - bl.17-18 • Str Teiul Doamnei - bl.M14,15, 16, 24, 23, 22, 21, 20 • Int Teiul Doamnei - bl. 19"
-    },
-    {
-      "sector": 2,
-      "pt_name": "2 Voiniceni",
-      "blocks": 26,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
-      "estimated_restore": "2026-12-08T23:30",
-      "on_time_probability": 0.568,
-      "basis_n": 37,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Chişinău - bl.M7; M8; M9 • Str Cernăuţi - bl. M10, B28, M10A; B27 • Str Herţa - bl.D2, B29, J2, X1, X2, X3, X4; • Str Pescăruşului - bl.B26, D6 ; J1; D5; B25; D4; B24 • Ale Codlea - bl.D3, D1, J3, D7"
     },
     {
       "sector": 2,
