@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T08:30:08",
+  "scraped_at": "2026-12-08T08:45:08",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "5-1 Mai",
+      "blocks": 21,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum bl.44A2 sc.B",
+      "estimated_restore": "2026-12-08T15:30",
+      "on_time_probability": 0.44,
+      "basis_n": 50,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Paharnicului - imob.Nr.2, 4, 3 • Int Anda Călugăreanu - imob.Nr. 1 • Str Clucerului - bl. 49, imob. Nr. 21C, 27, 23A • Bld Ion Mihalache - bl. 52, 41, 45, 44A1, 44A2, 44B, 41, imob Nr.66 • Str Serdarului - bl. 46A, 46B, 47, 48 • Str Radu Boiangiu - bl.42"
+    },
     {
       "sector": 1,
       "pt_name": "6 Aviatiei",
@@ -1302,11 +1314,35 @@
     },
     {
       "sector": 6,
+      "pt_name": "SC 11",
+      "blocks": 9,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
+      "estimated_restore": "2026-12-08T15:30",
+      "on_time_probability": 0.583,
+      "basis_n": 60,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Partiturii - bl. 66 • Str Floare Roşie - bl. 65 • Str Estacadei - bl. 81, 82, N14 • Str Ghirlandei - bl. 64, 78, 79, 80"
+    },
+    {
+      "sector": 6,
+      "pt_name": "SC 1/2 - MODULE TERMICE - Partial",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie în modul termic pe circuitul primar",
+      "estimated_restore": "2026-12-08T13:00",
+      "on_time_probability": 0.415,
+      "basis_n": 11021,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Ale Poiana Cernei - bl. Z4"
+    },
+    {
+      "sector": 6,
       "pt_name": "Ct Desisului",
       "blocks": 11,
       "service": "Oprire ACC",
       "cause": "Avarie Apa Nova , lipsa alimentare cu apa rece la Centrala Termica",
-      "estimated_restore": "2026-12-08T09:00",
+      "estimated_restore": "2026-12-08T13:30",
       "on_time_probability": 0.415,
       "basis_n": 11021,
       "basis_bucket": "sector_cause_slip",
