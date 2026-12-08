@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T12:15:08",
+  "scraped_at": "2026-12-08T12:30:07",
   "status": "ok",
   "outages": [
     {
@@ -207,6 +207,18 @@
       "basis_n": 781,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Şos Ştefan cel Mare - bl.29, 29A-B, 27, 28"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Aleea Circului",
+      "blocks": 6,
+      "service": "Deficienta ACC/INC",
+      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.562,
+      "basis_n": 1689,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Şos Ştefan cel Mare - bl. 15, 17 • Ale Circului - bl. 1, 2, 3, 4"
     },
     {
       "sector": 2,
@@ -447,18 +459,6 @@
       "basis_n": 36,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Câmpul Moşilor - bl. 2; 1 • Şos Colentina - bl. 4A; 3; 4; 5 • Str Ziduri Moşi - bl. 6"
-    },
-    {
-      "sector": 2,
-      "pt_name": "Aleea Circului",
-      "blocks": 6,
-      "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-08T23:30",
-      "on_time_probability": 0.562,
-      "basis_n": 1689,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Şos Ştefan cel Mare - bl. 15, 17 • Ale Circului - bl. 1, 2, 3, 4"
     },
     {
       "sector": 2,
