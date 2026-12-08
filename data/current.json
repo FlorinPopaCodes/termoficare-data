@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T07:00:10",
+  "scraped_at": "2026-12-08T07:15:07",
   "status": "ok",
   "outages": [
     {
@@ -366,6 +366,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "2 Voiniceni",
+      "blocks": 26,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.568,
+      "basis_n": 37,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Chişinău - bl.M7; M8; M9 • Str Cernăuţi - bl. M10, B28, M10A; B27 • Str Herţa - bl.D2, B29, J2, X1, X2, X3, X4; • Str Pescăruşului - bl.B26, D6 ; J1; D5; B25; D4; B24 • Ale Codlea - bl.D3, D1, J3, D7"
+    },
+    {
+      "sector": 2,
       "pt_name": "19 Pantelimon",
       "blocks": 18,
       "service": "Deficienta ACC/INC",
@@ -414,15 +426,15 @@
     },
     {
       "sector": 2,
-      "pt_name": "20 Pantelimon",
-      "blocks": 8,
+      "pt_name": "D5 Mihai Bravu",
+      "blocks": 15,
       "service": "Deficienta INC",
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": "2026-12-08T23:30",
-      "on_time_probability": 0.335,
-      "basis_n": 4655,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Amiral Ioan Murgescu - bl.401 • Şos Pantelimon - bl.404-405, 400, 402A, 403A, 402, 403 • Str Baicului - bl.401A"
+      "on_time_probability": 0.382,
+      "basis_n": 76,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Int Cap. Nicolae Cergă - BL.P4-5 • Şos Mihai Bravu - BL.D5 • Str Vitejiei - BL. 1 • Str Vatra Luminoasă - BL. D6, P7, P7A • Str Slt. Pompiliu Manoliu - BL. G2, P1 • Str Lt. Victor Manu - Vila H • Str Maior Ion Coravu - BL.C5, C6, P3A-P3B, C4,P2 • Str Ciurea - BL. P6A+B"
     },
     {
       "sector": 2,
@@ -438,15 +450,15 @@
     },
     {
       "sector": 2,
-      "pt_name": "1 Carei",
-      "blocks": 16,
+      "pt_name": "P16 Mihai Bravu",
+      "blocks": 8,
       "service": "Deficienta INC",
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": "2026-12-08T23:30",
-      "on_time_probability": 0.605,
-      "basis_n": 43,
+      "on_time_probability": 0.54,
+      "basis_n": 63,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Carei - bl. A11, B30, A12, B32, B31 • Bld Chişinău - bl. A12Bis, A14, A13 • Str Cernăuţi - bl. A15, A15Bis, D8 • Bld Basarabia - bl. M28, M29A, M29, M27A, M27"
+      "zone_raw": "• Şos Mihai Bravu - bl.P16-P16A, P16Bis • Bld Ferdinand I - bl.P32, P31, P33, P17 • Str Avrig - bl.P33A • Str Ziduri Între Vii - imob.Nr.11"
     },
     {
       "sector": 2,
