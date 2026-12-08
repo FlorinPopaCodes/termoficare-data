@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T15:15:08",
+  "scraped_at": "2026-12-08T15:30:08",
   "status": "ok",
   "outages": [
     {
@@ -27,18 +27,6 @@
       "basis_n": 59,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Mihail Ivanovici Glinka - Nr. 2,,6,8, 12,15 A.L • Cal Floreasca - Nr. 146-148 ,150-152 A.L114-116, 118-120 • Str Giuseppe Garibaldi - Nr. 2, 4,8-10A • Str Gioacchino Rossini - Nr. ,6 • Str Ludwig Van Beethoven - Nr. 1,2 • Str Johann Sebastian Bach - Nr. 14 • Str Piotr Ilici Ceaikovski - Nr. 1, 2,3 ,4 ,5,6,7,8,9,10,11,12 ,14 ,Rasirom, Dispensar Floreasca • Str Frederic Chopin - Nr. 7,9 • Str Barbu Văcărescu - Nr. 139,141 • Str Wolfgang Amadeus Mozart - Nr.2,4,6"
-    },
-    {
-      "sector": 1,
-      "pt_name": "7 Clucerului",
-      "blocks": 3,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-08T15:30",
-      "on_time_probability": 0.372,
-      "basis_n": 43,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Clucerului - bl. 36, 50 • Bld Ion Mihalache - bl. 40"
     },
     {
       "sector": 1,
@@ -479,9 +467,9 @@
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - Bd.Basarabia",
       "estimated_restore": "2026-12-08T15:30",
-      "on_time_probability": 0.475,
-      "basis_n": 10459,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Bld Basarabia - bl. MC17A - MC17B,MC19 • Str Lucreţiu Pătrăşcanu - bl. G1,MC18A, MC18B"
     },
     {
@@ -855,6 +843,18 @@
       "basis_n": 1580,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Străduinţei - bl. A3, A4, A5, D2, D3, PE1, R5 • Ale Terasei - bl. A1, A2, D1, E1, E2, E3, PE2, PE3, R2 • Str Emil Racoviţă - bl. I9, R19, U1"
+    },
+    {
+      "sector": 5,
+      "pt_name": "6 Rahova",
+      "blocks": 26,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum - str.Pictor Mihail Dan, bl.67",
+      "estimated_restore": "2026-12-08T19:30",
+      "on_time_probability": 0.646,
+      "basis_n": 79,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Constantin Lecca - bl 66E • Str Pictor Mihail Dan - bl 62, 67 • Şos Sălaj - bl 34, 62A, 62B • Str Malcoci - bl 36, 45, 46 • Str Vasile Dumitrescu - bl 66C • Str Dunavăţ - bl 63, 66D, 45A, 45B, 45C, 70A • Str Teliţa - bl 66A, 66B, 67A, 70, Policlinica Malcoci • Str Frecăţei - bl 35 • Cal Rahovei - bl 44, 44A, 52, 66"
     },
     {
       "sector": 5,
