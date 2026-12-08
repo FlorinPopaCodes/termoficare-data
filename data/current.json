@@ -1,9 +1,33 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T09:30:09",
+  "scraped_at": "2026-12-08T09:45:08",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "2 Aviatiei - Partial",
+      "blocks": 1,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
+      "estimated_restore": "2026-12-08T15:30",
+      "on_time_probability": 0.406,
+      "basis_n": 32,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Aripilor - bl. 6F"
+    },
+    {
+      "sector": 1,
+      "pt_name": "Ct Dorobanti - Partial",
+      "blocks": 8,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie canal distanta pe circuitul de încălzire (BL.7)",
+      "estimated_restore": "2026-12-08T20:00",
+      "on_time_probability": 0.47,
+      "basis_n": 9870,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Naum Râmniceanu - Bl 5 • Str Hatmanul Arbore - Bl 1 • Cal Dorobanţilor - Bl 2, 6, 8 • Str Axinte Uricariul - Bl 3 • Str Amman - Bl.4,7"
+    },
     {
       "sector": 1,
       "pt_name": "CT Floreasca",
@@ -27,18 +51,6 @@
       "basis_n": 50,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Paharnicului - imob.Nr.2, 4, 3 • Int Anda Călugăreanu - imob.Nr. 1 • Str Clucerului - bl. 49, imob. Nr. 21C, 27, 23A • Bld Ion Mihalache - bl. 52, 41, 45, 44A1, 44A2, 44B, 41, imob Nr.66 • Str Serdarului - bl. 46A, 46B, 47, 48 • Str Radu Boiangiu - bl.42"
-    },
-    {
-      "sector": 1,
-      "pt_name": "6 Aviatiei",
-      "blocks": 20,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum bl.6 F",
-      "estimated_restore": "2026-12-08T15:30",
-      "on_time_probability": 0.331,
-      "basis_n": 124,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Nicolae G. Caramfil - bl. 21H, 21B, 21A, 21C, 22 B • Str G-ral Ştefan Burileanu - bl. 20A, 20C, 20B, 21E • Str Cpt. Alexandru Şerbănescu - bl. 20-I, 20J, 22H, 20E, 20D • Str Smaranda Brăescu - bl. 20H, 20F, 21 I, 21G, 22D, 21F"
     },
     {
       "sector": 1,
