@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T15:45:08",
+  "scraped_at": "2026-12-08T16:00:09",
   "status": "ok",
   "outages": [
     {
@@ -10,7 +10,7 @@
       "blocks": 25,
       "service": "Oprire ACC/INC",
       "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la PT",
-      "estimated_restore": "2026-12-08T16:30",
+      "estimated_restore": "2026-12-08T20:00",
       "on_time_probability": 0.294,
       "basis_n": 85,
       "basis_bucket": "pt_cause_slip",
@@ -33,8 +33,8 @@
       "pt_name": "Liceul 11 CFR",
       "blocks": 1,
       "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar",
-      "estimated_restore": "2026-12-08T18:00",
+      "cause": "Avarie finalizata- PT in curs de incarcare",
+      "estimated_restore": "2026-12-08T23:30",
       "on_time_probability": 0.552,
       "basis_n": 29,
       "basis_bucket": "pt_cause_slip",
