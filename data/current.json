@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T10:45:08",
+  "scraped_at": "2026-12-08T11:15:07",
   "status": "ok",
   "outages": [
     {
@@ -510,18 +510,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "1 Socului",
-      "blocks": 14,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
-      "estimated_restore": "2026-12-08T23:30",
-      "on_time_probability": 0.737,
-      "basis_n": 38,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Mozaicului - bl.B1, B2, B3 sc.A+B,C; B5, B4, B7, B8, B9 sc.A,B,C • Bld Chişinău - bl. B6 sc.A,B,C; A7, A7 bis, A8 • Str Cernăuţi - bl. A9 • Str Dimitrie Hârlescu - bl. A6"
-    },
-    {
-      "sector": 2,
       "pt_name": "C16 Mihai Bravu",
       "blocks": 5,
       "service": "Deficienta INC",
@@ -555,18 +543,6 @@
       "basis_n": 30,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Slt. Gheorghe Stănescu - bl.219, 213, 212 • Str Slt. Dima Cristescu - bl.216, 215, 218, 217, 222, 221, 220, 214 • Şos Iancului - bl.104, 105A • Şos Pantelimon - bl.211, 209A, 210, 209, 210A"
-    },
-    {
-      "sector": 2,
-      "pt_name": "4 Socului",
-      "blocks": 11,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
-      "estimated_restore": "2026-12-08T23:30",
-      "on_time_probability": 0.714,
-      "basis_n": 28,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Chişinău - bl.M15, M13, M14.sc.1,2, M23 • Str Cernăuţi - bl.M12, M11Bis • Bld Basarabia - bl.M22, M21 • Str Pescăruşului - .bl.M16, M11, M20"
     },
     {
       "sector": 3,
@@ -860,36 +836,36 @@
       "sector": 4,
       "pt_name": "Complex Comercial",
       "blocks": 4,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie conducta DN 500mm circuit primar-Sos Oltenitei",
-      "estimated_restore": "2026-12-08T12:00",
-      "on_time_probability": 0.558,
-      "basis_n": 52,
-      "basis_bucket": "pt_cause_slip",
+      "service": "Deficienta INC",
+      "cause": "Manevre de echilibrare hidraulica",
+      "estimated_restore": "2026-12-08T16:00",
+      "on_time_probability": 0.355,
+      "basis_n": 626,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Şos Olteniţei - Asociatia Casa Ioana, Sc.NN Prod Confectii Trico, Sc,Tera Prod Srl • Str Daracului - Gradinita Martisor Corp B"
     },
     {
       "sector": 4,
       "pt_name": "2 Oltenitei",
       "blocks": 12,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie conducta DN 500mm circuit primar-Sos Oltenitei",
-      "estimated_restore": "2026-12-08T12:00",
-      "on_time_probability": 0.438,
-      "basis_n": 64,
-      "basis_bucket": "pt_cause_slip",
+      "service": "Deficienta INC",
+      "cause": "Manevre de echilibrare hidraulica",
+      "estimated_restore": "2026-12-08T16:00",
+      "on_time_probability": 0.355,
+      "basis_n": 626,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Mărţişor - Scoala Gimnaziala Martisor • Şos Olteniţei - bl. 1, 2, 3, 7, 8, 9, G1, G2, G3, G4, G5"
     },
     {
       "sector": 4,
       "pt_name": "5 Oltenita",
       "blocks": 10,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie conducta DN 500mm circuit primar-Sos Oltenitei",
-      "estimated_restore": "2026-12-08T12:00",
-      "on_time_probability": 0.525,
-      "basis_n": 59,
-      "basis_bucket": "pt_cause_slip",
+      "service": "Deficienta INC",
+      "cause": "Manevre de echilibrare hidraulica",
+      "estimated_restore": "2026-12-08T16:00",
+      "on_time_probability": 0.355,
+      "basis_n": 626,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Mărţişor - Imobil nr.1 • Şos Olteniţei - bl. 4, 5, 6, 10, 11, 12, G6, G7 Turn • Str Prinosului - Imobil nr.2"
     },
     {
@@ -1407,18 +1383,6 @@
       "basis_n": 2364,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Braşov - bl. Z27"
-    },
-    {
-      "sector": 6,
-      "pt_name": "5/5",
-      "blocks": 23,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie în punctul termic pe circuitul de încălzire",
-      "estimated_restore": "2026-12-08T13:00",
-      "on_time_probability": 0.405,
-      "basis_n": 37,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Parva - bl.A21, A20, D12 • Str Drumul Taberei - bl.C7, 519, 521 • Ale Băiuţ - bl.D13, A19, D14, M32, M31,M30 • Str Valea Argeşului - M25, M26, M28,M24, M27, 522, 523 Bis, 523, M21, M22, M23"
     },
     {
       "sector": 6,
