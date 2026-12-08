@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T17:15:08",
+  "scraped_at": "2026-12-08T17:30:07",
   "status": "ok",
   "outages": [
     {
@@ -42,6 +42,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "1 Colentina",
+      "blocks": 7,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.562,
+      "basis_n": 1689,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Maşina de Pâine - bl.2, T111, 1 • Str Vaporul lui Assan - bl.4 • Str Irimicului - bl.1, 2, 3"
+    },
+    {
+      "sector": 2,
       "pt_name": "Barbu Vacarescu",
       "blocks": 6,
       "service": "Deficienta INC",
@@ -66,6 +78,54 @@
     },
     {
       "sector": 2,
+      "pt_name": "ALMO",
+      "blocks": 5,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.405,
+      "basis_n": 42,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Câmpul Moşilor - bl.ALMO4; ALMO5 • Şos Mihai Bravu - bl.ALMO2; ALMO3 • Şos Colentina - bl.ALMO 1"
+    },
+    {
+      "sector": 2,
+      "pt_name": "29 Stefan cel Mare",
+      "blocks": 4,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.357,
+      "basis_n": 781,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Şos Ştefan cel Mare - bl.29, 29A-B, 27, 28"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Aleea Circului",
+      "blocks": 6,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.562,
+      "basis_n": 1689,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Şos Ştefan cel Mare - bl. 15, 17 • Ale Circului - bl. 1, 2, 3, 4"
+    },
+    {
+      "sector": 2,
+      "pt_name": "5 Lacul Tei",
+      "blocks": 12,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.231,
+      "basis_n": 26,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Tuzla - bl.11, 11A • Str Grigore C. Moisil - bl.9, 10, 8, 6A, 6 • Bld Lacul Tei - bl.5A2, 5, 5A1, 4, 6B"
+    },
+    {
+      "sector": 2,
       "pt_name": "1 Cheile Zanoagei",
       "blocks": 19,
       "service": "Deficienta INC",
@@ -78,6 +138,66 @@
     },
     {
       "sector": 2,
+      "pt_name": "5 Mosilor",
+      "blocks": 15,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.562,
+      "basis_n": 1689,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Deda - bl.79 • Şos Ştefan cel Mare - bl.59B, 59B1, 77, 47; 59A • Cal Moşilor - bl.55 Bis, • Str Luncşoara - bl.75, 63, 73 • Str Făinari - bl.69, 71 • Str Rovine - bl.65, 67"
+    },
+    {
+      "sector": 2,
+      "pt_name": "3 Colentina",
+      "blocks": 13,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.267,
+      "basis_n": 2034,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Maşina de Pâine - bl.OD35, R30, OD39, R28, R29, OD37 • Şos Colentina - BL.R24, R26, R25, OD41, OD57"
+    },
+    {
+      "sector": 2,
+      "pt_name": "4 Stefan cel Mare",
+      "blocks": 22,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.513,
+      "basis_n": 39,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Ştefan cel Mare - bl.38B, 39, 41; 33A, 35A, 36B, 35B, 36A, 41BC, 37, 38, 33B, 35B2 • Str Viitorului - bl.42A, 42B • Str Viesparilor - bl. 33C, 34 • Str Badea Cârţan - bl.37A , 40, 40Bis, imob.Nr.62, 67"
+    },
+    {
+      "sector": 2,
+      "pt_name": "2 Colentina",
+      "blocks": 20,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.576,
+      "basis_n": 33,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Ion Alexe - imob.Nr.1, 2, 3, 4, 7 • Str Maşina de Pâine - bl.OD32A, OD32B, OD55, OD36, OD59A, R31 • Şos Ştefan cel Mare - bl.34Bis • Str Baniţei - bl.OD59B+C • Şos Colentina - R27, OD40, 34, 33A, 33B, 33C, OD56"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Ramuri Tei",
+      "blocks": 13,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.562,
+      "basis_n": 1689,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Vidin - bl.59, 58 Bis, 54, 57, 58, 55, 53, 56 • Str Gheorghe Ţiţeica - bl.54Bis, 52Bis, 56BIS • Str Zambilelor - bl.62; TEI"
+    },
+    {
+      "sector": 2,
       "pt_name": "2 Cheile Zanoagei",
       "blocks": 23,
       "service": "Deficienta INC",
@@ -87,6 +207,54 @@
       "basis_n": 21,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Alexandru cel Bun - bl.T21A, T19A, T16; T18, T17A, T21B, T17B, T19B; T20, T22 ; • Str Cristea Mateescu - bl.T15C,T15A,T15B • Str Grigore Ionescu - bl.T26, T14, T13, T28, T27 , T25 • Str Oteşani - bl.T23A, T24A, T24, T23B"
+    },
+    {
+      "sector": 2,
+      "pt_name": "3 Stefan cel Mare",
+      "blocks": 18,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.357,
+      "basis_n": 781,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Şos Ştefan cel Mare - bl. 30A, 30B, 27A, 27, 26A, 26, 24A, 24B, 26 • Str Vasile Lascăr - bl. 31A, 31B; imobil 203 • Str Tunari - bl. 24C, 24D • Str Serg. Năstase Pamfil - bl. 29, 32; imobil 38 • Str Ghiocei - bl. 30C"
+    },
+    {
+      "sector": 2,
+      "pt_name": "30 Stefan cel Mare",
+      "blocks": 4,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.562,
+      "basis_n": 1689,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Şos Ştefan cel Mare - bl.32, 37, 31, 30"
+    },
+    {
+      "sector": 2,
+      "pt_name": "17-18 Petricani",
+      "blocks": 15,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.268,
+      "basis_n": 41,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Doamna Ghica - bl.1, 2, 3 ,4 • Str Lăptari Tei - bl.26,25 • Bld Lacul Tei - bl.17-18 • Str Teiul Doamnei - bl.M14,15, 16, 24, 23, 22, 21, 20 • Int Teiul Doamnei - bl. 19"
+    },
+    {
+      "sector": 2,
+      "pt_name": "13 Lacul Tei",
+      "blocks": 11,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.357,
+      "basis_n": 781,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Grigore C. Moisil - bl. 13B, 7B, 7 • Bld Lacul Tei - bl. 14, 15A, 18, 16, 17, 13A, imob. nr.89-91, 77 • Str Opanez - bl.15B"
     },
     {
       "sector": 2,
@@ -111,6 +279,66 @@
       "basis_n": 45,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Alexandru cel Bun - BL.T61; T50 sc.1 • Str Deleni - bl.T69, T65, T63; T66, T74, T64 • Str Grigore Ionescu - bl.T71, T75, T72, T59, T60, T73 • Str Maica Domnului - bl.T56, T57, T58, T54, T55, T52, T53, T51, T50 sc.2 • Str Oteşani - bl.T70, T68, T67, T62"
+    },
+    {
+      "sector": 2,
+      "pt_name": "4 Colentina",
+      "blocks": 12,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.636,
+      "basis_n": 44,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Maşina de Pâine - bl.OD23 • Str Ion Berindei - bl.S22, OD19, OD47 • Str Oteşani - bl.OD53A, OD52-54 • Str Teiul Doamnei - bl. 10 • Şos Colentina - bl.R49, OD42, R15, OD43, R48"
+    },
+    {
+      "sector": 2,
+      "pt_name": "2 Stefan cel Mare",
+      "blocks": 19,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.273,
+      "basis_n": 22,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Ştefan cel Mare - bl18,18A,18b,19,22,23,20,15A,14,Imob.nrbv 20 • Str Polonă - bl 17A+B,15 • Str Paul Greceanu - bl 24A, 21A, 21, 20A • Str Aurel Vlaicu - bl 19A,20,Imob nr 166"
+    },
+    {
+      "sector": 2,
+      "pt_name": "5 Colentina",
+      "blocks": 18,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.5,
+      "basis_n": 20,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Petre Antonescu - Bl. OD51 • Str Ion Berindei - bl.60, 3; OD18; OD21B, OD21A, OD17,OD16 ;OD21C, 20; • Şos Colentina - bl.59, OD44, OD18, R12, OD46, R14, R11, R13, OD45, 83"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Modul Bl. 6 Stefan cel Mare",
+      "blocks": 1,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.452,
+      "basis_n": 2798,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Şos Ştefan cel Mare - bl.6"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Ziduri Mosi",
+      "blocks": 7,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.306,
+      "basis_n": 36,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Câmpul Moşilor - bl. 2; 1 • Şos Colentina - bl. 4A; 3; 4; 5 • Str Ziduri Moşi - bl. 6"
     },
     {
       "sector": 2,
@@ -159,30 +387,6 @@
       "basis_n": 53,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Berechet - bl.T31A • Str Inginerilor Tei - bl.T31B, T30C, T30B, T30A • Bld Ghica Tei - bl.T32, T33, • Str Oteşani - Camin C7 (Bl.T29)"
-    },
-    {
-      "sector": 2,
-      "pt_name": "Luncsoara",
-      "blocks": 13,
-      "service": "Deficienta ACC/INC",
-      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-08T23:30",
-      "on_time_probability": 0.5,
-      "basis_n": 24,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Deda - bl.48B • Şos Ştefan cel Mare - bl. 46, 45 ,44, 43 • Str Viitorului - bl.49 • Str Luncşoara - bl.48A, 52, 54 • Str Făinari - bl.50 , 51, 53, 55"
-    },
-    {
-      "sector": 2,
-      "pt_name": "5 Colentina",
-      "blocks": 18,
-      "service": "Deficienta ACC/INC",
-      "cause": "Funcționare deficitară a apei calde de consum și a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-08T23:30",
-      "on_time_probability": 0.5,
-      "basis_n": 20,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Petre Antonescu - Bl. OD51 • Str Ion Berindei - bl.60, 3; OD18; OD21B, OD21A, OD17,OD16 ;OD21C, 20; • Şos Colentina - bl.59, OD44, OD18, R12, OD46, R14, R11, R13, OD45, 83"
     },
     {
       "sector": 2,
@@ -2766,18 +2970,6 @@
       "basis_n": 1586,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Bld Naţiunile Unite - bl. 105, 106, 107, 108A, 109, 110 • Str Sapienţei - bl. 100,103A • Bld Libertăţii - bl. 102, 103, 104,Unicredit Bank • Spl Independenţei - bl. 101"
-    },
-    {
-      "sector": 6,
-      "pt_name": "4 Crivina - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-08T17:30",
-      "on_time_probability": 0.2,
-      "basis_n": 20,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Vintilă Mihăilescu - bl. 56"
     },
     {
       "sector": 6,
