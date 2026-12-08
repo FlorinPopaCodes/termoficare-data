@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T17:30:07",
+  "scraped_at": "2026-12-08T17:45:06",
   "status": "ok",
   "outages": [
     {
@@ -138,6 +138,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "7 Colentina",
+      "blocks": 7,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.371,
+      "basis_n": 35,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Elena - bl.OD7C; OD7B • Str Litovoi Voievod - bl. OD7A • Şos Colentina - bl.3, 5S; 6; 58"
+    },
+    {
+      "sector": 2,
       "pt_name": "5 Mosilor",
       "blocks": 15,
       "service": "Deficienta INC",
@@ -159,6 +171,18 @@
       "basis_n": 2034,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Maşina de Pâine - bl.OD35, R30, OD39, R28, R29, OD37 • Şos Colentina - BL.R24, R26, R25, OD41, OD57"
+    },
+    {
+      "sector": 2,
+      "pt_name": "1 Teiul Doamnei",
+      "blocks": 27,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
+      "estimated_restore": "2026-12-08T23:30",
+      "on_time_probability": 0.652,
+      "basis_n": 23,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Nada Florilor - bl.14, 13, 5 • Str Petre Antonescu - bl.11, 12, 23, 24, 26, 25 • Str Braşoveni - bl.15, 17, 19, 16, 18, 20, 7, 4, 3 • Str Lăptari Tei - bl. 6 • Str Teiul Doamnei - bl.8, 9, 10, 21, 22, 1, 2"
     },
     {
       "sector": 2,
@@ -2769,30 +2793,6 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de CET Sud",
       "estimated_restore": null,
       "zone_raw": "• Str Stamate Costache - bl. 8A, 8C • Str Pridvorului - bl. 11, 12, 13, 14, 18, 19, 20 • Cal Văcăreşti - bl. 8D, 8E, 9A, 9B, 9C, 10A, 10B, 10C, 10D, 15, 16, 17"
-    },
-    {
-      "sector": 4,
-      "pt_name": "V.S.Sud",
-      "blocks": 11,
-      "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-08T20:00",
-      "on_time_probability": 0.355,
-      "basis_n": 626,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str George Georgescu - Liceul Mihai Eminescu • Pţa Unirii - 5A, 5B, 5C, 6, 7A, 7B, 7C, 8A, 8B, 8C • Bld Regina Maria - 5D"
-    },
-    {
-      "sector": 4,
-      "pt_name": "Izvorul Cosbuc",
-      "blocks": 9,
-      "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-08T20:00",
-      "on_time_probability": 0.355,
-      "basis_n": 626,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Regina Maria - bl. 119 • Bld Libertăţii - bl. 113, 114, 115, 116, 117, 118, A1, A2"
     },
     {
       "sector": 4,
