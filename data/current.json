@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T09:15:08",
+  "scraped_at": "2026-12-08T09:30:09",
   "status": "ok",
   "outages": [
     {
@@ -798,6 +798,18 @@
     },
     {
       "sector": 4,
+      "pt_name": "3 Nitu Vasile - Partial",
+      "blocks": 1,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
+      "estimated_restore": "2026-12-08T15:00",
+      "on_time_probability": 0.466,
+      "basis_n": 6101,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Ale Donea Diana Alexandra - bl 32,"
+    },
+    {
+      "sector": 4,
       "pt_name": "V.S.Sud",
       "blocks": 11,
       "service": "Oprire ACC/INC",
@@ -826,10 +838,10 @@
       "blocks": 4,
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie conducta DN 500mm circuit primar-Sos Oltenitei",
-      "estimated_restore": "2026-12-08T09:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-08T12:00",
+      "on_time_probability": 0.558,
+      "basis_n": 52,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Şos Olteniţei - Asociatia Casa Ioana, Sc.NN Prod Confectii Trico, Sc,Tera Prod Srl • Str Daracului - Gradinita Martisor Corp B"
     },
     {
@@ -838,10 +850,10 @@
       "blocks": 12,
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie conducta DN 500mm circuit primar-Sos Oltenitei",
-      "estimated_restore": "2026-12-08T09:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-08T12:00",
+      "on_time_probability": 0.438,
+      "basis_n": 64,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Mărţişor - Scoala Gimnaziala Martisor • Şos Olteniţei - bl. 1, 2, 3, 7, 8, 9, G1, G2, G3, G4, G5"
     },
     {
@@ -850,10 +862,10 @@
       "blocks": 10,
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie conducta DN 500mm circuit primar-Sos Oltenitei",
-      "estimated_restore": "2026-12-08T09:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-08T12:00",
+      "on_time_probability": 0.525,
+      "basis_n": 59,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Mărţişor - Imobil nr.1 • Şos Olteniţei - bl. 4, 5, 6, 10, 11, 12, G6, G7 Turn • Str Prinosului - Imobil nr.2"
     },
     {
@@ -1359,6 +1371,18 @@
       "basis_n": 41,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Dumbrava Nouă - bl. S16, S17, S18, S19, S22 • Str Mihail Sebastian - bl. S6, S7, S8, S10, S10A, S11, S12, S13, S14, S20, S21 • Str Novaci - bl. S9, S9A, S15, S23"
+    },
+    {
+      "sector": 6,
+      "pt_name": "SC 6/2 - MODULE TERMICE - Partial",
+      "blocks": 1,
+      "service": "Oprire INC",
+      "cause": "Mentenanță instalație interioară în modul termic pentru circuit incalzire",
+      "estimated_restore": "2026-12-08T13:00",
+      "on_time_probability": 0.366,
+      "basis_n": 2364,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Braşov - bl. Z27"
     },
     {
       "sector": 6,
