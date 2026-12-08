@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T12:00:09",
+  "scraped_at": "2026-12-08T12:15:08",
   "status": "ok",
   "outages": [
     {
@@ -1395,18 +1395,6 @@
       "basis_n": 2364,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Braşov - bl. Z27"
-    },
-    {
-      "sector": 6,
-      "pt_name": "SC 11",
-      "blocks": 9,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-08T15:30",
-      "on_time_probability": 0.583,
-      "basis_n": 60,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Partiturii - bl. 66 • Str Floare Roşie - bl. 65 • Str Estacadei - bl. 81, 82, N14 • Str Ghirlandei - bl. 64, 78, 79, 80"
     },
     {
       "sector": 6,
