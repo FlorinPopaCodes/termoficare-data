@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T15:30:08",
+  "scraped_at": "2026-12-08T15:45:08",
   "status": "ok",
   "outages": [
     {
@@ -111,18 +111,6 @@
       "basis_n": 45,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Alexandru cel Bun - BL.T61; T50 sc.1 • Str Deleni - bl.T69, T65, T63; T66, T74, T64 • Str Grigore Ionescu - bl.T71, T75, T72, T59, T60, T73 • Str Maica Domnului - bl.T56, T57, T58, T54, T55, T52, T53, T51, T50 sc.2 • Str Oteşani - bl.T70, T68, T67, T62"
-    },
-    {
-      "sector": 2,
-      "pt_name": "8 Muncii",
-      "blocks": 4,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar",
-      "estimated_restore": "2026-12-08T18:00",
-      "on_time_probability": 0.597,
-      "basis_n": 67,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Carei - bl. MR7 • Bld Basarabia - bl.MR3, MR2, MR1"
     },
     {
       "sector": 2,
@@ -466,10 +454,10 @@
       "blocks": 5,
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - Bd.Basarabia",
-      "estimated_restore": "2026-12-08T15:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-08T22:30",
+      "on_time_probability": 0.475,
+      "basis_n": 10459,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Bld Basarabia - bl. MC17A - MC17B,MC19 • Str Lucreţiu Pătrăşcanu - bl. G1,MC18A, MC18B"
     },
     {
@@ -702,18 +690,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "4 Tineretului",
-      "blocks": 23,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie în punctul termic pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-08T15:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Bld Tineretului - bl. 53, 54, 57, 58, 64, 65, 66 • Str Baladei - bl. 55, 56, 59, 60, 61, 61A, 73 • Cal Văcăreşti - bl. 62, 63, 67, 68, 71, 72A, 72B • Str Cărămidarii de Jos - bl. 74A, 74B"
-    },
-    {
-      "sector": 4,
       "pt_name": "V.S.Sud",
       "blocks": 11,
       "service": "Deficienta INC",
@@ -735,42 +711,6 @@
       "basis_n": 626,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Bld Regina Maria - bl. 119 • Bld Libertăţii - bl. 113, 114, 115, 116, 117, 118, A1, A2"
-    },
-    {
-      "sector": 4,
-      "pt_name": "Complex Comercial",
-      "blocks": 4,
-      "service": "Deficienta INC",
-      "cause": "Manevre de echilibrare hidraulica",
-      "estimated_restore": "2026-12-08T16:00",
-      "on_time_probability": 0.355,
-      "basis_n": 626,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Şos Olteniţei - Asociatia Casa Ioana, Sc.NN Prod Confectii Trico, Sc,Tera Prod Srl • Str Daracului - Gradinita Martisor Corp B"
-    },
-    {
-      "sector": 4,
-      "pt_name": "2 Oltenitei",
-      "blocks": 12,
-      "service": "Deficienta INC",
-      "cause": "Manevre de echilibrare hidraulica",
-      "estimated_restore": "2026-12-08T16:00",
-      "on_time_probability": 0.355,
-      "basis_n": 626,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Mărţişor - Scoala Gimnaziala Martisor • Şos Olteniţei - bl. 1, 2, 3, 7, 8, 9, G1, G2, G3, G4, G5"
-    },
-    {
-      "sector": 4,
-      "pt_name": "5 Oltenita",
-      "blocks": 10,
-      "service": "Deficienta INC",
-      "cause": "Manevre de echilibrare hidraulica",
-      "estimated_restore": "2026-12-08T16:00",
-      "on_time_probability": 0.355,
-      "basis_n": 626,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Mărţişor - Imobil nr.1 • Şos Olteniţei - bl. 4, 5, 6, 10, 11, 12, G6, G7 Turn • Str Prinosului - Imobil nr.2"
     },
     {
       "sector": 4,
