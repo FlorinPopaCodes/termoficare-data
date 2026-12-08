@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T10:15:08",
+  "scraped_at": "2026-12-08T10:30:08",
   "status": "ok",
   "outages": [
     {
@@ -498,18 +498,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "5 Pantelimon",
-      "blocks": 8,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
-      "estimated_restore": "2026-12-08T23:30",
-      "on_time_probability": 0.36,
-      "basis_n": 267,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Herţa - bl. 63; 64A; 64B • Str Pescăruşului - Imobil • Şos Pantelimon - bl.59-60, 55, 53, 55A"
-    },
-    {
-      "sector": 2,
       "pt_name": "20 Pantelimon",
       "blocks": 8,
       "service": "Deficienta INC",
@@ -579,18 +567,6 @@
       "basis_n": 28,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Bld Chişinău - bl.M15, M13, M14.sc.1,2, M23 • Str Cernăuţi - bl.M12, M11Bis • Bld Basarabia - bl.M22, M21 • Str Pescăruşului - .bl.M16, M11, M20"
-    },
-    {
-      "sector": 2,
-      "pt_name": "3 Vaselor",
-      "blocks": 18,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
-      "estimated_restore": "2026-12-08T23:30",
-      "on_time_probability": 0.51,
-      "basis_n": 51,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Şos Mihai Bravu - bl.P3, P30A, 4, 4Bis, P14, P12, P15Bis, P15, P13 • Str Pictor Oscar Obedeanu - imob.Nr.18 • Ale Avrig - bl.P4, P5, P6, P18Bis, P30, P18, P19Bis, P19"
     },
     {
       "sector": 3,
@@ -1593,11 +1569,11 @@
       "pt_name": "5 Crivina",
       "blocks": 30,
       "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie rețea primară",
-      "estimated_restore": "2026-12-08T10:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "cause": "Avarie finalizată.Pt în curs de încărcare.",
+      "estimated_restore": "2026-12-08T23:00",
+      "on_time_probability": 0.4,
+      "basis_n": 60,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Olăneşti - bl. 38, 43 • Str Fraţilor - bl. 85 • Str Vintilă Mihăilescu - bl. 42A • Str Zboina Neagră - bl. 88 • Str Porumbacu - bl. 33, 30, 35, 34, 87, 86, 31 • Str 9 Mai - bl. 24, 36, 37, 25, 25bis • Str Ceahlăul - bl. 28, 29, 32, 38A, 39,27, 26 sc. 1 • Cal Crângaşi - bl. 42, 26 sc. 2+3, 40, 41, 84, 43A"
     },
     {
@@ -1605,11 +1581,11 @@
       "pt_name": "S.G.A. Ilfov-Bucureşti, Administratia Nationala Apele Romane)",
       "blocks": 1,
       "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie rețea primară",
-      "estimated_restore": "2026-12-08T10:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "cause": "Avarie finalizată.Pt în curs de încărcare.",
+      "estimated_restore": "2026-12-08T23:00",
+      "on_time_probability": 0.268,
+      "basis_n": 71,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Spl Independenţei - Instituție"
     },
     {
@@ -1617,11 +1593,11 @@
       "pt_name": "7 Crivina",
       "blocks": 14,
       "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie rețea primară",
-      "estimated_restore": "2026-12-08T10:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "cause": "Avarie finalizată.Pt în curs de încărcare.",
+      "estimated_restore": "2026-12-08T23:00",
+      "on_time_probability": 0.3,
+      "basis_n": 20,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str 9 Mai - bl. 20A, 23A, 22A, 10A, 11B • Cal Giuleşti - bl. 12A, 13A, 11A, 14A • Cal Crângaşi - bl. 19A, 18A, 16A, 17A, 15"
     },
     {
@@ -1629,11 +1605,11 @@
       "pt_name": "9 Crivina",
       "blocks": 25,
       "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie rețea primară",
-      "estimated_restore": "2026-12-08T10:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "cause": "Avarie finalizată.Pt în curs de încărcare.",
+      "estimated_restore": "2026-12-08T23:00",
+      "on_time_probability": 0.403,
+      "basis_n": 72,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Nicolae Filimon - bl. 15 sc. 2, 16, 17, 18 • Str George Mihail Zamfirescu - bl. 19A, 22, 22A • Str Ceahlăul - bl. 14, 15 sc. 1, 18, 19 • Cal Crângaşi - bl. 1, 2, 3, 4, 5, 6, 7, 11, 11A, 11B, 12, 13, 20, 21"
     },
     {
@@ -1642,10 +1618,10 @@
       "blocks": 29,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire din cauza CET Grivita",
-      "estimated_restore": "2026-12-08T10:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-08T23:00",
+      "on_time_probability": 0.167,
+      "basis_n": 90,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Nicolae Oncescu - bl. 104A, 100, 105, 101, 114, 110, 111, 112,113 • Str Zboina Neagră - bl. 91-95, 116 • Str Porumbacu - bl. 89 • Str Simion Mehedinţi - bl. 98, 99, 117, 90 • Str George Vâlsan - bl. 109, 107, 108 • Str George Mihail Zamfirescu - bl. 102 • Str Grigore Preoteasa - bl. 115A, 115, 97, 96, 118 • Str Ceahlăul - bl. 104, 103, 24, 106, 102A"
     },
     {
@@ -1654,10 +1630,10 @@
       "blocks": 31,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire din cauza CET Grivita",
-      "estimated_restore": "2026-12-08T10:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-08T23:00",
+      "on_time_probability": 0.176,
+      "basis_n": 51,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Olăneşti - bl. 76A, 83 • Str Pădureni - bl. 51, 52, 58D, 53A, 53B, 53C, 52 • Str Vintilă Mihăilescu - bl. 78, 54, 55, 56, 57, 58, 59, 77, 80, 79, 44 • Str Zboina Neagră - bl. 81, 74 • Str Ceahlăul - bl. 82, 75, 76 • Cal Crângaşi - bl. 46, 48, 49, 45, 50, 47"
     },
     {
