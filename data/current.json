@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T18:00:09",
+  "scraped_at": "2026-12-08T18:15:08",
   "status": "ok",
   "outages": [
     {
@@ -30,15 +30,39 @@
     },
     {
       "sector": 2,
-      "pt_name": "1 Colentina",
-      "blocks": 7,
+      "pt_name": "AUTOCENTER",
+      "blocks": 1,
       "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-08T23:30",
-      "on_time_probability": 0.562,
-      "basis_n": 1689,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Maşina de Pâine - bl.2, T111, 1 • Str Vaporul lui Assan - bl.4 • Str Irimicului - bl.1, 2, 3"
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
+      "estimated_restore": null,
+      "zone_raw": "• Str Venerei -"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Sp. Fundeni",
+      "blocks": 1,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
+      "estimated_restore": null,
+      "zone_raw": "• Şos Fundeni -"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Universitatea Tehnica OGA",
+      "blocks": 1,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
+      "estimated_restore": null,
+      "zone_raw": "• Str Răscoala 1907 -"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Sp. Fundeni - Camine Fundeni",
+      "blocks": 1,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
+      "estimated_restore": null,
+      "zone_raw": "• Şos Fundeni -"
     },
     {
       "sector": 2,
@@ -123,18 +147,6 @@
       "basis_n": 1689,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Şos Ştefan cel Mare - bl.32, 37, 31, 30"
-    },
-    {
-      "sector": 2,
-      "pt_name": "17-18 Petricani",
-      "blocks": 15,
-      "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a încălzirii din cauza manevrelor de echilibrare hidraulică a rețelei termice",
-      "estimated_restore": "2026-12-08T23:30",
-      "on_time_probability": 0.268,
-      "basis_n": 41,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Doamna Ghica - bl.1, 2, 3 ,4 • Str Lăptari Tei - bl.26,25 • Bld Lacul Tei - bl.17-18 • Str Teiul Doamnei - bl.M14,15, 16, 24, 23, 22, 21, 20 • Int Teiul Doamnei - bl. 19"
     },
     {
       "sector": 2,
@@ -2737,7 +2749,7 @@
       "blocks": 35,
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum, canal comun cu reteaua primara - Str Pecineaga",
-      "estimated_restore": "2026-12-08T18:30",
+      "estimated_restore": "2026-12-08T19:30",
       "on_time_probability": 0.519,
       "basis_n": 77,
       "basis_bucket": "pt_cause_slip",
