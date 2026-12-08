@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-08T08:45:08",
+  "scraped_at": "2026-12-08T09:00:08",
   "status": "ok",
   "outages": [
     {
@@ -791,9 +791,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie conducta DN 500mm circuit primar-Sos Oltenitei",
       "estimated_restore": "2026-12-08T09:00",
-      "on_time_probability": 0.558,
-      "basis_n": 52,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Şos Olteniţei - Asociatia Casa Ioana, Sc.NN Prod Confectii Trico, Sc,Tera Prod Srl • Str Daracului - Gradinita Martisor Corp B"
     },
     {
@@ -803,9 +803,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie conducta DN 500mm circuit primar-Sos Oltenitei",
       "estimated_restore": "2026-12-08T09:00",
-      "on_time_probability": 0.438,
-      "basis_n": 64,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Mărţişor - Scoala Gimnaziala Martisor • Şos Olteniţei - bl. 1, 2, 3, 7, 8, 9, G1, G2, G3, G4, G5"
     },
     {
@@ -815,9 +815,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie conducta DN 500mm circuit primar-Sos Oltenitei",
       "estimated_restore": "2026-12-08T09:00",
-      "on_time_probability": 0.525,
-      "basis_n": 59,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Mărţişor - Imobil nr.1 • Şos Olteniţei - bl. 4, 5, 6, 10, 11, 12, G6, G7 Turn • Str Prinosului - Imobil nr.2"
     },
     {
@@ -1335,6 +1335,18 @@
       "basis_n": 11021,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Poiana Cernei - bl. Z4"
+    },
+    {
+      "sector": 6,
+      "pt_name": "4/7 - Partial",
+      "blocks": 6,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - (str.Pascani.)",
+      "estimated_restore": "2026-12-08T19:30",
+      "on_time_probability": 0.212,
+      "basis_n": 33,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Paşcani - bl. D5, • Str Drumul Taberei - bl. A6 • Str Cetatea Histria - bl.MIIB8/13 • Str Delineşti - bl.TD45, MIIB8/11, MIIB8/12"
     },
     {
       "sector": 6,
