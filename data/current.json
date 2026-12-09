@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-09T16:45:07",
+  "scraped_at": "2026-12-09T17:15:07",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "Radu Beller",
+      "blocks": 25,
+      "service": "Oprire ACC/INC",
+      "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la PT-ul termic.",
+      "estimated_restore": "2026-12-09T21:00",
+      "on_time_probability": 0.287,
+      "basis_n": 87,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str N. Constantinescu - bl. 15A, 14, 14A, 16, 16A, 13, 15, imob.Nr.60 • Str Lt. D. Darian - Nr.27 • Str George Călinescu - bl. 17, 17A, 19A, 20B, 20A • Str Gen. Andrei Popovici - bl. 8, 7, 8A, 7A, imob.Nr.65, 41 • Str Constantin D. Aricescu - bl. 21, 20 • Str Ştefan Protopopescu - bl. 3, 4, 2"
+    },
     {
       "sector": 2,
       "pt_name": "Bl.100",
@@ -2580,6 +2592,18 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Ale Perişoru - bl. H34, H35, H36 • Ale Giurgeni - bl.F6, F7, F8, F9, F10, F11, F12, F13, F14 • Str Gura Ialomiţei - bl. PC8, PC9, PC10, PC11,H33,H32 PC12, H28, H29, H30, H31 • Str Feteşti - bl. V13, H27"
+    },
+    {
+      "sector": 4,
+      "pt_name": "3 Zona II",
+      "blocks": 19,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie în punctul termic pe circuitul de încălzire",
+      "estimated_restore": "2026-12-09T23:30",
+      "on_time_probability": 0.625,
+      "basis_n": 32,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Vatra Dornei - Scoala nr.108 • Bld Constantin Brâncoveanu - bl. C4A, C4B, E13, V1A, V3, V4 • Str Dorohoi - bl. EF24, F15 • Str Covasna - bl. E11, E15, E16, F13, F17, F18 • Ale Covasna - bl. E14, EF23, F12, F14, F16"
     },
     {
       "sector": 4,
