@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-09T07:15:08",
+  "scraped_at": "2026-12-09T08:45:08",
   "status": "ok",
   "outages": [
     {
@@ -2697,6 +2697,18 @@
       "basis_n": 43,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Lacul Plopului - bl. V7, P73 • Cal 13 Septembrie - bl. V1, V3, V4, V5, V6 • Str Şerbota - bl. P74, V8, V9, V19, V20, V21 • Str Sg. maj. Ion Nedeleanu - bl. V22, V23"
+    },
+    {
+      "sector": 6,
+      "pt_name": "2 Virtuții - Partial",
+      "blocks": 8,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
+      "estimated_restore": "2026-12-09T19:30",
+      "on_time_probability": 0.3,
+      "basis_n": 20,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Cal Apeductului - bl.B5A • Str Dreptăţii - bl. A6 • Str Veteranilor - bl. B4, B6 • Str Dealul Ţugulea - bl. A4, A5, B5B, B5C"
     },
     {
       "sector": 6,
