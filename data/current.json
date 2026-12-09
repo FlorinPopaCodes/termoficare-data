@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-09T09:30:08",
+  "scraped_at": "2026-12-09T09:45:08",
   "status": "ok",
   "outages": [
     {
@@ -15,6 +15,30 @@
       "basis_n": 49,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Turda - bl. 39, 37, 34, 35, 36, 38 • Str Gala Galaction - imob.Nr.89, 90, 88 • Str Abrud - bl. 12C • Bld Ion Mihalache - bl. 12A, 13A, 14, 11 • Str Ing. Zablovschi - bl. 12B, 13B, imob.Nr.6A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Bl.100",
+      "blocks": 1,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie circuit primar",
+      "estimated_restore": "2026-12-09T18:00",
+      "on_time_probability": 0.628,
+      "basis_n": 43,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Pantelimon - bl. 100"
+    },
+    {
+      "sector": 2,
+      "pt_name": "6 Mosilor",
+      "blocks": 8,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie circuit primar.",
+      "estimated_restore": "2026-12-09T18:00",
+      "on_time_probability": 0.505,
+      "basis_n": 109,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Cercului - bl.5-7 • Cal Moşilor - bl. 9, 3, 1Bis, 1 ( nr. 145 ), 11, 11B, 15; 1 ( nr. 189)"
     },
     {
       "sector": 2,
@@ -378,15 +402,6 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Maior Vasile Băcilă - bl.33, 33A, 34, 34A, 32, 32A, 31A • Str Pescarilor - bl.36, • Str Răscoala 1907 - bl.31 • Str Radovanu - bl.37, 38, 39, 41, 42, 43, 44, 45"
-    },
-    {
-      "sector": 2,
-      "pt_name": "6 Mosilor",
-      "blocks": 8,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
-      "estimated_restore": null,
-      "zone_raw": "• Str Cercului - bl.5-7 • Cal Moşilor - bl. 9, 3, 1Bis, 1 ( nr. 145 ), 11, 11B, 15; 1 ( nr. 189)"
     },
     {
       "sector": 2,
@@ -2655,6 +2670,18 @@
     },
     {
       "sector": 4,
+      "pt_name": "Observator Astronomic",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
+      "estimated_restore": "2026-12-11T12:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Piscului -"
+    },
+    {
+      "sector": 4,
       "pt_name": "1 Serban Voda",
       "blocks": 4,
       "service": "Oprire ACC/INC",
@@ -2712,6 +2739,18 @@
       "basis_n": 24,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Mocăncuţei - Imobil nr.12 • Bld Gheorghe Şincai - bl. 2, 4 • Str Tineretului - bl 5,Z1 • Str Trestiana - bl. 3 • Str Constantin Rădulescu-Motru - bl. 1, 35 • Str Cuza Vodă - bl. 37A"
+    },
+    {
+      "sector": 4,
+      "pt_name": "Sala Polivalenta",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
+      "estimated_restore": "2026-12-11T12:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Cal Piscului -"
     },
     {
       "sector": 4,
