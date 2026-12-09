@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-09T14:45:07",
+  "scraped_at": "2026-12-09T15:15:09",
   "status": "ok",
   "outages": [
     {
@@ -2703,18 +2703,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "2 Zona II - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-09T15:00",
-      "on_time_probability": 0.466,
-      "basis_n": 6111,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Stupilor - bl. EF22"
-    },
-    {
-      "sector": 4,
       "pt_name": "Complex Comercial",
       "blocks": 4,
       "service": "Oprire ACC/INC",
@@ -2988,18 +2976,6 @@
       "basis_n": 27,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Constantin Lecca - bl 66E • Str Pictor Mihail Dan - bl 62, 67 • Şos Sălaj - bl 34, 62A, 62B • Str Malcoci - bl 36, 45, 46 • Str Vasile Dumitrescu - bl 66C • Str Dunavăţ - bl 63, 66D, 45A, 45B, 45C, 70A • Str Teliţa - bl 66A, 66B, 67A, 70, Policlinica Malcoci • Str Frecăţei - bl 35 • Cal Rahovei - bl 44, 44A, 52, 66"
-    },
-    {
-      "sector": 5,
-      "pt_name": "11 Margeanului - Partial",
-      "blocks": 8,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum traversare CD bl M 142",
-      "estimated_restore": "2026-12-09T15:00",
-      "on_time_probability": 0.333,
-      "basis_n": 24,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Petre Ispirescu - bl. M137, M138, M140, • Str Crăişorului - bl. M136, M143A, M143B • Str Dumbrava Nouă - bl. M141, M142,"
     },
     {
       "sector": 5,
