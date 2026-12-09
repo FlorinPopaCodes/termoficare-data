@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-09T10:15:09",
+  "scraped_at": "2026-12-09T11:30:09",
   "status": "ok",
   "outages": [
     {
@@ -2610,6 +2610,18 @@
     },
     {
       "sector": 4,
+      "pt_name": "2 Zona II - Partial",
+      "blocks": 1,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
+      "estimated_restore": "2026-12-09T15:00",
+      "on_time_probability": 0.466,
+      "basis_n": 6111,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Ale Stupilor - bl. EF22"
+    },
+    {
+      "sector": 4,
       "pt_name": "Complex Comercial",
       "blocks": 4,
       "service": "Oprire ACC/INC",
@@ -2952,6 +2964,30 @@
       "basis_n": 0,
       "basis_bucket": "overdue",
       "zone_raw": "• Str Lacul Plopului - bl. V7, P73 • Cal 13 Septembrie - bl. V1, V3, V4, V5, V6 • Str Şerbota - bl. P74, V8, V9, V19, V20, V21 • Str Sg. maj. Ion Nedeleanu - bl. V22, V23"
+    },
+    {
+      "sector": 6,
+      "pt_name": "SC 3/3 -MODULE TERMICE - Partial",
+      "blocks": 1,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie în modulul termic pe circuitul de apă caldă de consum",
+      "estimated_restore": "2026-12-09T14:30",
+      "on_time_probability": 0.615,
+      "basis_n": 39,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Sănduleşti - bl. OD7 modul 1"
+    },
+    {
+      "sector": 6,
+      "pt_name": "SC 11",
+      "blocks": 9,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
+      "estimated_restore": "2026-12-09T15:30",
+      "on_time_probability": 0.574,
+      "basis_n": 61,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Partiturii - bl. 66 • Str Floare Roşie - bl. 65 • Str Estacadei - bl. 81, 82, N14 • Str Ghirlandei - bl. 64, 78, 79, 80"
     },
     {
       "sector": 6,
