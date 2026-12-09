@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-09T18:30:09",
+  "scraped_at": "2026-12-09T18:45:07",
   "status": "ok",
   "outages": [
     {
@@ -2609,25 +2609,13 @@
       "sector": 4,
       "pt_name": "2 Lanariei",
       "blocks": 15,
-      "service": "Oprire ACC/INC",
+      "service": "Deficienta ACC/INC",
       "cause": "Manevre de echilibrare hidraulica .",
       "estimated_restore": "2026-12-09T23:00",
       "on_time_probability": 0.355,
       "basis_n": 626,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Maria Tănase - bl. 13 • Bld Gheorghe Şincai - bl. 11, 12 • Str Viorele - bl. 15, 17, 18, 20A, 20B, 22, 37, Scoala nr. 97 • Cal Văcăreşti - bl. 23, 24 • Ale Borcea - bl. 14, 16"
-    },
-    {
-      "sector": 4,
-      "pt_name": "Spinis",
-      "blocks": 26,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie în punctul termic pe circuitul primar",
-      "estimated_restore": "2026-12-09T18:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Spiniş - bl. 19, 24, 43, 45, 48, 104, 105 • Str Râul Şoimului - bl. 25, 26, 27, 28, 46, 47, 49 • Şos Giurgiului - bl. 4A, 4B • Str Grădiştea - bl. 101 • Drm Găzarului - bl. 18, 21, 22, 50 • Str Tătuleşti - bl. 44, 98, 100A, 100B, 103"
     },
     {
       "sector": 4,
