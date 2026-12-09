@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-09T08:45:08",
+  "scraped_at": "2026-12-09T09:00:08",
   "status": "ok",
   "outages": [
     {
@@ -2532,6 +2532,138 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Ale Perişoru - bl. H34, H35, H36 • Ale Giurgeni - bl.F6, F7, F8, F9, F10, F11, F12, F13, F14 • Str Gura Ialomiţei - bl. PC8, PC9, PC10, PC11,H33,H32 PC12, H28, H29, H30, H31 • Str Feteşti - bl. V13, H27"
+    },
+    {
+      "sector": 4,
+      "pt_name": "Complex Comercial",
+      "blocks": 4,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
+      "estimated_restore": "2026-12-11T12:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Şos Olteniţei - Asociatia Casa Ioana, Sc.NN Prod Confectii Trico, Sc,Tera Prod Srl • Str Daracului - Gradinita Martisor Corp B"
+    },
+    {
+      "sector": 4,
+      "pt_name": "2 Oltenitei",
+      "blocks": 12,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
+      "estimated_restore": "2026-12-11T12:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Mărţişor - Scoala Gimnaziala Martisor • Şos Olteniţei - bl. 1, 2, 3, 7, 8, 9, G1, G2, G3, G4, G5"
+    },
+    {
+      "sector": 4,
+      "pt_name": "2 Serban Voda",
+      "blocks": 5,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
+      "estimated_restore": "2026-12-11T12:00",
+      "on_time_probability": 0.478,
+      "basis_n": 23,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Mitropolitul Dosoftei - Imobil nr.6 • Cal Şerban Vodă - bl. 13, 14, 15, Imobil nr.168"
+    },
+    {
+      "sector": 4,
+      "pt_name": "1 Oltenita Placare",
+      "blocks": 4,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
+      "estimated_restore": "2026-12-11T12:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Şos Olteniţei - bl. 4, 5, 6 • Str Păduroiu - B24 • Bld Constantin Brâncoveanu - U.M.0221"
+    },
+    {
+      "sector": 4,
+      "pt_name": "2 Stoian Militaru",
+      "blocks": 15,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
+      "estimated_restore": "2026-12-11T12:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Stoian Militaru - bl. 17, 18 • Str Padeşu - bl. 4, 5, 9, 10, 14, 15 • Str Pictor Ştefan Dimitrescu - bl. 3, 7, 8, 11, 12, 13 • Str Laloşu - bl. 6"
+    },
+    {
+      "sector": 4,
+      "pt_name": "1 Serban Voda",
+      "blocks": 4,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
+      "estimated_restore": "2026-12-11T12:00",
+      "on_time_probability": 0.286,
+      "basis_n": 21,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Simion - Imobil nr. 42 • Str G-ral Candiano Popescu - bl. 2 • Cal Şerban Vodă - bl. 1, 2, 2B"
+    },
+    {
+      "sector": 4,
+      "pt_name": "2 Oltenita Placare",
+      "blocks": 9,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
+      "estimated_restore": "2026-12-11T12:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Stoian Militaru - bl. 7B • Şos Olteniţei - bl. 6A , 7A, 11C • Str Alunişului - bl. 11A, 11B • Str Radului - bl. 8A, 10A • Str Dr. Anton Colorian - bl. 9A"
+    },
+    {
+      "sector": 4,
+      "pt_name": "1 Stoian Militaru",
+      "blocks": 6,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
+      "estimated_restore": "2026-12-11T12:00",
+      "on_time_probability": 0.292,
+      "basis_n": 24,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Padeşu - bl. 1 • Str Pictor Ştefan Dimitrescu - bl. 2, 19 • Str Şura Mare - bl. 1A, 1B • Str Cornetului - bl. 20"
+    },
+    {
+      "sector": 4,
+      "pt_name": "3 Oltenita Placare",
+      "blocks": 22,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
+      "estimated_restore": "2026-12-11T12:00",
+      "on_time_probability": 0.261,
+      "basis_n": 23,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Olteniţei - bl. 2A, 2B, 2C, 2D, 3C, 3D, 3E, 4A, 4B, 4C, 4D, 5A, 5B, 5C, 5D, 5E • Str Gheorghe Adamescu - bl. 4E • Str Pometului - Imobil nr.41 • Str Laloşu - bl. 3A, 3B, 2E"
+    },
+    {
+      "sector": 4,
+      "pt_name": "Sincai",
+      "blocks": 8,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
+      "estimated_restore": "2026-12-11T12:00",
+      "on_time_probability": 0.292,
+      "basis_n": 24,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Mocăncuţei - Imobil nr.12 • Bld Gheorghe Şincai - bl. 2, 4 • Str Tineretului - bl 5,Z1 • Str Trestiana - bl. 3 • Str Constantin Rădulescu-Motru - bl. 1, 35 • Str Cuza Vodă - bl. 37A"
+    },
+    {
+      "sector": 4,
+      "pt_name": "Pieptanari",
+      "blocks": 14,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
+      "estimated_restore": "2026-12-11T12:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Constantin Mănescu - bl. 6, 7, 8, Comunitatea Musulmană • Bld Pieptănari - bl. 5 • Str Dârste - Imobil nr.3 • Şos Viilor - bl. 4AB • Str Dumitru P. Botez - bl. Plomba 12 • Cal Şerban Vodă - bl. 2, 3A, 3B, 11 • Str Pandele Roşca - Scoala Gimnaziala Princepesa Margareta • Str Nicolae Galea - bl. 10 • Str Scarlat Otulescu - bl. 9"
     },
     {
       "sector": 4,
