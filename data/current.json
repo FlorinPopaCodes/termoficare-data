@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-09T18:45:07",
+  "scraped_at": "2026-12-09T19:45:08",
   "status": "ok",
   "outages": [
     {
@@ -3093,18 +3093,6 @@
       "basis_n": 54,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Valea Cascadelor - bl. F1, G2, H3, 13, bloc locuinte Valea Cascadelor nr. 15"
-    },
-    {
-      "sector": 6,
-      "pt_name": "4 Crivina",
-      "blocks": 31,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-09T23:30",
-      "on_time_probability": 0.176,
-      "basis_n": 51,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Olăneşti - bl. 76A, 83 • Str Pădureni - bl. 51, 52, 58D, 53A, 53B, 53C, 52 • Str Vintilă Mihăilescu - bl. 78, 54, 55, 56, 57, 58, 59, 77, 80, 79, 44 • Str Zboina Neagră - bl. 81, 74 • Str Ceahlăul - bl. 82, 75, 76 • Cal Crângaşi - bl. 46, 48, 49, 45, 50, 47"
     },
     {
       "sector": 6,
