@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-09T14:00:07",
+  "scraped_at": "2026-12-09T14:45:07",
   "status": "ok",
   "outages": [
     {
@@ -2583,6 +2583,126 @@
     },
     {
       "sector": 4,
+      "pt_name": "Metalurgiei",
+      "blocks": 5,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR",
+      "estimated_restore": "2026-12-11T23:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Bld Alexandru Obregia - bl. OD1, 2B, 2A, M1, OD2"
+    },
+    {
+      "sector": 4,
+      "pt_name": "4 Nitu Vasile",
+      "blocks": 16,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR",
+      "estimated_restore": "2026-12-11T23:00",
+      "on_time_probability": 0.23,
+      "basis_n": 578,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Ale Secuilor - bl. 24, 35, N24, N25 • Str Secuilor - bl. 34, 23 • Str Sg. Niţu Vasile - bl. 36 • Ale Mirea Mioara Luiza - bl. N7, N20, N22, N23, 20V, 33 • Ale Donea Diana Alexandra - bl. 19 • Ale Cricovul Dulce - bl. N21, 19V"
+    },
+    {
+      "sector": 4,
+      "pt_name": "2 Nitu Vasile",
+      "blocks": 17,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR",
+      "estimated_restore": "2026-12-11T23:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Sg. Niţu Vasile - bl. 10, 11V, 25, 26 • Str Rezonanţei - bl. 7, 8, 12V, 13V, 14V, N26 • Bld Constantin Brâncoveanu - bl. 27, 28 • Ale Cricovul Sărat - bl. 11, 12, 13, 14, N27"
+    },
+    {
+      "sector": 4,
+      "pt_name": "1 Nitu Vasile",
+      "blocks": 19,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR",
+      "estimated_restore": "2026-12-11T23:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Secuilor - bl. 2, 3, 4, 5; Scoala Gimnaziala nr.96 • Str Sg. Niţu Vasile - bl. 1, 1V, 2, 3V, 4V, 5V, 6V, 8V, 9V, Complex Comercial • Ale Mirea Mioara Luiza - bl. 6. 7, Biserica • Ale Cricovul Sărat - bl. 8, 9, 10"
+    },
+    {
+      "sector": 4,
+      "pt_name": "5 Oltenita",
+      "blocks": 10,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR",
+      "estimated_restore": "2026-12-11T23:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Mărţişor - Imobil nr.1 • Şos Olteniţei - bl. 4, 5, 6, 10, 11, 12, G6, G7 Turn • Str Prinosului - Imobil nr.2"
+    },
+    {
+      "sector": 4,
+      "pt_name": "Modul Termic - Colegiul National Octav Onicescu",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR",
+      "estimated_restore": "2026-12-11T23:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Trivale -"
+    },
+    {
+      "sector": 4,
+      "pt_name": "2 A Metalurgiei",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR",
+      "estimated_restore": "2026-12-11T23:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Bld Alexandru Obregia - 2A"
+    },
+    {
+      "sector": 4,
+      "pt_name": "17 Dolhasca",
+      "blocks": 11,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR",
+      "estimated_restore": "2026-12-11T23:00",
+      "on_time_probability": 0.23,
+      "basis_n": 578,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Sg. Gheorghe Tache - bl. 17 • Şos Olteniţei - bl. 1, 2, 3, 13, 14, 16, Parohie • Str Huşi - bl. PA1, PA2 • Str Dolhasca - Vila Serban"
+    },
+    {
+      "sector": 4,
+      "pt_name": "3 Nitu Vasile",
+      "blocks": 23,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR",
+      "estimated_restore": "2026-12-11T23:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Secuilor - bl. 21, 22 • Ale Donea Diana Alexandra - bl.19, 32, V18, 19B • Str Rezonanţei - bl. 15+16 • Bld Constantin Brâncoveanu - bl. 29, 30 • Ale Cricovul Dulce - bl. 15, 16, 17, 18, 17-18, N16, N17, N18, N19, N21, Policlinica • Ale Adrian Dan Urucu - bl. 20, 31, N17, Gradinița nr.227"
+    },
+    {
+      "sector": 4,
+      "pt_name": "Scoala Gimnaziala Nr.190",
+      "blocks": 0,
+      "service": "Oprire ACC/INC",
+      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR",
+      "estimated_restore": "2026-12-11T23:00",
+      "on_time_probability": 0.392,
+      "basis_n": 1641,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Sg. Niţu Vasile - Sc.Gimnaziala Nr.190"
+    },
+    {
+      "sector": 4,
       "pt_name": "2 Zona II - Partial",
       "blocks": 1,
       "service": "Oprire ACC",
@@ -2763,18 +2883,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "4 Nitu Vasile",
-      "blocks": 16,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
-      "estimated_restore": "2026-12-09T23:00",
-      "on_time_probability": 0.189,
-      "basis_n": 37,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Secuilor - bl. 24, 35, N24, N25 • Str Secuilor - bl. 34, 23 • Str Sg. Niţu Vasile - bl. 36 • Ale Mirea Mioara Luiza - bl. N7, N20, N22, N23, 20V, 33 • Ale Donea Diana Alexandra - bl. 19 • Ale Cricovul Dulce - bl. N21, 19V"
-    },
-    {
-      "sector": 4,
       "pt_name": "1 Bis Zona I",
       "blocks": 19,
       "service": "Deficienta INC",
@@ -2808,18 +2916,6 @@
       "basis_n": 1580,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Străduinţei - bl. O4 • Str Aliorului - bl. E11, Gradinita 101 Dalmatieni • Bld Alexandru Obregia - bl. O3 • Ale Ciceu - bl. 5B, E12, E13, E14, R10"
-    },
-    {
-      "sector": 4,
-      "pt_name": "17 Dolhasca",
-      "blocks": 11,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire- Lucrari POIM, Lot 4- Obiectiv 17",
-      "estimated_restore": "2026-12-09T23:00",
-      "on_time_probability": 0.174,
-      "basis_n": 46,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Sg. Gheorghe Tache - bl. 17 • Şos Olteniţei - bl. 1, 2, 3, 13, 14, 16, Parohie • Str Huşi - bl. PA1, PA2 • Str Dolhasca - Vila Serban"
     },
     {
       "sector": 4,
@@ -2916,18 +3012,6 @@
     },
     {
       "sector": 6,
-      "pt_name": "SC 3/3 -MODULE TERMICE - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie în modulul termic pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-09T14:30",
-      "on_time_probability": 0.615,
-      "basis_n": 39,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Sănduleşti - bl. OD7 modul 1"
-    },
-    {
-      "sector": 6,
       "pt_name": "SC 11",
       "blocks": 9,
       "service": "Oprire ACC",
@@ -3021,18 +3105,6 @@
       "basis_n": 86,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Apeductului - bl. A1, A3A, B5A, B7, B4 A+B, A4B, A4A • Str Dreptăţii - bl. A6, A3B • Şos Virtuţii - bl. R4A • Str Veteranilor - bl. B3, B4, B6, B8 • Bld Uverturii - bl. B1, B2, A2 • Str Dealul Ţugulea - bl. A4, A5, B5B, B5C, B9"
-    },
-    {
-      "sector": 6,
-      "pt_name": "8 Crivina",
-      "blocks": 29,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-09T23:30",
-      "on_time_probability": 0.167,
-      "basis_n": 90,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Nicolae Oncescu - bl. 104A, 100, 105, 101, 114, 110, 111, 112,113 • Str Zboina Neagră - bl. 91-95, 116 • Str Porumbacu - bl. 89 • Str Simion Mehedinţi - bl. 98, 99, 117, 90 • Str George Vâlsan - bl. 109, 107, 108 • Str George Mihail Zamfirescu - bl. 102 • Str Grigore Preoteasa - bl. 115A, 115, 97, 96, 118 • Str Ceahlăul - bl. 104, 103, 24, 106, 102A"
     },
     {
       "sector": 6,
