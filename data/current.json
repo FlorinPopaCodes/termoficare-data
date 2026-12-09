@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-09T16:30:07",
+  "scraped_at": "2026-12-09T16:45:07",
   "status": "ok",
   "outages": [
     {
@@ -2580,6 +2580,18 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Ale Perişoru - bl. H34, H35, H36 • Ale Giurgeni - bl.F6, F7, F8, F9, F10, F11, F12, F13, F14 • Str Gura Ialomiţei - bl. PC8, PC9, PC10, PC11,H33,H32 PC12, H28, H29, H30, H31 • Str Feteşti - bl. V13, H27"
+    },
+    {
+      "sector": 4,
+      "pt_name": "2 Lanariei",
+      "blocks": 15,
+      "service": "Oprire ACC/INC",
+      "cause": "Manevre de echilibrare hidraulica .",
+      "estimated_restore": "2026-12-09T23:00",
+      "on_time_probability": 0.355,
+      "basis_n": 626,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Maria Tănase - bl. 13 • Bld Gheorghe Şincai - bl. 11, 12 • Str Viorele - bl. 15, 17, 18, 20A, 20B, 22, 37, Scoala nr. 97 • Cal Văcăreşti - bl. 23, 24 • Ale Borcea - bl. 14, 16"
     },
     {
       "sector": 4,
