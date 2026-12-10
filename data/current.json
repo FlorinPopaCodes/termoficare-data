@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-10T09:15:07",
+  "scraped_at": "2026-12-10T09:30:06",
   "status": "ok",
   "outages": [
     {
@@ -2853,6 +2853,30 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de către CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
+    },
+    {
+      "sector": 6,
+      "pt_name": "SC 4/3 -MODULE TERMICE - Partial",
+      "blocks": 1,
+      "service": "Oprire INC",
+      "cause": "Lucrari pe circuitul de încălzire -Al. Poiana Muntelui",
+      "estimated_restore": "2026-12-10T13:00",
+      "on_time_probability": 0.366,
+      "basis_n": 2366,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Ale Poiana Muntelui - bl.OD3"
+    },
+    {
+      "sector": 6,
+      "pt_name": "4/6 - Partial",
+      "blocks": 1,
+      "service": "Oprire ACC",
+      "cause": "Lucrari pe circuitul de apă caldă de consum -Al. Valea Salciei",
+      "estimated_restore": "2026-12-10T13:00",
+      "on_time_probability": 0.366,
+      "basis_n": 2366,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Ale Valea Salciei - bl . D6"
     },
     {
       "sector": 6,
