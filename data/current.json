@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-10T16:30:08",
+  "scraped_at": "2026-12-10T17:30:07",
   "status": "ok",
   "outages": [
     {
@@ -822,15 +822,6 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Ferdinand I -"
-    },
-    {
-      "sector": 2,
-      "pt_name": "8 Doamna Ghica",
-      "blocks": 3,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
-      "estimated_restore": null,
-      "zone_raw": "• Str Pâncota - bl.11 Nord, 12 Nord,13 Nord"
     },
     {
       "sector": 2,
@@ -3101,9 +3092,9 @@
       "service": "Oprire ACC",
       "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
       "estimated_restore": "2026-12-10T17:30",
-      "on_time_probability": 0.63,
-      "basis_n": 27,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Straja - bl. 52 • Str Moldoveni - bl. B15, B21 • Str Grădiştea - bl. 48, B5 • Str Reşiţa - bl. 49, 50, 51, Biserica Sf. Daniel • Str Huedin - bl. A26, 34, M1/2 • Ale Huedin - bl. 2, 3, 4, 5 • Str Uioara - bl. 33"
     },
     {
@@ -3510,6 +3501,18 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de către CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
+    },
+    {
+      "sector": 6,
+      "pt_name": "SC 7/2 - MODULE TERMICE - Partial",
+      "blocks": 2,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie circuit primar STR. PRAVAT",
+      "estimated_restore": "2026-12-10T23:30",
+      "on_time_probability": 0.297,
+      "basis_n": 37,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Pravăţ - InstitutieGradinita 57 Hillary Clinton, Centru Medical Dr Taberei 34 • Ale Pravăţ - bl.MIIB8/2, MIIB8/3 • Bld Timişoara - Liceu Grigore Moisil"
     },
     {
       "sector": 6,
