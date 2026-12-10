@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-10T17:45:07",
+  "scraped_at": "2026-12-10T18:00:08",
   "status": "ok",
   "outages": [
     {
@@ -1518,30 +1518,6 @@
       "basis_n": 22,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Bld Camil Ressu - bl. H14, N12"
-    },
-    {
-      "sector": 3,
-      "pt_name": "8 C4/2",
-      "blocks": 5,
-      "service": "Oprire ACC/INC",
-      "cause": "Izolare bretea racorduri primare , pentru depistare si remediere avarii.",
-      "estimated_restore": "2026-12-10T18:00",
-      "on_time_probability": 0.641,
-      "basis_n": 39,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Pădurea Craiului - bl. H2, H3, H3bis • Str Liviu Rebreanu - bl. B1 • Str Lunca Bradului - bl. H1"
-    },
-    {
-      "sector": 3,
-      "pt_name": "7 C4/2",
-      "blocks": 14,
-      "service": "Oprire ACC/INC",
-      "cause": "Izolare bretea racorduri primare , pentru depistare si remediere avarii.",
-      "estimated_restore": "2026-12-10T18:00",
-      "on_time_probability": 0.619,
-      "basis_n": 42,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Lunca Moldovei - bl. B4 • Ale Lunca Mureşului - bl. Y4B, Y4C • Bld Nicolae Grigorescu - bl. B3bis • Str Pădurea Craiului - bl. B2 • Str Lunca Bradului - bl. H4, H4bis, H5, H5bis, B6, B7, M31,M31K • Ale Rotundă - bl. Y4A"
     },
     {
       "sector": 3,
@@ -3084,18 +3060,6 @@
       "basis_n": 29,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Uioara - bl. 12Bis, 35, 36, 46 • Ale Cetatea Veche - bl. 2Bis, 3Bis, 5, 37, 38, 39, 40, 41, 47"
-    },
-    {
-      "sector": 4,
-      "pt_name": "Huedin",
-      "blocks": 17,
-      "service": "Oprire ACC",
-      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
-      "estimated_restore": "2026-12-10T17:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Straja - bl. 52 • Str Moldoveni - bl. B15, B21 • Str Grădiştea - bl. 48, B5 • Str Reşiţa - bl. 49, 50, 51, Biserica Sf. Daniel • Str Huedin - bl. A26, 34, M1/2 • Ale Huedin - bl. 2, 3, 4, 5 • Str Uioara - bl. 33"
     },
     {
       "sector": 4,
