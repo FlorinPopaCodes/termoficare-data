@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-10T13:15:06",
+  "scraped_at": "2026-12-10T13:30:05",
   "status": "ok",
   "outages": [
     {
@@ -3507,18 +3507,6 @@
     },
     {
       "sector": 5,
-      "pt_name": "11 Margeanului - Partial",
-      "blocks": 8,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-10T15:00",
-      "on_time_probability": 0.32,
-      "basis_n": 25,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Petre Ispirescu - bl. M137, M138, M140 • Str Crăişorului - bl. M136, M143A, M143B • Str Dumbrava Nouă - bl. M141, M142"
-    },
-    {
-      "sector": 5,
       "pt_name": "Tribunal",
       "blocks": 7,
       "service": "Deficienta INC",
@@ -3605,9 +3593,9 @@
       "service": "Deficienta INC",
       "cause": "Mentenanță instalație interioară în punctul termic pentru circuit incalzire. Bd. Uverturii",
       "estimated_restore": "2026-12-10T13:30",
-      "on_time_probability": 0.366,
-      "basis_n": 2366,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Peştera Dâmbovicioara - bl. Colegiul Economic Costin C. Kirițescu • Str Partizanilor - bl. M3A. M10, M11, M3, M12 • Bld Iuliu Maniu - bl. 3, 4, 5 • Str Veteranilor - bl. M13, M14, M15 • Bld Uverturii - bl. 1, 9, 10"
     },
     {
@@ -3617,9 +3605,9 @@
       "service": "Oprire INC",
       "cause": "Mentenanță instalație interioară în punctul termic pentru circuit incalzire. str. Zboina Neagra.",
       "estimated_restore": "2026-12-10T13:30",
-      "on_time_probability": 0.366,
-      "basis_n": 2366,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Nicolae Oncescu - bl. 104A, 100, 105, 101, 114, 110, 111, 112,113 • Str Zboina Neagră - bl. 91-95, 116 • Str Porumbacu - bl. 89 • Str Simion Mehedinţi - bl. 98, 99, 117, 90 • Str George Vâlsan - bl. 109, 107, 108 • Str George Mihail Zamfirescu - bl. 102 • Str Grigore Preoteasa - bl. 115A, 115, 97, 96, 118 • Str Ceahlăul - bl. 104, 103, 24, 106, 102A"
     },
     {
