@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-10T10:15:07",
+  "scraped_at": "2026-12-10T10:45:07",
   "status": "ok",
   "outages": [
     {
@@ -42,6 +42,18 @@
     },
     {
       "sector": 1,
+      "pt_name": "Casata",
+      "blocks": 4,
+      "service": "Oprire ACC/INC",
+      "cause": "Depistare si Remediere Avarie Retea Primara",
+      "estimated_restore": "2026-12-10T23:30",
+      "on_time_probability": 0.246,
+      "basis_n": 69,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld G-ral Gheorghe Magheru - bl. 1, Casata"
+    },
+    {
+      "sector": 1,
       "pt_name": "1 Aviatiei",
       "blocks": 49,
       "service": "Oprire ACC/INC",
@@ -51,6 +63,18 @@
       "basis_n": 101,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Măguricea - bl. 3K, 3F, 8H, 8J, 8G • Str Nicolae G. Caramfil - bl. 1B, 1C, 10B, 10C, 10D • Str Elena Caragiani - bl. 8A-2, 8A-3, 2G, 3B, 8C, 2H, 3J, 3I, 8B • Şos Pipera - bl. 1D, 1E, 2D, 2E, 2F, 3E, 3D, 3C • Str Borşa - bl. 1A, 1B, 2 I, 2J, 8D, 8E, 3H, 3A, 8F, 3B, 10E, 10F, 3G • Str Smaranda Brăescu - bl. 2C, 1H, 1 I, 1G, 2K, 2B, 1F, 10G, 10 H • Str Feleacu - bl. 8I, 8A-1, 10A, 10I, FELEACU 2"
+    },
+    {
+      "sector": 1,
+      "pt_name": "Cosmonautilor",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Depistare si Remediere Avarie Retea Primara",
+      "estimated_restore": "2026-12-10T23:30",
+      "on_time_probability": 0.286,
+      "basis_n": 63,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str George Enescu - bl. 6"
     },
     {
       "sector": 1,
@@ -219,6 +243,18 @@
       "basis_n": 98,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str N. Constantinescu - bl. 9, 11, 11A • Str Lt. D. Darian - bl. 11B, 23 • Str Lt. Radu Beller - bl. 20, 22 • Str Gen. Andrei Popovici - bl. 6, 1+1B • Str Ştefan Protopopescu - bl. 24 • Str Puţul lui Zamfir - bl. 20A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "6 Colentina",
+      "blocks": 29,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
+      "estimated_restore": "2026-12-10T15:30",
+      "on_time_probability": 0.576,
+      "basis_n": 92,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Doamna Ghica - bl.62 • Str Deva - imob. Nr. 5, 7, 3 • Str Trei Scaune - imob. Nr. 4, 7, 9, 11, 13, 17, 19, 21, 12 • Str Oradea - imob. Nr.5, 16, 54, 52, 56, 66 • Str Odorhei - imob. Nr. 12, 16, 60, 62, 64, • Şos Colentina - bl.10, 9A,9B, 9C"
     },
     {
       "sector": 2,
@@ -1542,6 +1578,30 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Popa Lazăr - bl. Aversa • Şos Pantelimon - bl. P2, 5D, 5C, 5A, 5B, • Bld Ferdinand I - bl. E1- E4, G1- G3, imob.Nr.125"
+    },
+    {
+      "sector": 3,
+      "pt_name": "8 C4/2",
+      "blocks": 5,
+      "service": "Oprire ACC/INC",
+      "cause": "Izolare bretea racorduri primare , pentru depistare si remediere avarii.",
+      "estimated_restore": "2026-12-10T18:00",
+      "on_time_probability": 0.641,
+      "basis_n": 39,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Pădurea Craiului - bl. H2, H3, H3bis • Str Liviu Rebreanu - bl. B1 • Str Lunca Bradului - bl. H1"
+    },
+    {
+      "sector": 3,
+      "pt_name": "7 C4/2",
+      "blocks": 14,
+      "service": "Oprire ACC/INC",
+      "cause": "Izolare bretea racorduri primare , pentru depistare si remediere avarii.",
+      "estimated_restore": "2026-12-10T18:00",
+      "on_time_probability": 0.619,
+      "basis_n": 42,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Lunca Moldovei - bl. B4 • Ale Lunca Mureşului - bl. Y4B, Y4C • Bld Nicolae Grigorescu - bl. B3bis • Str Pădurea Craiului - bl. B2 • Str Lunca Bradului - bl. H4, H4bis, H5, H5bis, B6, B7, M31,M31K • Ale Rotundă - bl. Y4A"
     },
     {
       "sector": 3,
@@ -3087,18 +3147,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "Ct Marasesti 11",
-      "blocks": 4,
-      "service": "Oprire ACC/INC",
-      "cause": "Lucrari furnizor gaze naturale , lipsa alimentare cu gaze naturale la Centrala Termica",
-      "estimated_restore": "2026-12-10T12:30",
-      "on_time_probability": 0.392,
-      "basis_n": 1641,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Dimitrie Cantemir - Bl 9,10,11 • Bld Mărăşeşti - Bl 1"
-    },
-    {
-      "sector": 4,
       "pt_name": "5 Metalurgiei",
       "blocks": 7,
       "service": "Oprire ACC/INC",
@@ -3525,6 +3573,18 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de către CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
+    },
+    {
+      "sector": 6,
+      "pt_name": "2/2",
+      "blocks": 10,
+      "service": "Oprire ACC",
+      "cause": "Curatat schimbatoare de apă caldă de consum in PT",
+      "estimated_restore": "2026-12-10T13:00",
+      "on_time_probability": 0.332,
+      "basis_n": 1799,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Drumul Taberei - bl. T1, T2, OD3 • Str Pravăţ - bl. P4, P5, P6, Z34, Z35 • Ale Pravăţ - bl. Z5, Z6"
     },
     {
       "sector": 6,
