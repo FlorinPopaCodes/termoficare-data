@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-10T21:30:07",
+  "scraped_at": "2026-12-10T21:45:08",
   "status": "ok",
   "outages": [
     {
@@ -3465,18 +3465,6 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de către CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
-    },
-    {
-      "sector": 6,
-      "pt_name": "B Giulești",
-      "blocks": 14,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie racord primar - (Cal. Giulesti.)",
-      "estimated_restore": "2026-12-10T23:30",
-      "on_time_probability": 0.377,
-      "basis_n": 53,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Cal Giuleşti - bl. A, B20, B, B19, D2, E2, B21, D1, B3, C, B2, B1 • Str Plaviei - Imobil Str. Plaviei nr. 5"
     },
     {
       "sector": 6,
