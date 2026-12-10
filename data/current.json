@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-10T15:15:06",
+  "scraped_at": "2026-12-10T15:30:07",
   "status": "ok",
   "outages": [
     {
@@ -1538,9 +1538,9 @@
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
       "estimated_restore": "2026-12-10T15:30",
-      "on_time_probability": 0.535,
-      "basis_n": 43,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Fuiorului - bl. H16A, H16B, H17, Y3 • Ale Fuiorului - bl. H16A, H16B, H17, Y3 • Str Firidei - bl. H15, H19 • Ale Lotrioara - bl. H25, N10 • Str Rotundă - bl. H19B • Bld Camil Ressu - bl. H14, H26, N8, N9, N11, N12"
     },
     {
@@ -3525,30 +3525,6 @@
       "basis_n": 53,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Giuleşti - bl. A, B20, B, B19, D2, E2, B21, D1, B3, C, B2, B1 • Str Plaviei - Imobil Str. Plaviei nr. 5"
-    },
-    {
-      "sector": 6,
-      "pt_name": "3/7",
-      "blocks": 35,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie în punctul termic pe circuitul primar",
-      "estimated_restore": "2026-12-10T14:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Peştera Scărişoara - bl.MIIB8/3 • Str Paşcani - bl.TD34, TD33, TD32 • Ale Paşcani - bl. TD36, TD49, TD35 • Str Drumul Taberei - bl.TD14, A10, A9, A8, A7, TD15, TD16, TD11, TD12, TD13 • Str Topolovăţ - bl. TD17, TD18, TD19, TD20, TD21, TD22 • Str Târgu Neamţ - bl.D9, MIIB8/4, B37, D4, B36, D3,MIIB8/6, MIIB8/5, TD23, TD24, TD25, TD26"
-    },
-    {
-      "sector": 6,
-      "pt_name": "SC 4/3 -MODULE TERMICE - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie în modulul termic pe circuitul primar-Str Crinul de Pădure",
-      "estimated_restore": "2026-12-10T15:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Crinul de Pădure - bl. F2"
     },
     {
       "sector": 6,
