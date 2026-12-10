@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-10T14:15:07",
+  "scraped_at": "2026-12-10T15:15:06",
   "status": "ok",
   "outages": [
     {
@@ -267,6 +267,18 @@
       "basis_n": 32,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Şos Ştefan cel Mare - 1"
+    },
+    {
+      "sector": 2,
+      "pt_name": "SIAC-TIMB",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Depistare și remediere avarie Rețea Primară",
+      "estimated_restore": "2026-12-10T23:00",
+      "on_time_probability": 0.524,
+      "basis_n": 21,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Luigi Galvani -"
     },
     {
       "sector": 2,
@@ -666,15 +678,12 @@
     },
     {
       "sector": 2,
-      "pt_name": "D18 Mihai Bravu",
+      "pt_name": "3 Petricani",
       "blocks": 12,
-      "service": "Oprire ACC",
-      "cause": "Lucrari in punctul termic circuit acc",
-      "estimated_restore": "2026-12-10T15:30",
-      "on_time_probability": 0.267,
-      "basis_n": 30,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Matei Voievod - bl. O1, O2, O3, D18, MATEI VOIEVOD • Str Medic Constantin Zlătescu - bl.V5, V4 • Şos Mihai Bravu - bl.D22, V6, D23, D20, D21, D24, D19, D18 SC.C"
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsă parametrii pentru livrare apă caldă de consum și încălzire furnizați de către CTE SUD",
+      "estimated_restore": null,
+      "zone_raw": "• Str Doamna Ghica - bl.2, 3, 3A SC.A • Str Ion Berindei - bl.1 SC.A,B,C; 1 SC.D • Str Luntrei - bl.7, 8A, 8B, 10 • Str Lăptari Tei - bl..4; 3A SC.B • Str Ripiceni - bl.11, 12, 6, 9, 5"
     },
     {
       "sector": 2,
@@ -864,15 +873,6 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Cal Moşilor - bl.62, 58Bis, 54, 48Bis, 56, 60A • Şos Mihai Bravu - bl. 60C, 60B"
-    },
-    {
-      "sector": 2,
-      "pt_name": "3 Petricani",
-      "blocks": 12,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
-      "estimated_restore": null,
-      "zone_raw": "• Str Doamna Ghica - bl.2, 3, 3A SC.A • Str Ion Berindei - bl.1 SC.A,B,C; 1 SC.D • Str Luntrei - bl.7, 8A, 8B, 10 • Str Lăptari Tei - bl..4; 3A SC.B • Str Ripiceni - bl.11, 12, 6, 9, 5"
     },
     {
       "sector": 2,
@@ -3545,9 +3545,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie în modulul termic pe circuitul primar-Str Crinul de Pădure",
       "estimated_restore": "2026-12-10T15:00",
-      "on_time_probability": 0.167,
-      "basis_n": 42,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Crinul de Pădure - bl. F2"
     },
     {
@@ -3585,18 +3585,6 @@
       "basis_n": 0,
       "basis_bucket": "overdue",
       "zone_raw": "• Str Valea Călugărească - bl. 5"
-    },
-    {
-      "sector": 6,
-      "pt_name": "8 Crivina",
-      "blocks": 29,
-      "service": "Oprire INC",
-      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit incalzire. str. Zboina Neagra.",
-      "estimated_restore": "2026-12-10T15:30",
-      "on_time_probability": 0.366,
-      "basis_n": 2366,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Nicolae Oncescu - bl. 104A, 100, 105, 101, 114, 110, 111, 112,113 • Str Zboina Neagră - bl. 91-95, 116 • Str Porumbacu - bl. 89 • Str Simion Mehedinţi - bl. 98, 99, 117, 90 • Str George Vâlsan - bl. 109, 107, 108 • Str George Mihail Zamfirescu - bl. 102 • Str Grigore Preoteasa - bl. 115A, 115, 97, 96, 118 • Str Ceahlăul - bl. 104, 103, 24, 106, 102A"
     },
     {
       "sector": 6,
