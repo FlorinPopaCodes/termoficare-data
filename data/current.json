@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-10T10:00:07",
+  "scraped_at": "2026-12-10T10:15:07",
   "status": "ok",
   "outages": [
     {
@@ -219,6 +219,54 @@
       "basis_n": 98,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str N. Constantinescu - bl. 9, 11, 11A • Str Lt. D. Darian - bl. 11B, 23 • Str Lt. Radu Beller - bl. 20, 22 • Str Gen. Andrei Popovici - bl. 6, 1+1B • Str Ştefan Protopopescu - bl. 24 • Str Puţul lui Zamfir - bl. 20A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Sala de Sport UTCB",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Depistare și remediere avarie Rețea Primară",
+      "estimated_restore": "2026-12-10T23:00",
+      "on_time_probability": 0.324,
+      "basis_n": 37,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Lacul Tei -"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Modul Bl. 23",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Depistare și remediere avarie Rețea Primară",
+      "estimated_restore": "2026-12-10T23:00",
+      "on_time_probability": 0.805,
+      "basis_n": 41,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Ştefan cel Mare - Modul Bl. 23"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Spitalul Clinic Colentina",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Depistare și remediere avarie Rețea Primară",
+      "estimated_restore": "2026-12-10T23:00",
+      "on_time_probability": 0.844,
+      "basis_n": 32,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Ştefan cel Mare - 1"
+    },
+    {
+      "sector": 2,
+      "pt_name": "RATB-URAC",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Depistare și remediere avarie Rețea Primară",
+      "estimated_restore": "2026-12-10T23:00",
+      "on_time_probability": 0.846,
+      "basis_n": 26,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Dr. Calistrat Grozovici -"
     },
     {
       "sector": 2,
