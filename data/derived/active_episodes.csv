@@ -1,10 +1,8 @@
 episode_id,sector,pt_name,utility,slip_count
 a0f533aa65e7,2,17-18 Petricani,INC,13
-59c32893bacb,4,1 Bis Zona I,INC,10
 898385b8b829,2,19 Pantelimon,INC,9
-ea4d823cda06,4,1 Zona I,INC,6
-ab05bf9c8b3e,4,17 Dolhasca,INC,6
-c8dd83cab7be,4,4 Nitu Vasile,INC,6
+ab05bf9c8b3e,4,17 Dolhasca,INC,7
+c8dd83cab7be,4,4 Nitu Vasile,INC,7
 68de45f4f7f0,3,16 C5/2,INC,4
 735e48b1d847,3,SC.1Cornisa - Module Termice,INC,4
 fc71b4a128f6,3,SC.2Viisoara - Module Termice,INC,4
@@ -13,44 +11,40 @@ ee89b80e5a0b,3,SC.3C3/1 - Module Termice,INC,4
 518152c9d201,3,SC.6C3/2 - Module Termice,INC,4
 ace139dc20d1,3,SC.G2 - Module Termice,INC,4
 57629cbc5989,3,SC.G3 - Module Termice,INC,4
-b6fad60a0c5b,4,2 Zona I,INC,4
-33b775097e97,4,5 Zona I,INC,4
-cfa7d2291822,6,SC 1/2 - MODULE TERMICE - Partial,ACC,2
-bbaae2f3cc92,6,SC 1/2 - MODULE TERMICE - Partial,INC,2
-e9b770d0aca6,6,UM 02574 (02456) (MApN),ACC,1
-293caae0d8ba,6,UM 02574 (02456) (MApN),INC,1
+cfa7d2291822,6,SC 1/2 - MODULE TERMICE - Partial,ACC,3
+bbaae2f3cc92,6,SC 1/2 - MODULE TERMICE - Partial,INC,3
+e9b770d0aca6,6,UM 02574 (02456) (MApN),ACC,2
+293caae0d8ba,6,UM 02574 (02456) (MApN),INC,2
 052479afc124,2,3 Petricani,INC,2
 4ca0e8b39864,3,MY,INC,2
-44781b8f929f,6,8 Crivina,INC,7
-becd0253522b,3,1 Labirint,ACC,2
-b2dd5a467a77,3,1 Labirint,INC,2
-dd7dc5c041b1,3,4 Labirint,ACC,2
-fd067d7841eb,3,4 Labirint,INC,2
-7539590ea1c1,6,4 Crivina,INC,5
+becd0253522b,3,1 Labirint,ACC,3
+b2dd5a467a77,3,1 Labirint,INC,3
+dd7dc5c041b1,3,4 Labirint,ACC,3
+fd067d7841eb,3,4 Labirint,INC,3
+94ef521ccd81,4,2 Oltenitei,ACC,2
+29a345daf88e,4,2 Oltenitei,INC,3
+d67121b62d3f,4,5 Oltenita,INC,3
 a5763b65a65b,3,1XA,INC,2
 c427901be0cf,3,4X,INC,2
-c38e822c99f8,3,3 Labirint,ACC,1
-dac1c0d2d140,3,3 Labirint,INC,1
+3bfff469f1f4,4,Complex Comercial,ACC,2
+07874b010ee9,4,Complex Comercial,INC,3
+c38e822c99f8,3,3 Labirint,ACC,2
+dac1c0d2d140,3,3 Labirint,INC,2
 7ec7d4a477c6,3,1Muncii,INC,1
 bfbcc1414de5,3,2 C5/1,INC,1
 1ebec1790cda,3,5Catelu,INC,1
 d5387c6f498f,3,6X,INC,1
 29efccb519b7,3,U1,INC,1
 928f1c6dc9fe,2,P10 Foisor,INC,1
-54b166d82808,5,2 Sălaj,INC,2
-6b96d7cfb103,2,1 Cheile Zanoagei,INC,1
-8b723c90d63b,2,2 Cheile Zanoagei,INC,1
-9c1ea7f0ae56,2,3 Cheile Zanoagei,INC,1
-4eb69ef46bda,2,4 Cheile Zanoagei,INC,1
-dbae21bc9f11,2,5 Colentina,INC,1
-c708561f232e,2,Galvani Tei,ACC,1
-9fbe04e95435,2,Galvani Tei,INC,1
-e914e2e2f182,2,ICB,ACC,1
-69d897100e40,2,ICB,INC,1
-723f6b160403,2,Judetului,ACC,1
-610675d03ac3,2,Judetului,INC,1
-10246760cfbb,2,Opanez,ACC,1
-e0be5dcde662,2,Opanez,INC,1
+6b96d7cfb103,2,1 Cheile Zanoagei,INC,3
+8b723c90d63b,2,2 Cheile Zanoagei,INC,3
+9c1ea7f0ae56,2,3 Cheile Zanoagei,INC,3
+4eb69ef46bda,2,4 Cheile Zanoagei,INC,3
+dbae21bc9f11,2,5 Colentina,INC,3
+9fbe04e95435,2,Galvani Tei,INC,3
+e914e2e2f182,2,ICB,ACC,3
+69d897100e40,2,ICB,INC,3
+e0be5dcde662,2,Opanez,INC,3
 05c2d90bdcd4,2,P16 Mihai Bravu,INC,0
 6def0c005580,2,20 Pantelimon,INC,0
 4b4407668ba6,2,C16 Mihai Bravu,INC,0
@@ -113,7 +107,6 @@ e48cd378d366,2,E2 Vatra Luminoasa,INC,0
 c680e26c2488,2,Mecanica Fina,INC,0
 85ef767fd7be,2,U1 Avrig,INC,0
 b4ac7a1c305d,2,U2 Avrig,INC,0
-344a20a81c83,4,B 3 Cauzasi,INC,0
 6b298e6f09ce,2,1 Colentina 3,INC,0
 e29c2ff40cae,2,1 Fundeni,INC,0
 90bd8d513929,2,1 Mosilor,INC,0
@@ -131,7 +124,6 @@ f7d93756a375,2,6 Mosilor,INC,0
 53d7b514d447,2,7 Doamna Ghica,INC,0
 f41d9f6b5ec1,2,7 Mosilor,INC,0
 267a865593be,2,8 Doamna Ghica,INC,0
-7770fa60acc0,2,Ion Maiorescu,INC,0
 f6d38b570683,2,Nada Florilor,INC,0
 76fb1685322c,2,P7 Foisor,INC,0
 8e0d82ffac93,2,P7A Foisor,INC,0
@@ -272,11 +264,6 @@ a8e50b5007e3,3,S1-S3,INC,0
 1088915f1021,3,S14,INC,0
 5375406d3ab8,3,S6,INC,0
 284cef864836,3,Spital Victor Babes,INC,0
-aba65c3e6520,4,1 Vacaresti,INC,0
-7dd9107f2720,4,2 Vacaresti,INC,0
-8f9cc0bd6653,4,4 Tineretului,INC,0
-e7f07bebcacc,5,1 Salaj,INC,1
-27de3a080291,5,3 Sălaj,INC,1
 45330b817691,5,Tribunal,INC,0
 e5817d99f827,2,P8 Foisor,INC,0
 4015a60d8634,3,BCR Unirea,INC,0
@@ -292,22 +279,70 @@ ae6ec98c6003,3,P. M.,INC,0
 6986ad229605,3,P.D.,INC,0
 f098ef445fe3,3,SC Unirea Shoping Center,INC,0
 af36ea1feb78,3,Tribunalul Bucuresti,INC,0
-18bf9e763fbf,2,13 Lacul Tei,INC,1
-16cfbc86cd7b,2,29 Stefan cel Mare,INC,1
-6d26cb93a473,2,3 Colentina,INC,1
-c45c43f7ae32,2,5 Lacul Tei,INC,1
-2906da7897e2,2,ALMO,INC,1
-caa8ad99c82b,2,2 Cheile Zanoagei,ACC,1
+2906da7897e2,2,ALMO,INC,3
 39df3b305e54,2,AUTOCENTER,INC,0
 db8a34b02016,2,Sp. Fundeni,INC,0
 c86f219ca9db,2,Sp. Fundeni - Camine Fundeni,INC,0
 f7f75c0f85fc,2,Universitatea Tehnica OGA,INC,0
-9fd019763765,6,11 Mărgelelor,INC,1
-7125255294e0,6,12 Maratonului,INC,1
-a7088c21c974,6,15 Apusului,INC,1
-2002de150db9,2,17-18 Petricani,ACC,0
-4ef2864bee38,2,3 Petricani,ACC,0
-1cf77ab89340,2,5 Colentina,ACC,1
-c9b41069a813,2,7 Doamna Ghica,ACC,0
-c414d9e59237,2,8 Doamna Ghica,ACC,0
-05869725c815,6,J Giulești,INC,0
+eb87861ff9c4,4,1 Oltenita Placare,ACC,0
+ae406ef45638,4,1 Oltenita Placare,INC,0
+be5728b411df,4,1 Serban Voda,ACC,0
+af545ad59b9d,4,1 Serban Voda,INC,0
+bdfcf96a8c37,4,1 Stoian Militaru,ACC,0
+2e731ad60594,4,1 Stoian Militaru,INC,0
+1b9383885371,4,2 Oltenita Placare,ACC,0
+e2a97b57fb11,4,2 Oltenita Placare,INC,0
+e3c10f332d95,4,2 Serban Voda,ACC,0
+d553cbced578,4,2 Serban Voda,INC,0
+f9dcb23e5542,4,2 Stoian Militaru,ACC,0
+a2ee3ae38f7a,4,2 Stoian Militaru,INC,0
+fcb963d07de9,4,3 Oltenita Placare,ACC,0
+169de1cb003a,4,3 Oltenita Placare,INC,0
+97f1daf0aa2e,4,Pieptanari,ACC,0
+1aa883761ee2,4,Pieptanari,INC,0
+ce5019a969d1,4,Sincai,ACC,0
+6b9a43708a23,4,Sincai,INC,0
+d67a70ffdcd8,6,10 Liniei,ACC,0
+81642eafc4c2,6,10 Liniei,INC,0
+2dfd6f9f3391,6,14 Păcii,ACC,0
+c896eaa8cb34,6,14 Păcii,INC,0
+10518b56f084,6,Depoul STB Bujoreni,ACC,0
+8a54059b4018,6,Depoul STB Bujoreni,INC,0
+c2a2a54a28e6,6,MILITARI - 1 Placare,ACC,0
+5f1edab2febd,6,MILITARI - 1 Placare,INC,0
+699abbbee03d,6,PT ALCAZ,ACC,0
+33406c25efba,6,PT ALCAZ,INC,0
+6b1be2a99471,6,RATB-ETA - Autobaza Militari,ACC,0
+bf49fd624e87,6,RATB-ETA - Autobaza Militari,INC,0
+301cb5d64bec,4,Observator Astronomic,ACC,0
+d7cd977099ab,4,Observator Astronomic,INC,0
+c3ccf8d4807e,4,Sala Polivalenta,ACC,0
+dde1b5163590,4,Sala Polivalenta,INC,0
+6dce50d6b220,4,SC Conexir Roell Group SA,ACC,0
+11c5c8a7862c,4,SC Conexir Roell Group SA,INC,0
+6ff18fdbd8a6,2,2 Colentina 3,INC,0
+00df8b0f0ee3,4,1 Nitu Vasile,ACC,0
+47af4c2b2833,4,1 Nitu Vasile,INC,0
+78daf72df791,4,17 Dolhasca,ACC,0
+e8b324199c07,4,2 A Metalurgiei,ACC,0
+66935ba065b6,4,2 A Metalurgiei,INC,0
+e04237bcad84,4,2 Nitu Vasile,ACC,0
+30858a47ea2e,4,2 Nitu Vasile,INC,0
+4dfa1826c058,4,3 Nitu Vasile,ACC,0
+e5d40dcccc53,4,3 Nitu Vasile,INC,0
+b340481cdfbc,4,4 Nitu Vasile,ACC,0
+eeb086cf656c,4,5 Oltenita,ACC,0
+a596e358c881,4,Metalurgiei,ACC,0
+487d90552231,4,Metalurgiei,INC,0
+b59c7ee74426,4,Modul Termic - Colegiul National Octav Onicescu,ACC,0
+dd2c6105070e,4,Modul Termic - Colegiul National Octav Onicescu,INC,0
+eec6db23b064,4,Scoala Gimnaziala Nr.190,ACC,0
+5a7ca8defcc0,4,Scoala Gimnaziala Nr.190,INC,0
+38f2fe1013d8,4,2 Lanariei,INC,1
+664a9087f4b6,2,Liceul Iulia Hasdeu,INC,0
+69f85c4d7b6c,2,Modul Bl.20,INC,0
+418bc2fc2d1a,2,Opanez,ACC,1
+8041710e02c9,2,Ion Maiorescu,INC,0
+80e29a03968c,2,17-18 Petricani,ACC,0
+9ef9a644bcb7,2,Ramuri Tei,ACC,1
+9210b3794e90,2,Ramuri Tei,INC,1
