@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-10T15:30:07",
+  "scraped_at": "2026-12-10T16:15:07",
   "status": "ok",
   "outages": [
     {
@@ -1533,15 +1533,15 @@
     },
     {
       "sector": 3,
-      "pt_name": "4C4/2",
-      "blocks": 15,
+      "pt_name": "4C4/2 - Partial",
+      "blocks": 2,
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-10T15:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Fuiorului - bl. H16A, H16B, H17, Y3 • Ale Fuiorului - bl. H16A, H16B, H17, Y3 • Str Firidei - bl. H15, H19 • Ale Lotrioara - bl. H25, N10 • Str Rotundă - bl. H19B • Bld Camil Ressu - bl. H14, H26, N8, N9, N11, N12"
+      "estimated_restore": "2026-12-11T15:30",
+      "on_time_probability": 0.273,
+      "basis_n": 22,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Camil Ressu - bl. H14, N12"
     },
     {
       "sector": 3,
@@ -3099,6 +3099,18 @@
     },
     {
       "sector": 4,
+      "pt_name": "Dealul Cernei",
+      "blocks": 13,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie în punctul termic pe circuitul primar",
+      "estimated_restore": "2026-12-10T19:30",
+      "on_time_probability": 0.552,
+      "basis_n": 29,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Uioara - bl. 12Bis, 35, 36, 46 • Ale Cetatea Veche - bl. 2Bis, 3Bis, 5, 37, 38, 39, 40, 41, 47"
+    },
+    {
+      "sector": 4,
       "pt_name": "Huedin",
       "blocks": 17,
       "service": "Oprire ACC",
@@ -3525,42 +3537,6 @@
       "basis_n": 53,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Giuleşti - bl. A, B20, B, B19, D2, E2, B21, D1, B3, C, B2, B1 • Str Plaviei - Imobil Str. Plaviei nr. 5"
-    },
-    {
-      "sector": 6,
-      "pt_name": "7/5 - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Lucrari pe circuitul de apă caldă de consum -A Timişul de Sus",
-      "estimated_restore": "2026-12-10T14:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Ale Timişul de Sus - bl D16"
-    },
-    {
-      "sector": 6,
-      "pt_name": "4/6 - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Lucrari pe circuitul de apă caldă de consum -Al. Valea Salciei",
-      "estimated_restore": "2026-12-10T13:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Ale Valea Salciei - bl . D6"
-    },
-    {
-      "sector": 6,
-      "pt_name": "4/7' - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Lucrari pe circuitul de apă caldă de consum -Str Valea Călugărească",
-      "estimated_restore": "2026-12-10T13:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Valea Călugărească - bl. 5"
     },
     {
       "sector": 6,
