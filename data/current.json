@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-10T20:45:08",
+  "scraped_at": "2026-12-10T21:30:07",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "CT Floreasca",
+      "blocks": 38,
+      "service": "Oprire ACC/INC",
+      "cause": "Avarie furnizor energie electrica- lipsa alimentare cu energie electrica la Centrala Termica.",
+      "estimated_restore": "2026-12-10T23:30",
+      "on_time_probability": 0.344,
+      "basis_n": 61,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Mihail Ivanovici Glinka - Nr. 2,,6,8, 12,15 A.L • Cal Floreasca - Nr. 146-148 ,150-152 A.L114-116, 118-120 • Str Giuseppe Garibaldi - Nr. 2, 4,8-10A • Str Gioacchino Rossini - Nr. ,6 • Str Ludwig Van Beethoven - Nr. 1,2 • Str Johann Sebastian Bach - Nr. 14 • Str Piotr Ilici Ceaikovski - Nr. 1, 2,3 ,4 ,5,6,7,8,9,10,11,12 ,14 ,Rasirom, Dispensar Floreasca • Str Frederic Chopin - Nr. 7,9 • Str Barbu Văcărescu - Nr. 139,141 • Str Wolfgang Amadeus Mozart - Nr.2,4,6"
+    },
     {
       "sector": 1,
       "pt_name": "Perla",
@@ -3396,18 +3408,6 @@
       "basis_n": 23,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Şos Olteniţei - bl. 2A, 2B, 2C, 2D, 3C, 3D, 3E, 4A, 4B, 4C, 4D, 5A, 5B, 5C, 5D, 5E • Str Gheorghe Adamescu - bl. 4E • Str Pometului - Imobil nr.41 • Str Laloşu - bl. 3A, 3B, 2E"
-    },
-    {
-      "sector": 4,
-      "pt_name": "Sincai",
-      "blocks": 8,
-      "service": "Oprire ACC/INC",
-      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
-      "estimated_restore": "2026-12-11T12:00",
-      "on_time_probability": 0.292,
-      "basis_n": 24,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Mocăncuţei - Imobil nr.12 • Bld Gheorghe Şincai - bl. 2, 4 • Str Tineretului - bl 5,Z1 • Str Trestiana - bl. 3 • Str Constantin Rădulescu-Motru - bl. 1, 35 • Str Cuza Vodă - bl. 37A"
     },
     {
       "sector": 4,
