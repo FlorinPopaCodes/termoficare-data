@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-11T10:15:07",
+  "scraped_at": "2026-12-11T10:30:08",
   "status": "ok",
   "outages": [
     {
@@ -1254,6 +1254,18 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Popa Lazăr - bl. Aversa • Şos Pantelimon - bl. P2, 5D, 5C, 5A, 5B, • Bld Ferdinand I - bl. E1- E4, G1- G3, imob.Nr.125"
+    },
+    {
+      "sector": 3,
+      "pt_name": "9 Laborator - Partial",
+      "blocks": 17,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum bl3",
+      "estimated_restore": "2026-12-11T13:30",
+      "on_time_probability": 0.474,
+      "basis_n": 10465,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Drm Murgului - bl. S33A, S33 • Str Laborator - bl. S22, S31A, S31B • Str Râmnicu Vâlcea - bl. 4, 4A, S30A, S30, S31, S34A, S35, S35A, S34 • Bld Camil Ressu - bl. 1, 2, 3"
     },
     {
       "sector": 3,
@@ -3212,12 +3224,12 @@
       "sector": 5,
       "pt_name": "4 Drumul Sarii",
       "blocks": 15,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-11T10:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-11T12:00",
+      "on_time_probability": 0.548,
+      "basis_n": 31,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Lacul Plopului - bl. V7, P73 • Cal 13 Septembrie - bl. V1, V3, V4, V5, V6 • Str Şerbota - bl. P74, V8, V9, V19, V20, V21 • Str Sg. maj. Ion Nedeleanu - bl. V22, V23"
     },
     {
@@ -3228,6 +3240,18 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de către CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
+    },
+    {
+      "sector": 6,
+      "pt_name": "8 Crivina",
+      "blocks": 29,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară în punctul termic, pe circuitul de încălzire",
+      "estimated_restore": "2026-12-11T15:00",
+      "on_time_probability": 0.441,
+      "basis_n": 68,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Nicolae Oncescu - bl. 104A, 100, 105, 101, 114, 110, 111, 112,113 • Str Zboina Neagră - bl. 91-95, 116 • Str Porumbacu - bl. 89 • Str Simion Mehedinţi - bl. 98, 99, 117, 90 • Str George Vâlsan - bl. 109, 107, 108 • Str George Mihail Zamfirescu - bl. 102 • Str Grigore Preoteasa - bl. 115A, 115, 97, 96, 118 • Str Ceahlăul - bl. 104, 103, 24, 106, 102A"
     },
     {
       "sector": 6,
