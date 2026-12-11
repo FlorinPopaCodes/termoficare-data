@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-11T15:45:07",
+  "scraped_at": "2026-12-11T16:15:07",
   "status": "ok",
   "outages": [
     {
@@ -2517,18 +2517,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "Plugarilor",
-      "blocks": 12,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie în punctul termic pe circuitul primar",
-      "estimated_restore": "2026-12-11T16:30",
-      "on_time_probability": 0.546,
-      "basis_n": 108,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Abatorului - bl. 95 • Str Plugarilor - bl. 91, 94 • Str V. V. Stanciu - bl. 88, 90 • Cal Văcăreşti - bl. 85A, 85B, 86, 87 • Ale Bran - bl. 89, 92, 93"
-    },
-    {
-      "sector": 4,
       "pt_name": "5 Metalurgiei",
       "blocks": 7,
       "service": "Oprire ACC/INC",
@@ -2874,18 +2862,6 @@
       "basis_n": 1645,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Constantin Mănescu - bl. 6, 7, 8, Comunitatea Musulmană • Bld Pieptănari - bl. 5 • Str Dârste - Imobil nr.3 • Şos Viilor - bl. 4AB • Str Dumitru P. Botez - bl. Plomba 12 • Cal Şerban Vodă - bl. 2, 3A, 3B, 11 • Str Pandele Roşca - Scoala Gimnaziala Princepesa Margareta • Str Nicolae Galea - bl. 10 • Str Scarlat Otulescu - bl. 9"
-    },
-    {
-      "sector": 5,
-      "pt_name": "Ct Paunasul Codrilor - Partial",
-      "blocks": 2,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie retea secundara pe circuitul de incalzire, Strada Cap.Ion Usurelu",
-      "estimated_restore": "2026-12-11T20:30",
-      "on_time_probability": 0.503,
-      "basis_n": 6675,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Cap. Ion Uşurelu - Bl. M1,M2"
     },
     {
       "sector": 6,
