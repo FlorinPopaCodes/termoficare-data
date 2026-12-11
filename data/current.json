@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-11T14:45:08",
+  "scraped_at": "2026-12-11T15:00:08",
   "status": "ok",
   "outages": [
     {
@@ -2606,9 +2606,9 @@
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
       "estimated_restore": "2026-12-11T15:00",
-      "on_time_probability": 0.465,
-      "basis_n": 101,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str George Georgescu - Liceul Mihai Eminescu • Pţa Unirii - 5A, 5B, 5C, 6, 7A, 7B, 7C, 8A, 8B, 8C • Bld Regina Maria - 5D"
     },
     {
@@ -2977,7 +2977,7 @@
       "blocks": 19,
       "service": "Oprire ACC/INC",
       "cause": "Remediat avarie incinta PT",
-      "estimated_restore": "2026-12-11T15:30",
+      "estimated_restore": "2026-12-11T19:30",
       "on_time_probability": 0.361,
       "basis_n": 36,
       "basis_bucket": "pt_cause_slip",
@@ -2989,7 +2989,7 @@
       "blocks": 10,
       "service": "Oprire ACC/INC",
       "cause": "Remediat avarie incinta PT",
-      "estimated_restore": "2026-12-11T15:30",
+      "estimated_restore": "2026-12-11T19:30",
       "on_time_probability": 0.415,
       "basis_n": 11071,
       "basis_bucket": "sector_cause_slip",
