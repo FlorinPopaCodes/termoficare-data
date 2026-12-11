@@ -11,11 +11,11 @@ ee89b80e5a0b,3,SC.3C3/1 - Module Termice,INC,4
 518152c9d201,3,SC.6C3/2 - Module Termice,INC,4
 ace139dc20d1,3,SC.G2 - Module Termice,INC,4
 57629cbc5989,3,SC.G3 - Module Termice,INC,4
-cfa7d2291822,6,SC 1/2 - MODULE TERMICE - Partial,ACC,3
-bbaae2f3cc92,6,SC 1/2 - MODULE TERMICE - Partial,INC,3
-e9b770d0aca6,6,UM 02574 (02456) (MApN),ACC,2
-293caae0d8ba,6,UM 02574 (02456) (MApN),INC,2
-052479afc124,2,3 Petricani,INC,2
+cfa7d2291822,6,SC 1/2 - MODULE TERMICE - Partial,ACC,4
+bbaae2f3cc92,6,SC 1/2 - MODULE TERMICE - Partial,INC,4
+e9b770d0aca6,6,UM 02574 (02456) (MApN),ACC,3
+293caae0d8ba,6,UM 02574 (02456) (MApN),INC,3
+052479afc124,2,3 Petricani,INC,3
 4ca0e8b39864,3,MY,INC,2
 becd0253522b,3,1 Labirint,ACC,3
 b2dd5a467a77,3,1 Labirint,INC,3
@@ -36,15 +36,6 @@ bfbcc1414de5,3,2 C5/1,INC,1
 d5387c6f498f,3,6X,INC,1
 29efccb519b7,3,U1,INC,1
 928f1c6dc9fe,2,P10 Foisor,INC,1
-6b96d7cfb103,2,1 Cheile Zanoagei,INC,3
-8b723c90d63b,2,2 Cheile Zanoagei,INC,3
-9c1ea7f0ae56,2,3 Cheile Zanoagei,INC,3
-4eb69ef46bda,2,4 Cheile Zanoagei,INC,3
-dbae21bc9f11,2,5 Colentina,INC,3
-9fbe04e95435,2,Galvani Tei,INC,3
-e914e2e2f182,2,ICB,ACC,3
-69d897100e40,2,ICB,INC,3
-e0be5dcde662,2,Opanez,INC,3
 05c2d90bdcd4,2,P16 Mihai Bravu,INC,0
 6def0c005580,2,20 Pantelimon,INC,0
 4b4407668ba6,2,C16 Mihai Bravu,INC,0
@@ -279,7 +270,6 @@ ae6ec98c6003,3,P. M.,INC,0
 6986ad229605,3,P.D.,INC,0
 f098ef445fe3,3,SC Unirea Shoping Center,INC,0
 af36ea1feb78,3,Tribunalul Bucuresti,INC,0
-2906da7897e2,2,ALMO,INC,3
 39df3b305e54,2,AUTOCENTER,INC,0
 db8a34b02016,2,Sp. Fundeni,INC,0
 c86f219ca9db,2,Sp. Fundeni - Camine Fundeni,INC,0
@@ -300,8 +290,6 @@ fcb963d07de9,4,3 Oltenita Placare,ACC,0
 169de1cb003a,4,3 Oltenita Placare,INC,0
 97f1daf0aa2e,4,Pieptanari,ACC,0
 1aa883761ee2,4,Pieptanari,INC,0
-ce5019a969d1,4,Sincai,ACC,0
-6b9a43708a23,4,Sincai,INC,0
 d67a70ffdcd8,6,10 Liniei,ACC,0
 81642eafc4c2,6,10 Liniei,INC,0
 2dfd6f9f3391,6,14 Păcii,ACC,0
@@ -338,11 +326,65 @@ b59c7ee74426,4,Modul Termic - Colegiul National Octav Onicescu,ACC,0
 dd2c6105070e,4,Modul Termic - Colegiul National Octav Onicescu,INC,0
 eec6db23b064,4,Scoala Gimnaziala Nr.190,ACC,0
 5a7ca8defcc0,4,Scoala Gimnaziala Nr.190,INC,0
-38f2fe1013d8,4,2 Lanariei,INC,1
+22eb7a92353a,4,3 Zona II,INC,1
 664a9087f4b6,2,Liceul Iulia Hasdeu,INC,0
 69f85c4d7b6c,2,Modul Bl.20,INC,0
-418bc2fc2d1a,2,Opanez,ACC,1
 8041710e02c9,2,Ion Maiorescu,INC,0
 80e29a03968c,2,17-18 Petricani,ACC,0
-9ef9a644bcb7,2,Ramuri Tei,ACC,1
-9210b3794e90,2,Ramuri Tei,INC,1
+a59a9512ed32,4,1 Zona II,ACC,0
+6e93fae7eea1,4,1 Zona II,INC,0
+535bd10d7379,4,2 Zona II,ACC,0
+b55eb25fe639,4,2 Zona II,INC,0
+eba8a76d827d,4,3 Zona II,ACC,0
+83a66f6199ef,4,4 Zona II,ACC,0
+d1b23c5657c9,4,4 Zona II,INC,0
+454fcebe5c1e,4,5 Metalurgiei,ACC,0
+863b3a78e65f,4,5 Metalurgiei,INC,0
+95fefe34bbeb,4,5 Zona II,ACC,0
+07fbfdee23f2,4,5 Zona II,INC,0
+fba504839f82,4,6 Zona II,ACC,0
+4d5d8e55bf3d,4,6 Zona II,INC,0
+6bdce5a8c805,4,Posta,ACC,0
+eca71ed8f997,4,Posta,INC,0
+e6355dfa8cc3,2,3 Petricani,ACC,0
+4b2d2c26152e,2,1 Cheile Zanoagei,INC,2
+39b53e5ef571,2,1 Colentina,INC,2
+088c981001f4,2,1 Teiul Doamnei,INC,2
+0df828f34b09,2,13 Lacul Tei,INC,2
+c46f18958dc7,2,2 Cheile Zanoagei,INC,2
+881bcf8f0859,2,2 Colentina,INC,2
+3421051d83e0,2,2 Stefan cel Mare,INC,2
+bd68d78bb6fe,2,2 Teiul Doamnei,INC,2
+99c8848ce534,2,29 Stefan cel Mare,INC,2
+100161af0153,2,3 Cheile Zanoagei,INC,2
+eeb501b566fc,2,3 Colentina,INC,2
+8ac9d60701e9,2,3 Stefan cel Mare,INC,2
+223903bcad7f,2,30 Stefan cel Mare,INC,2
+a1448609e6fa,2,4 Cheile Zanoagei,INC,2
+5f5f9e4d16bd,2,4 Colentina,INC,2
+96e5a66ee0cc,2,4 Stefan cel Mare,INC,2
+3ae376832e49,2,5 Colentina,INC,2
+3a6f00168efc,2,5 Lacul Tei,INC,2
+a80405dabb65,2,5 Mosilor,INC,2
+078be79d2fbd,2,7 Colentina,INC,2
+9c600337f4a4,2,7 IRTA,INC,2
+fd5ab318b6ea,2,ALMO,INC,2
+67499bca7b2f,2,Aleea Circului,INC,2
+a6d8238b9a60,2,Barbu Vacarescu,INC,2
+c34f6572d056,2,Galvani Tei,INC,2
+20e0ce1a7ef4,2,ICB,INC,2
+6a862781f605,2,Judetului,INC,2
+9de8d62149ae,2,Luncsoara,INC,2
+e2a362d1b8b4,2,Modul Bl. 6 Stefan cel Mare,INC,2
+b62aaf1b6648,2,Opanez,INC,2
+b3ab4960096c,2,Ramuri Tei,INC,2
+d9e192cd9afb,2,Ziduri Mosi,INC,2
+b6fe5f535333,2,Modul Bl. 23,INC,2
+94a0e603bcc4,2,RATB-URAC,INC,2
+305a449a5848,2,Sala de Sport UTCB,INC,2
+51393d40c895,2,Spitalul Clinic Colentina,INC,2
+7e03eebb6465,2,SIAC-TIMB,INC,2
+2ad2f8119ad6,3,4C4/2 - Partial,ACC,0
+7181a0edbc2f,2,8 Doamna Ghica,ACC,0
+9160aaa8e960,5,4 Drumul Sarii,ACC,1
+af50c5ed0fdf,5,4 Drumul Sarii,INC,1
