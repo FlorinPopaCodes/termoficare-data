@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-11T10:30:08",
+  "scraped_at": "2026-12-11T11:00:07",
   "status": "ok",
   "outages": [
     {
@@ -78,6 +78,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "ALMO",
+      "blocks": 5,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie în punctul termic pe circuitul primar",
+      "estimated_restore": "2026-12-11T15:30",
+      "on_time_probability": 0.476,
+      "basis_n": 1705,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Ale Câmpul Moşilor - bl.ALMO4; ALMO5 • Şos Mihai Bravu - bl.ALMO2; ALMO3 • Şos Colentina - bl.ALMO 1"
+    },
+    {
+      "sector": 2,
       "pt_name": "ICB",
       "blocks": 2,
       "service": "Deficienta ACC/INC",
@@ -87,18 +99,6 @@
       "basis_n": 41,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Bld Lacul Tei -"
-    },
-    {
-      "sector": 2,
-      "pt_name": "ALMO",
-      "blocks": 5,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametrii pentru livrare apa calda si incalzire",
-      "estimated_restore": "2026-12-11T23:30",
-      "on_time_probability": 0.391,
-      "basis_n": 23,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Câmpul Moşilor - bl.ALMO4; ALMO5 • Şos Mihai Bravu - bl.ALMO2; ALMO3 • Şos Colentina - bl.ALMO 1"
     },
     {
       "sector": 2,
@@ -2850,18 +2850,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "3 Berceni Oltenița",
-      "blocks": 12,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie în punctul termic pe circuitul primar",
-      "estimated_restore": "2026-12-11T11:00",
-      "on_time_probability": 0.448,
-      "basis_n": 29,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Stânjeneilor - bl. 34 • Str Gârniţei - bl. 35Bis, 36, 42 • Str Frumuşani - bl. 37, 41, 43 • Str Tulnici - bl. 40, 44 • Şos Berceni - bl. 35, 38, 39"
-    },
-    {
-      "sector": 4,
       "pt_name": "5 Metalurgiei",
       "blocks": 7,
       "service": "Oprire ACC/INC",
@@ -3696,6 +3684,18 @@
       "basis_n": 99,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Paşcani - bl.728A • Str Drumul Taberei - bl. TD1, TD3, TD5, TD42, TD43, TD44, TS37, TS38, TS39, TS40, TS41 • Ale Topoloveni - bl.A1, TD4, TD6, B11,TD2 • Str Cetatea Histria - bl A2, A3, A4, D1, D2, MIIB8/14,MIIB8/15, MIIB8/16 • Str Delineşti - bl.729A"
+    },
+    {
+      "sector": 6,
+      "pt_name": "7/2",
+      "blocks": 12,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-11T12:00",
+      "on_time_probability": 0.315,
+      "basis_n": 73,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Poiana Vadului - bl. OD8 • Ale Poiana Cernei - bl. E6, E26,E27 • Bld Timişoara - bl A, B, C, D, E, F, G, H"
     },
     {
       "sector": 6,
