@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-11T10:00:09",
+  "scraped_at": "2026-12-11T10:15:07",
   "status": "ok",
   "outages": [
     {
@@ -3235,8 +3235,23 @@
       "blocks": 19,
       "service": "Oprire ACC/INC",
       "cause": "Remediat avarie incinta PT",
-      "estimated_restore": null,
+      "estimated_restore": "2026-12-11T15:30",
+      "on_time_probability": 0.361,
+      "basis_n": 36,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Mihaela Ruxandra Marcu - bl. C7,107,108 • Str Drumul Taberei - bl. C2,T8 • Ale Poiana Sibiului - bl. MC1, MC2, C4, E25, C5 • Bld Timişoara - bl. 106A, 106B, C6 • Str Sibiu - bl. E1, E2, E3, T9"
+    },
+    {
+      "sector": 6,
+      "pt_name": "SC 1/2 - MODULE TERMICE",
+      "blocks": 10,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediat avarie incinta PT",
+      "estimated_restore": "2026-12-11T15:30",
+      "on_time_probability": 0.415,
+      "basis_n": 11071,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Drumul Taberei - • Ale Bujoreni - bl. P1 • Ale Poiana Cernei - bl. E4, E5, Z4 • Bld Timişoara - bl. Z1, Z2,Z3 • Ale Valea Siretului - bl. P2,P3 • Str Sibiu - bl. OD1,OD2"
     },
     {
       "sector": 6,
