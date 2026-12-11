@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-11T15:15:08",
+  "scraped_at": "2026-12-11T15:30:06",
   "status": "ok",
   "outages": [
     {
@@ -15,66 +15,6 @@
       "basis_n": 127,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Nicolae G. Caramfil - bl. 21H, 21B, 21A, 21C, 22 B • Str G-ral Ştefan Burileanu - bl. 20A, 20C, 20B, 21E • Str Cpt. Alexandru Şerbănescu - bl. 20-I, 20J, 22H, 20E, 20D • Str Smaranda Brăescu - bl. 20H, 20F, 21 I, 21G, 22D, 21F"
-    },
-    {
-      "sector": 1,
-      "pt_name": "Club Steaua",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Lucrari de modernizare Retea Termica Primara, lucrari programate in cadrul POIM, Lotul 2 obiectiv 9 executate de firma Elsaco",
-      "estimated_restore": "2026-12-11T23:30",
-      "on_time_probability": 0.2,
-      "basis_n": 20,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Cal Plevnei - 114"
-    },
-    {
-      "sector": 1,
-      "pt_name": "Palatul CFR",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Lucrari de modernizare Retea Termica Primara, lucrari programate in cadrul POIM, Lotul 2 obiectiv 9 executate de firma Elsaco",
-      "estimated_restore": "2026-12-11T23:30",
-      "on_time_probability": 0.379,
-      "basis_n": 2409,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Dinicu Golescu - 38"
-    },
-    {
-      "sector": 1,
-      "pt_name": "Spitalul Militar",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Lucrari de modernizare Retea Termica Primara, lucrari programate in cadrul POIM, Lotul 2 obiectiv 9 executate de firma Elsaco",
-      "estimated_restore": "2026-12-11T23:30",
-      "on_time_probability": 0.379,
-      "basis_n": 2409,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Mircea Vulcănescu - 88"
-    },
-    {
-      "sector": 1,
-      "pt_name": "B Dinicu Golescu",
-      "blocks": 5,
-      "service": "Oprire ACC/INC",
-      "cause": "Lucrari de modernizare Retea Termica Primara, lucrari programate in cadrul POIM, Lotul 2 obiectiv 9 executate de firma Elsaco",
-      "estimated_restore": "2026-12-11T23:30",
-      "on_time_probability": 0.379,
-      "basis_n": 2409,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Dinicu Golescu - bl. E, F, H, G, B"
-    },
-    {
-      "sector": 1,
-      "pt_name": "Muzeul Militar",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Lucrari de modernizare Retea Termica Primara, lucrari programate in cadrul POIM, Lotul 2 obiectiv 9 executate de firma Elsaco",
-      "estimated_restore": "2026-12-11T23:30",
-      "on_time_probability": 0.379,
-      "basis_n": 2409,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Mircea Vulcănescu - Muzeul Militar"
     },
     {
       "sector": 2,
@@ -2582,9 +2522,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie în punctul termic pe circuitul primar",
       "estimated_restore": "2026-12-11T15:30",
-      "on_time_probability": 0.546,
-      "basis_n": 108,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Bld Abatorului - bl. 95 • Str Plugarilor - bl. 91, 94 • Str V. V. Stanciu - bl. 88, 90 • Cal Văcăreşti - bl. 85A, 85B, 86, 87 • Ale Bran - bl. 89, 92, 93"
     },
     {
