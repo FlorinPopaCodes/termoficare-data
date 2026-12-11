@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-11T07:30:08",
+  "scraped_at": "2026-12-11T07:45:08",
   "status": "ok",
   "outages": [
     {
@@ -1371,6 +1371,15 @@
     },
     {
       "sector": 3,
+      "pt_name": "3 Labirint",
+      "blocks": 7,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
+      "estimated_restore": null,
+      "zone_raw": "• Str Matei Basarab - bl. 119bis, L121, L118A, L116A • Str Labirint - bl. L117, L119, L117bis"
+    },
+    {
+      "sector": 3,
       "pt_name": "21 Foișor",
       "blocks": 17,
       "service": "Deficienta INC",
@@ -1476,6 +1485,15 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
       "estimated_restore": null,
       "zone_raw": "• Spl Unirii - 443"
+    },
+    {
+      "sector": 3,
+      "pt_name": "1 Labirint",
+      "blocks": 5,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
+      "estimated_restore": null,
+      "zone_raw": "• Str Matei Basarab - bl. L111A, L109, L108, L109bis, L110"
     },
     {
       "sector": 3,
@@ -1857,6 +1875,15 @@
     },
     {
       "sector": 3,
+      "pt_name": "4 Labirint",
+      "blocks": 5,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
+      "estimated_restore": null,
+      "zone_raw": "• Str Matei Basarab - bl. L112, L112A, L113A, L113 • Str Traian - bl. L112B"
+    },
+    {
+      "sector": 3,
       "pt_name": "7 Vitan",
       "blocks": 12,
       "service": "Deficienta INC",
@@ -2079,42 +2106,6 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
       "estimated_restore": null,
       "zone_raw": "• Int Părului - bl. 59, 59bis • Str Complexului - bl. 60, 61 • Str Alexandru Papiu Ilarian - bl. 42, 43"
-    },
-    {
-      "sector": 3,
-      "pt_name": "3 Labirint",
-      "blocks": 7,
-      "service": "Oprire ACC/INC",
-      "cause": "Intrerupe furnizarea apei calde de consum si a incalzirii pentru execuție lucrări de modernizare – firma SACET",
-      "estimated_restore": "2026-12-11T09:00",
-      "on_time_probability": 0.18,
-      "basis_n": 438,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Matei Basarab - bl. 119bis, L121, L118A, L116A • Str Labirint - bl. L117, L119, L117bis"
-    },
-    {
-      "sector": 3,
-      "pt_name": "1 Labirint",
-      "blocks": 5,
-      "service": "Oprire ACC/INC",
-      "cause": "Intrerupe furnizarea apei calde de consum si a incalzirii pentru execuție lucrări de modernizare – firma SACET",
-      "estimated_restore": "2026-12-11T09:00",
-      "on_time_probability": 0.531,
-      "basis_n": 446,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Matei Basarab - bl. L111A, L109, L108, L109bis, L110"
-    },
-    {
-      "sector": 3,
-      "pt_name": "4 Labirint",
-      "blocks": 5,
-      "service": "Oprire ACC/INC",
-      "cause": "Intrerupe furnizarea apei calde de consum si a incalzirii pentru execuție lucrări de modernizare – firma SACET",
-      "estimated_restore": "2026-12-11T09:00",
-      "on_time_probability": 0.531,
-      "basis_n": 446,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Matei Basarab - bl. L112, L112A, L113A, L113 • Str Traian - bl. L112B"
     },
     {
       "sector": 3,
