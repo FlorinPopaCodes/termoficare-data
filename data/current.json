@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-11T18:45:07",
+  "scraped_at": "2026-12-11T21:00:07",
   "status": "ok",
   "outages": [
     {
@@ -11,9 +11,9 @@
       "service": "Oprire ACC",
       "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
       "estimated_restore": "2026-12-11T19:30",
-      "on_time_probability": 0.5,
-      "basis_n": 86,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Oborul Nou - P10"
     },
     {
@@ -23,9 +23,9 @@
       "service": "Oprire ACC",
       "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
       "estimated_restore": "2026-12-11T19:30",
-      "on_time_probability": 0.447,
-      "basis_n": 94,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Şos Mihai Bravu - bl. P7"
     },
     {
@@ -35,9 +35,9 @@
       "service": "Oprire ACC",
       "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
       "estimated_restore": "2026-12-11T19:30",
-      "on_time_probability": 0.495,
-      "basis_n": 99,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Şos Mihai Bravu - P8"
     },
     {
@@ -47,9 +47,9 @@
       "service": "Oprire ACC",
       "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
       "estimated_restore": "2026-12-11T19:30",
-      "on_time_probability": 0.449,
-      "basis_n": 89,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Şos Mihai Bravu - P7A"
     },
     {
@@ -336,6 +336,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "5 Colentina",
+      "blocks": 18,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru livrare apa calda si incalzire",
+      "estimated_restore": "2026-12-11T23:30",
+      "on_time_probability": 0.437,
+      "basis_n": 2963,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Ale Petre Antonescu - Bl. OD51 • Str Ion Berindei - bl.60, 3; OD18; OD21B, OD21A, OD17,OD16 ;OD21C, 20; • Şos Colentina - bl.59, OD44, OD18, R12, OD46, R14, R11, R13, OD45, 83"
+    },
+    {
+      "sector": 2,
       "pt_name": "Galvani Tei",
       "blocks": 9,
       "service": "Deficienta ACC/INC",
@@ -468,30 +480,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "Luncsoara",
-      "blocks": 13,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-11T23:30",
-      "on_time_probability": 0.354,
-      "basis_n": 48,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Deda - bl.48B • Şos Ştefan cel Mare - bl. 46, 45 ,44, 43 • Str Viitorului - bl.49 • Str Luncşoara - bl.48A, 52, 54 • Str Făinari - bl.50 , 51, 53, 55"
-    },
-    {
-      "sector": 2,
-      "pt_name": "5 Colentina",
-      "blocks": 18,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-11T23:30",
-      "on_time_probability": 0.437,
-      "basis_n": 2963,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Petre Antonescu - Bl. OD51 • Str Ion Berindei - bl.60, 3; OD18; OD21B, OD21A, OD17,OD16 ;OD21C, 20; • Şos Colentina - bl.59, OD44, OD18, R12, OD46, R14, R11, R13, OD45, 83"
-    },
-    {
-      "sector": 2,
       "pt_name": "Modul Bl. 6 Stefan cel Mare",
       "blocks": 1,
       "service": "Deficienta INC",
@@ -513,6 +501,15 @@
       "basis_n": 44,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Câmpul Moşilor - bl. 2; 1 • Şos Colentina - bl. 4A; 3; 4; 5 • Str Ziduri Moşi - bl. 6"
+    },
+    {
+      "sector": 2,
+      "pt_name": "8 Doamna Ghica",
+      "blocks": 3,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsă parametrii pentru livrare apă caldă de consum și încălzire furnizați de către CTE SUD",
+      "estimated_restore": null,
+      "zone_raw": "• Str Pâncota - bl.11 Nord, 12 Nord,13 Nord"
     },
     {
       "sector": 2,
@@ -2661,18 +2658,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "Posta",
-      "blocks": 9,
-      "service": "Oprire ACC/INC",
-      "cause": "Reabilitarea Sistemului de Termoficare -Lucrari POIM ,Lot 4 , Obiectiv 17",
-      "estimated_restore": "2026-12-12T12:00",
-      "on_time_probability": 0.394,
-      "basis_n": 1645,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Alexandru Obregia - bl. 18A, 20Bis, A15, R3, R13, II/30, II/31 • Str Vatra Dornei - bl. A16, 18B+C"
-    },
-    {
-      "sector": 4,
       "pt_name": "2 Zona II",
       "blocks": 19,
       "service": "Oprire ACC/INC",
@@ -2805,30 +2790,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "Complex Comercial",
-      "blocks": 4,
-      "service": "Oprire ACC/INC",
-      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
-      "estimated_restore": "2026-12-12T12:00",
-      "on_time_probability": 0.23,
-      "basis_n": 578,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Şos Olteniţei - Asociatia Casa Ioana, Sc.NN Prod Confectii Trico, Sc,Tera Prod Srl • Str Daracului - Gradinita Martisor Corp B"
-    },
-    {
-      "sector": 4,
-      "pt_name": "2 Oltenitei",
-      "blocks": 12,
-      "service": "Oprire ACC/INC",
-      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
-      "estimated_restore": "2026-12-12T12:00",
-      "on_time_probability": 0.23,
-      "basis_n": 578,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Mărţişor - Scoala Gimnaziala Martisor • Şos Olteniţei - bl. 1, 2, 3, 7, 8, 9, G1, G2, G3, G4, G5"
-    },
-    {
-      "sector": 4,
       "pt_name": "2 Serban Voda",
       "blocks": 5,
       "service": "Oprire ACC/INC",
@@ -2838,18 +2799,6 @@
       "basis_n": 23,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Mitropolitul Dosoftei - Imobil nr.6 • Cal Şerban Vodă - bl. 13, 14, 15, Imobil nr.168"
-    },
-    {
-      "sector": 4,
-      "pt_name": "1 Oltenita Placare",
-      "blocks": 4,
-      "service": "Oprire ACC/INC",
-      "cause": "Reabilitare sistemului de termoficare -Lucrari POIM ,Lot 4 -Obiectiv 22 -Lucreaza firma Erbasu",
-      "estimated_restore": "2026-12-12T12:00",
-      "on_time_probability": 0.394,
-      "basis_n": 1645,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Şos Olteniţei - bl. 4, 5, 6 • Str Păduroiu - B24 • Bld Constantin Brâncoveanu - U.M.0221"
     },
     {
       "sector": 4,
@@ -2942,9 +2891,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediat avarie incinta PT",
       "estimated_restore": "2026-12-11T19:30",
-      "on_time_probability": 0.361,
-      "basis_n": 36,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Mihaela Ruxandra Marcu - bl. C7,107,108 • Str Drumul Taberei - bl. C2,T8 • Ale Poiana Sibiului - bl. MC1, MC2, C4, E25, C5 • Bld Timişoara - bl. 106A, 106B, C6 • Str Sibiu - bl. E1, E2, E3, T9"
     },
     {
