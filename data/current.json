@@ -1,21 +1,9 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-11T14:30:08",
+  "scraped_at": "2026-12-11T14:45:08",
   "status": "ok",
   "outages": [
-    {
-      "sector": 1,
-      "pt_name": "Ct Turturele",
-      "blocks": 8,
-      "service": "Oprire ACC/INC",
-      "cause": "Avarie furnizor de gaze naturale-lipsa alimentare cu gaze naturale la Centrala Termica, Strada Valeriu Braniste",
-      "estimated_restore": "2026-12-11T15:30",
-      "on_time_probability": 0.469,
-      "basis_n": 9922,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Valeriu Branişte - Bl D1 • Str Moise Nicoară - Bl. A3, D3, C3, D2, C4, C2 • Str Daniel Barcianu - Bl A 2"
-    },
     {
       "sector": 1,
       "pt_name": "6 Aviatiei",
