@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-11T13:30:07",
+  "scraped_at": "2026-12-11T13:45:07",
   "status": "ok",
   "outages": [
     {
@@ -174,18 +174,6 @@
       "basis_n": 47,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Johannes K. Kepler - bl.K/4/1; 2 • Bld Lacul Tei - bl.7, 8, 5, 6 • Str Păstorului - bl.4, 3, 4Bis"
-    },
-    {
-      "sector": 2,
-      "pt_name": "2 Iancului",
-      "blocks": 17,
-      "service": "Oprire ACC",
-      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de apa calda de consum",
-      "estimated_restore": "2026-12-11T14:00",
-      "on_time_probability": 0.207,
-      "basis_n": 29,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Măgura Vulturului - bl.117B, 117A • Str Slt. Dima Cristescu - bl.105C • Şos Iancului - bl.106C, 106B, 106A, 105B, 105D, 108, 107, imob.Nr.25, 15 • Str Lt. Sachelarie Visarion - Visarion bl.118B, 119, 118A, 117C, imob.Nr.49-51"
     },
     {
       "sector": 2,
@@ -2958,18 +2946,6 @@
     },
     {
       "sector": 6,
-      "pt_name": "8 Crivina",
-      "blocks": 29,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară în punctul termic, pe circuitul de încălzire",
-      "estimated_restore": "2026-12-11T15:00",
-      "on_time_probability": 0.441,
-      "basis_n": 68,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Nicolae Oncescu - bl. 104A, 100, 105, 101, 114, 110, 111, 112,113 • Str Zboina Neagră - bl. 91-95, 116 • Str Porumbacu - bl. 89 • Str Simion Mehedinţi - bl. 98, 99, 117, 90 • Str George Vâlsan - bl. 109, 107, 108 • Str George Mihail Zamfirescu - bl. 102 • Str Grigore Preoteasa - bl. 115A, 115, 97, 96, 118 • Str Ceahlăul - bl. 104, 103, 24, 106, 102A"
-    },
-    {
-      "sector": 6,
       "pt_name": "1/1",
       "blocks": 19,
       "service": "Oprire ACC/INC",
@@ -2991,18 +2967,6 @@
       "basis_n": 11071,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Drumul Taberei - • Ale Bujoreni - bl. P1 • Ale Poiana Cernei - bl. E4, E5, Z4 • Bld Timişoara - bl. Z1, Z2,Z3 • Ale Valea Siretului - bl. P2,P3 • Str Sibiu - bl. OD1,OD2"
-    },
-    {
-      "sector": 6,
-      "pt_name": "SC 4/3 -MODULE TERMICE - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Mentenanță instalație interioară în modul termic",
-      "estimated_restore": "2026-12-11T15:30",
-      "on_time_probability": 0.366,
-      "basis_n": 2373,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Drumul Taberei - bl. F3"
     },
     {
       "sector": 6,
