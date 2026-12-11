@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-11T13:45:07",
+  "scraped_at": "2026-12-11T14:30:08",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "Ct Turturele",
+      "blocks": 8,
+      "service": "Oprire ACC/INC",
+      "cause": "Avarie furnizor de gaze naturale-lipsa alimentare cu gaze naturale la Centrala Termica, Strada Valeriu Braniste",
+      "estimated_restore": "2026-12-11T15:30",
+      "on_time_probability": 0.469,
+      "basis_n": 9922,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Valeriu Branişte - Bl D1 • Str Moise Nicoară - Bl. A3, D3, C3, D2, C4, C2 • Str Daniel Barcianu - Bl A 2"
+    },
     {
       "sector": 1,
       "pt_name": "6 Aviatiei",
@@ -78,12 +90,51 @@
     },
     {
       "sector": 2,
+      "pt_name": "P10 Foisor",
+      "blocks": 1,
+      "service": "Oprire ACC",
+      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
+      "estimated_restore": "2026-12-11T19:30",
+      "on_time_probability": 0.5,
+      "basis_n": 86,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Oborul Nou - P10"
+    },
+    {
+      "sector": 2,
       "pt_name": "P7 Foisor",
       "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire din cauza CTE SUD",
-      "estimated_restore": null,
+      "service": "Oprire ACC",
+      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
+      "estimated_restore": "2026-12-11T19:30",
+      "on_time_probability": 0.447,
+      "basis_n": 94,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Şos Mihai Bravu - bl. P7"
+    },
+    {
+      "sector": 2,
+      "pt_name": "P8 Foisor",
+      "blocks": 1,
+      "service": "Oprire ACC",
+      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
+      "estimated_restore": "2026-12-11T19:30",
+      "on_time_probability": 0.495,
+      "basis_n": 99,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Mihai Bravu - P8"
+    },
+    {
+      "sector": 2,
+      "pt_name": "P7A Foisor",
+      "blocks": 1,
+      "service": "Oprire ACC",
+      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
+      "estimated_restore": "2026-12-11T19:30",
+      "on_time_probability": 0.449,
+      "basis_n": 89,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Mihai Bravu - P7A"
     },
     {
       "sector": 2,
@@ -1014,18 +1065,6 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Popa Lazăr - bl. Aversa • Şos Pantelimon - bl. P2, 5D, 5C, 5A, 5B, • Bld Ferdinand I - bl. E1- E4, G1- G3, imob.Nr.125"
-    },
-    {
-      "sector": 3,
-      "pt_name": "4Placare-T - Partial",
-      "blocks": 4,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-11T15:30",
-      "on_time_probability": 0.375,
-      "basis_n": 24,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Vlăhiţa - bl. PM8, M3K • Str Patrioţilor - bl. PM6, PM7"
     },
     {
       "sector": 3,
@@ -2566,7 +2605,7 @@
       "blocks": 12,
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie în punctul termic pe circuitul primar",
-      "estimated_restore": "2026-12-11T14:30",
+      "estimated_restore": "2026-12-11T15:30",
       "on_time_probability": 0.546,
       "basis_n": 108,
       "basis_bucket": "pt_cause_slip",
