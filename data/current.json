@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-12T21:30:09",
+  "scraped_at": "2026-12-12T21:45:09",
   "status": "ok",
   "outages": [
     {
@@ -2478,6 +2478,30 @@
     },
     {
       "sector": 4,
+      "pt_name": "5 Oltenita",
+      "blocks": 10,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-13T10:00",
+      "on_time_probability": 0.2,
+      "basis_n": 20,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Mărţişor - Imobil nr.1 • Şos Olteniţei - bl. 4, 5, 6, 10, 11, 12, G6, G7 Turn • Str Prinosului - Imobil nr.2"
+    },
+    {
+      "sector": 4,
+      "pt_name": "17 Dolhasca",
+      "blocks": 11,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-13T10:00",
+      "on_time_probability": 0.174,
+      "basis_n": 46,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Sg. Gheorghe Tache - bl. 17 • Şos Olteniţei - bl. 1, 2, 3, 13, 14, 16, Parohie • Str Huşi - bl. PA1, PA2 • Str Dolhasca - Vila Serban"
+    },
+    {
+      "sector": 4,
       "pt_name": "4 Nitu Vasile",
       "blocks": 16,
       "service": "Deficienta INC",
@@ -2538,18 +2562,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "5 Oltenita",
-      "blocks": 10,
-      "service": "Oprire ACC/INC",
-      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR.Lucrarea a fost finalizata, reteaua termica este in curs de incarcare.",
-      "estimated_restore": "2026-12-12T23:30",
-      "on_time_probability": 0.235,
-      "basis_n": 584,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Mărţişor - Imobil nr.1 • Şos Olteniţei - bl. 4, 5, 6, 10, 11, 12, G6, G7 Turn • Str Prinosului - Imobil nr.2"
-    },
-    {
-      "sector": 4,
       "pt_name": "2 A Metalurgiei",
       "blocks": 1,
       "service": "Oprire ACC/INC",
@@ -2559,18 +2571,6 @@
       "basis_n": 556,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Bld Alexandru Obregia - 2A"
-    },
-    {
-      "sector": 4,
-      "pt_name": "17 Dolhasca",
-      "blocks": 11,
-      "service": "Oprire ACC/INC",
-      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR.Lucrarea a fost finalizata, reteaua termica este in curs de incarcare.",
-      "estimated_restore": "2026-12-12T23:30",
-      "on_time_probability": 0.235,
-      "basis_n": 584,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Sg. Gheorghe Tache - bl. 17 • Şos Olteniţei - bl. 1, 2, 3, 13, 14, 16, Parohie • Str Huşi - bl. PA1, PA2 • Str Dolhasca - Vila Serban"
     },
     {
       "sector": 6,
