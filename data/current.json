@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-12T13:00:08",
+  "scraped_at": "2026-12-12T13:45:08",
   "status": "ok",
   "outages": [
     {
@@ -9,7 +9,7 @@
       "pt_name": "2 Titulescu",
       "blocks": 5,
       "service": "Oprire ACC",
-      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic - (str./Bd.)",
+      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
       "estimated_restore": "2026-12-12T17:00",
       "on_time_probability": 0.576,
       "basis_n": 33,
@@ -21,7 +21,7 @@
       "pt_name": "1 Titulescu",
       "blocks": 13,
       "service": "Oprire ACC",
-      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic - (str./Bd.)",
+      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
       "estimated_restore": "2026-12-12T17:00",
       "on_time_probability": 0.417,
       "basis_n": 36,
@@ -2571,18 +2571,6 @@
       "basis_n": 556,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Sg. Niţu Vasile - Sc.Gimnaziala Nr.190"
-    },
-    {
-      "sector": 6,
-      "pt_name": "10 Liniei",
-      "blocks": 9,
-      "service": "Deficienta INC",
-      "cause": "Parametrii insuficienti pentru furnizare incalzire",
-      "estimated_restore": "2026-12-12T23:30",
-      "on_time_probability": 0.444,
-      "basis_n": 36,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Liniei - BL 15-16 • Str Apusului - CAMIN TELECONSTRUCTIA • Str Vistiernicul Stavrinos - bl. 55, 56 • Str Băbeşti - bl.57, 57A, CAMIN FIROS • Str Trenului - UNITATE MILITARA, Imobil"
     },
     {
       "sector": 6,
