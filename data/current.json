@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-12T00:30:08",
+  "scraped_at": "2026-12-12T05:00:06",
   "status": "ok",
   "outages": [
     {
@@ -2699,8 +2699,8 @@
       "sector": 6,
       "pt_name": "10 Liniei",
       "blocks": 9,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie retea primara",
+      "service": "Deficienta INC",
+      "cause": "Parametrii insuficienti pentru furnizare incalzire, dupa remedierea avariei.",
       "estimated_restore": "2026-12-12T23:30",
       "on_time_probability": 0.433,
       "basis_n": 60,
@@ -2711,8 +2711,8 @@
       "sector": 6,
       "pt_name": "MILITARI - 1 Placare",
       "blocks": 28,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie retea primara",
+      "service": "Deficienta INC",
+      "cause": "Parametrii insuficienti pentru furnizare incalzire, dupa remedierea avariei.",
       "estimated_restore": "2026-12-12T23:30",
       "on_time_probability": 0.592,
       "basis_n": 71,
