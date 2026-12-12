@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-12T08:15:08",
+  "scraped_at": "2026-12-12T10:00:07",
   "status": "ok",
   "outages": [
     {
@@ -2552,11 +2552,11 @@
       "sector": 6,
       "pt_name": "10 Liniei",
       "blocks": 9,
-      "service": "Deficienta ACC/INC",
-      "cause": "Parametrii insuficienti pentru furnizare apa calda de consum si incalzire, dupa remedierea avariei.",
+      "service": "Deficienta INC",
+      "cause": "Parametrii insuficienti pentru furnizare incalzire",
       "estimated_restore": "2026-12-12T23:30",
-      "on_time_probability": 0.55,
-      "basis_n": 20,
+      "on_time_probability": 0.444,
+      "basis_n": 36,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Liniei - BL 15-16 • Str Apusului - CAMIN TELECONSTRUCTIA • Str Vistiernicul Stavrinos - bl. 55, 56 • Str Băbeşti - bl.57, 57A, CAMIN FIROS • Str Trenului - UNITATE MILITARA, Imobil"
     },
@@ -2564,11 +2564,11 @@
       "sector": 6,
       "pt_name": "PT ALCAZ",
       "blocks": 3,
-      "service": "Deficienta ACC/INC",
-      "cause": "Parametrii insuficienti pentru furnizare apa calda de consum si incalzire, dupa remedierea avariei.",
+      "service": "Deficienta INC",
+      "cause": "Parametrii insuficienti pentru furnizare incalzire",
       "estimated_restore": "2026-12-12T23:30",
-      "on_time_probability": 0.429,
-      "basis_n": 56,
+      "on_time_probability": 0.276,
+      "basis_n": 29,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Valea Cascadelor - bl. F1, G2, H3, 13, bloc locuinte Valea Cascadelor nr. 15"
     },
