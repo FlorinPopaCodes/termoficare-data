@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-12T16:30:08",
+  "scraped_at": "2026-12-12T17:45:06",
   "status": "ok",
   "outages": [
     {
@@ -321,6 +321,18 @@
       "basis_n": 147,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Vidin - bl.59, 58 Bis, 54, 57, 58, 55, 53, 56 • Str Gheorghe Ţiţeica - bl.54Bis, 52Bis, 56BIS • Str Zambilelor - bl.62; TEI"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Galvani Tei",
+      "blocks": 9,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-12T23:30",
+      "on_time_probability": 0.3,
+      "basis_n": 120,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Johannes K. Kepler - bl.K/4/1; 2 • Bld Lacul Tei - bl.7, 8, 5, 6 • Str Păstorului - bl.4, 3, 4Bis"
     },
     {
       "sector": 2,
