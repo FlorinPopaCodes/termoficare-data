@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-12T17:45:06",
+  "scraped_at": "2026-12-12T21:15:08",
   "status": "ok",
   "outages": [
     {
@@ -252,6 +252,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "1 Cheile Zanoagei",
+      "blocks": 19,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru livrare apa calda si incalzire",
+      "estimated_restore": "2026-12-12T23:30",
+      "on_time_probability": 0.217,
+      "basis_n": 157,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Cristea Mateescu - bl.T4A, T6A, T4B • Str Petre Antonescu - bl.T3A, T3B, T3C • Str Grigore Ionescu - bl.T8A, T7A , T7B, T7C, T6B • Str Brebu - bl.T9B, T9A, T10, T11, T5 • Str Oteşani - bl.T1, T2, T8B"
+    },
+    {
+      "sector": 2,
       "pt_name": "2 Cheile Zanoagei",
       "blocks": 23,
       "service": "Deficienta ACC/INC",
@@ -276,18 +288,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "5 Colentina",
-      "blocks": 18,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametrii pentru livrare apa calda si incalzire",
-      "estimated_restore": "2026-12-12T23:30",
-      "on_time_probability": 0.338,
-      "basis_n": 4706,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Petre Antonescu - Bl. OD51 • Str Ion Berindei - bl.60, 3; OD18; OD21B, OD21A, OD17,OD16 ;OD21C, 20; • Şos Colentina - bl.59, OD44, OD18, R12, OD46, R14, R11, R13, OD45, 83"
-    },
-    {
-      "sector": 2,
       "pt_name": "ALMO",
       "blocks": 5,
       "service": "Deficienta INC",
@@ -300,15 +300,15 @@
     },
     {
       "sector": 2,
-      "pt_name": "1 Cheile Zanoagei",
-      "blocks": 19,
+      "pt_name": "2 Colentina",
+      "blocks": 20,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-12T23:30",
-      "on_time_probability": 0.217,
-      "basis_n": 157,
+      "on_time_probability": 0.372,
+      "basis_n": 78,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Cristea Mateescu - bl.T4A, T6A, T4B • Str Petre Antonescu - bl.T3A, T3B, T3C • Str Grigore Ionescu - bl.T8A, T7A , T7B, T7C, T6B • Str Brebu - bl.T9B, T9A, T10, T11, T5 • Str Oteşani - bl.T1, T2, T8B"
+      "zone_raw": "• Str Ion Alexe - imob.Nr.1, 2, 3, 4, 7 • Str Maşina de Pâine - bl.OD32A, OD32B, OD55, OD36, OD59A, R31 • Şos Ştefan cel Mare - bl.34Bis • Str Baniţei - bl.OD59B+C • Şos Colentina - R27, OD40, 34, 33A, 33B, 33C, OD56"
     },
     {
       "sector": 2,
@@ -321,6 +321,30 @@
       "basis_n": 147,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Vidin - bl.59, 58 Bis, 54, 57, 58, 55, 53, 56 • Str Gheorghe Ţiţeica - bl.54Bis, 52Bis, 56BIS • Str Zambilelor - bl.62; TEI"
+    },
+    {
+      "sector": 2,
+      "pt_name": "4 Colentina",
+      "blocks": 12,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-12T23:30",
+      "on_time_probability": 0.457,
+      "basis_n": 35,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Maşina de Pâine - bl.OD23 • Str Ion Berindei - bl.S22, OD19, OD47 • Str Oteşani - bl.OD53A, OD52-54 • Str Teiul Doamnei - bl. 10 • Şos Colentina - bl.R49, OD42, R15, OD43, R48"
+    },
+    {
+      "sector": 2,
+      "pt_name": "5 Colentina",
+      "blocks": 18,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-12T23:30",
+      "on_time_probability": 0.338,
+      "basis_n": 4706,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Ale Petre Antonescu - Bl. OD51 • Str Ion Berindei - bl.60, 3; OD18; OD21B, OD21A, OD17,OD16 ;OD21C, 20; • Şos Colentina - bl.59, OD44, OD18, R12, OD46, R14, R11, R13, OD45, 83"
     },
     {
       "sector": 2,
@@ -2466,54 +2490,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "Metalurgiei",
-      "blocks": 5,
-      "service": "Oprire ACC/INC",
-      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR.Lucrarea a fost finalizata, reteaua termica este in curs de incarcare.",
-      "estimated_restore": "2026-12-12T23:30",
-      "on_time_probability": 0.344,
-      "basis_n": 556,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Alexandru Obregia - bl. OD1, 2B, 2A, M1, OD2"
-    },
-    {
-      "sector": 4,
-      "pt_name": "4 Nitu Vasile",
-      "blocks": 16,
-      "service": "Oprire ACC/INC",
-      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR.Lucrarea a fost finalizata, reteaua termica este in curs de incarcare.",
-      "estimated_restore": "2026-12-12T23:30",
-      "on_time_probability": 0.235,
-      "basis_n": 584,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Secuilor - bl. 24, 35, N24, N25 • Str Secuilor - bl. 34, 23 • Str Sg. Niţu Vasile - bl. 36 • Ale Mirea Mioara Luiza - bl. N7, N20, N22, N23, 20V, 33 • Ale Donea Diana Alexandra - bl. 19 • Ale Cricovul Dulce - bl. N21, 19V"
-    },
-    {
-      "sector": 4,
-      "pt_name": "2 Nitu Vasile",
-      "blocks": 17,
-      "service": "Oprire ACC/INC",
-      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR.Lucrarea a fost finalizata, reteaua termica este in curs de incarcare.",
-      "estimated_restore": "2026-12-12T23:30",
-      "on_time_probability": 0.344,
-      "basis_n": 556,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Sg. Niţu Vasile - bl. 10, 11V, 25, 26 • Str Rezonanţei - bl. 7, 8, 12V, 13V, 14V, N26 • Bld Constantin Brâncoveanu - bl. 27, 28 • Ale Cricovul Sărat - bl. 11, 12, 13, 14, N27"
-    },
-    {
-      "sector": 4,
-      "pt_name": "1 Nitu Vasile",
-      "blocks": 19,
-      "service": "Oprire ACC/INC",
-      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR.Lucrarea a fost finalizata, reteaua termica este in curs de incarcare.",
-      "estimated_restore": "2026-12-12T23:30",
-      "on_time_probability": 0.344,
-      "basis_n": 556,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Secuilor - bl. 2, 3, 4, 5; Scoala Gimnaziala nr.96 • Str Sg. Niţu Vasile - bl. 1, 1V, 2, 3V, 4V, 5V, 6V, 8V, 9V, Complex Comercial • Ale Mirea Mioara Luiza - bl. 6. 7, Biserica • Ale Cricovul Sărat - bl. 8, 9, 10"
-    },
-    {
-      "sector": 4,
       "pt_name": "5 Oltenita",
       "blocks": 10,
       "service": "Oprire ACC/INC",
@@ -2523,18 +2499,6 @@
       "basis_n": 584,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Mărţişor - Imobil nr.1 • Şos Olteniţei - bl. 4, 5, 6, 10, 11, 12, G6, G7 Turn • Str Prinosului - Imobil nr.2"
-    },
-    {
-      "sector": 4,
-      "pt_name": "Modul Termic - Colegiul National Octav Onicescu",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR.Lucrarea a fost finalizata, reteaua termica este in curs de incarcare.",
-      "estimated_restore": "2026-12-12T23:30",
-      "on_time_probability": 0.344,
-      "basis_n": 556,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Trivale -"
     },
     {
       "sector": 4,
@@ -2559,30 +2523,6 @@
       "basis_n": 584,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Sg. Gheorghe Tache - bl. 17 • Şos Olteniţei - bl. 1, 2, 3, 13, 14, 16, Parohie • Str Huşi - bl. PA1, PA2 • Str Dolhasca - Vila Serban"
-    },
-    {
-      "sector": 4,
-      "pt_name": "3 Nitu Vasile",
-      "blocks": 23,
-      "service": "Oprire ACC/INC",
-      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR.Lucrarea a fost finalizata, reteaua termica este in curs de incarcare.",
-      "estimated_restore": "2026-12-12T23:30",
-      "on_time_probability": 0.344,
-      "basis_n": 556,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Secuilor - bl. 21, 22 • Ale Donea Diana Alexandra - bl.19, 32, V18, 19B • Str Rezonanţei - bl. 15+16 • Bld Constantin Brâncoveanu - bl. 29, 30 • Ale Cricovul Dulce - bl. 15, 16, 17, 18, 17-18, N16, N17, N18, N19, N21, Policlinica • Ale Adrian Dan Urucu - bl. 20, 31, N17, Gradinița nr.227"
-    },
-    {
-      "sector": 4,
-      "pt_name": "Scoala Gimnaziala Nr.190",
-      "blocks": 0,
-      "service": "Oprire ACC/INC",
-      "cause": "Reabilitarea sistemului de termoficare -Lucrari POIM -Lot 4,Obiectiv 17 -Lucreaza firma SICOR.Lucrarea a fost finalizata, reteaua termica este in curs de incarcare.",
-      "estimated_restore": "2026-12-12T23:30",
-      "on_time_probability": 0.344,
-      "basis_n": 556,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Sg. Niţu Vasile - Sc.Gimnaziala Nr.190"
     },
     {
       "sector": 6,
