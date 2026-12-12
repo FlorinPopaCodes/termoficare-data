@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-12T07:00:06",
+  "scraped_at": "2026-12-12T07:45:07",
   "status": "ok",
   "outages": [
     {
@@ -114,12 +114,12 @@
     },
     {
       "sector": 2,
-      "pt_name": "8 Doamna Ghica",
-      "blocks": 3,
+      "pt_name": "3 Fundeni",
+      "blocks": 17,
       "service": "Deficienta INC",
       "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
       "estimated_restore": null,
-      "zone_raw": "• Str Pâncota - bl.11 Nord, 12 Nord,13 Nord"
+      "zone_raw": "• Str Maior Vasile Băcilă - bl.33, 33A, 34, 34A, 32, 32A, 31A • Str Pescarilor - bl.36, • Str Răscoala 1907 - bl.31 • Str Radovanu - bl.37, 38, 39, 41, 42, 43, 44, 45"
     },
     {
       "sector": 2,
