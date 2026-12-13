@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-13T19:15:06",
+  "scraped_at": "2026-12-13T19:45:07",
   "status": "ok",
   "outages": [
     {
@@ -78,6 +78,18 @@
       "basis_n": 97,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Bld Lacul Tei -"
+    },
+    {
+      "sector": 2,
+      "pt_name": "ALMO",
+      "blocks": 5,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru livrare apa calda si incalzire",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.467,
+      "basis_n": 60,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Câmpul Moşilor - bl.ALMO4; ALMO5 • Şos Mihai Bravu - bl.ALMO2; ALMO3 • Şos Colentina - bl.ALMO 1"
     },
     {
       "sector": 2,
@@ -2997,6 +3009,18 @@
       "basis_n": 46,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Petre Ispirescu - bl 49 • Ale Bărbăteşti - bl 58 • Str Sg. Gheorghe Donici - bl 65, 71, Şcoala Nr. 280 • Str Serg. maj. Gheorghe Iorga - bl 53, 53A, 55, 55A, 59A, 59B • Cal Rahovei - bl 57, 57A, 57B, 59, 67"
+    },
+    {
+      "sector": 5,
+      "pt_name": "6 Rahova",
+      "blocks": 26,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru furnizare apa calda de comsum si încalzire din cauza CTE Progresu",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.385,
+      "basis_n": 52,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Constantin Lecca - bl 66E • Str Pictor Mihail Dan - bl 62, 67 • Şos Sălaj - bl 34, 62A, 62B • Str Malcoci - bl 36, 45, 46 • Str Vasile Dumitrescu - bl 66C • Str Dunavăţ - bl 63, 66D, 45A, 45B, 45C, 70A • Str Teliţa - bl 66A, 66B, 67A, 70, Policlinica Malcoci • Str Frecăţei - bl 35 • Cal Rahovei - bl 44, 44A, 52, 66"
     },
     {
       "sector": 5,
