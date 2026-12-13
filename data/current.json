@@ -1,9 +1,18 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-13T13:15:08",
+  "scraped_at": "2026-12-13T13:45:08",
   "status": "ok",
   "outages": [
+    {
+      "sector": 2,
+      "pt_name": "D18 Mihai Bravu",
+      "blocks": 12,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsă parametrii pentru livrare apă caldă de consum și încălzire furnizați de către CTE SUD",
+      "estimated_restore": null,
+      "zone_raw": "• Str Matei Voievod - bl. O1, O2, O3, D18, MATEI VOIEVOD • Str Medic Constantin Zlătescu - bl.V5, V4 • Şos Mihai Bravu - bl.D22, V6, D23, D20, D21, D24, D19, D18 SC.C"
+    },
     {
       "sector": 2,
       "pt_name": "5 Doamna Ghica",
