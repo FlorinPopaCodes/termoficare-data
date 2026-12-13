@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-13T19:00:07",
+  "scraped_at": "2026-12-13T19:15:06",
   "status": "ok",
   "outages": [
     {
@@ -2988,6 +2988,18 @@
     },
     {
       "sector": 5,
+      "pt_name": "1 Rahova",
+      "blocks": 15,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru furnizare apa calda de comsum si încalzire din cauza CTE Progresu",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.478,
+      "basis_n": 46,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Petre Ispirescu - bl 49 • Ale Bărbăteşti - bl 58 • Str Sg. Gheorghe Donici - bl 65, 71, Şcoala Nr. 280 • Str Serg. maj. Gheorghe Iorga - bl 53, 53A, 55, 55A, 59A, 59B • Cal Rahovei - bl 57, 57A, 57B, 59, 67"
+    },
+    {
+      "sector": 5,
       "pt_name": "6 Sălaj",
       "blocks": 8,
       "service": "Deficienta ACC/INC",
@@ -3009,18 +3021,6 @@
       "basis_n": 55,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Podul Giurgiului - bl. 17, 18, Liceul Energetic • Str Toporaşi - bl. 15 • Şos Giurgiului - bl. 5, 6, 7"
-    },
-    {
-      "sector": 5,
-      "pt_name": "6 Chirigiu",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru furnizare încalzire din cauza CTE Progresu",
-      "estimated_restore": "2026-12-13T23:30",
-      "on_time_probability": 0.417,
-      "basis_n": 72,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Progresului - bl. 5A"
     },
     {
       "sector": 5,
