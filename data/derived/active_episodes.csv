@@ -1,20 +1,20 @@
 episode_id,sector,pt_name,utility,slip_count
 a0f533aa65e7,2,17-18 Petricani,INC,13
 898385b8b829,2,19 Pantelimon,INC,9
-ab05bf9c8b3e,4,17 Dolhasca,INC,8
-c8dd83cab7be,4,4 Nitu Vasile,INC,8
+ab05bf9c8b3e,4,17 Dolhasca,INC,10
+c8dd83cab7be,4,4 Nitu Vasile,INC,10
 68de45f4f7f0,3,16 C5/2,INC,4
 ace139dc20d1,3,SC.G2 - Module Termice,INC,4
 57629cbc5989,3,SC.G3 - Module Termice,INC,4
-cfa7d2291822,6,SC 1/2 - MODULE TERMICE - Partial,ACC,5
-bbaae2f3cc92,6,SC 1/2 - MODULE TERMICE - Partial,INC,5
-e9b770d0aca6,6,UM 02574 (02456) (MApN),ACC,4
-293caae0d8ba,6,UM 02574 (02456) (MApN),INC,4
+cfa7d2291822,6,SC 1/2 - MODULE TERMICE - Partial,ACC,6
+bbaae2f3cc92,6,SC 1/2 - MODULE TERMICE - Partial,INC,6
+e9b770d0aca6,6,UM 02574 (02456) (MApN),ACC,5
+293caae0d8ba,6,UM 02574 (02456) (MApN),INC,5
 052479afc124,2,3 Petricani,INC,3
 4ca0e8b39864,3,MY,INC,2
 b2dd5a467a77,3,1 Labirint,INC,3
 fd067d7841eb,3,4 Labirint,INC,3
-d67121b62d3f,4,5 Oltenita,INC,4
+d67121b62d3f,4,5 Oltenita,INC,6
 a5763b65a65b,3,1XA,INC,2
 c427901be0cf,3,4X,INC,2
 dac1c0d2d140,3,3 Labirint,INC,2
@@ -241,56 +241,18 @@ af36ea1feb78,3,Tribunalul Bucuresti,INC,0
 db8a34b02016,2,Sp. Fundeni,INC,0
 c86f219ca9db,2,Sp. Fundeni - Camine Fundeni,INC,0
 f7f75c0f85fc,2,Universitatea Tehnica OGA,INC,0
-be5728b411df,4,1 Serban Voda,ACC,1
-af545ad59b9d,4,1 Serban Voda,INC,1
-bdfcf96a8c37,4,1 Stoian Militaru,ACC,1
-2e731ad60594,4,1 Stoian Militaru,INC,1
-e3c10f332d95,4,2 Serban Voda,ACC,1
-d553cbced578,4,2 Serban Voda,INC,1
-fcb963d07de9,4,3 Oltenita Placare,ACC,1
-169de1cb003a,4,3 Oltenita Placare,INC,1
-97f1daf0aa2e,4,Pieptanari,ACC,1
-1aa883761ee2,4,Pieptanari,INC,1
-81642eafc4c2,6,10 Liniei,INC,1
-5f1edab2febd,6,MILITARI - 1 Placare,INC,1
-301cb5d64bec,4,Observator Astronomic,ACC,1
-d7cd977099ab,4,Observator Astronomic,INC,1
-00df8b0f0ee3,4,1 Nitu Vasile,ACC,1
-47af4c2b2833,4,1 Nitu Vasile,INC,1
-78daf72df791,4,17 Dolhasca,ACC,1
-e8b324199c07,4,2 A Metalurgiei,ACC,1
-66935ba065b6,4,2 A Metalurgiei,INC,1
-e04237bcad84,4,2 Nitu Vasile,ACC,1
-30858a47ea2e,4,2 Nitu Vasile,INC,1
-4dfa1826c058,4,3 Nitu Vasile,ACC,1
-e5d40dcccc53,4,3 Nitu Vasile,INC,1
-b340481cdfbc,4,4 Nitu Vasile,ACC,1
-eeb086cf656c,4,5 Oltenita,ACC,1
-a596e358c881,4,Metalurgiei,ACC,1
-487d90552231,4,Metalurgiei,INC,1
-b59c7ee74426,4,Modul Termic - Colegiul National Octav Onicescu,ACC,1
-dd2c6105070e,4,Modul Termic - Colegiul National Octav Onicescu,INC,1
-eec6db23b064,4,Scoala Gimnaziala Nr.190,ACC,1
-5a7ca8defcc0,4,Scoala Gimnaziala Nr.190,INC,1
+78daf72df791,4,17 Dolhasca,ACC,3
+eeb086cf656c,4,5 Oltenita,ACC,3
 80e29a03968c,2,17-18 Petricani,ACC,0
-83a66f6199ef,4,4 Zona II,ACC,2
-d1b23c5657c9,4,4 Zona II,INC,2
-c34788221857,2,1 Cheile Zanoagei,ACC,3
-4b2d2c26152e,2,1 Cheile Zanoagei,INC,4
-ddc5acdeb529,2,2 Cheile Zanoagei,ACC,3
-c46f18958dc7,2,2 Cheile Zanoagei,INC,4
-100161af0153,2,3 Cheile Zanoagei,INC,4
-c4740b5f472f,2,4 Cheile Zanoagei,ACC,3
-a1448609e6fa,2,4 Cheile Zanoagei,INC,4
-5f5f9e4d16bd,2,4 Colentina,INC,4
-3ae376832e49,2,5 Colentina,INC,4
-3a6f00168efc,2,5 Lacul Tei,INC,4
-fd5ab318b6ea,2,ALMO,INC,5
-254f000359c4,2,Galvani Tei,ACC,3
-c34f6572d056,2,Galvani Tei,INC,4
-20e0ce1a7ef4,2,ICB,INC,4
-b3ab4960096c,2,Ramuri Tei,INC,4
-d9e192cd9afb,2,Ziduri Mosi,INC,4
+d1b23c5657c9,4,4 Zona II,INC,3
+c4740b5f472f,2,4 Cheile Zanoagei,ACC,4
+a1448609e6fa,2,4 Cheile Zanoagei,INC,5
+5f5f9e4d16bd,2,4 Colentina,INC,5
+3ae376832e49,2,5 Colentina,INC,5
+c34f6572d056,2,Galvani Tei,INC,5
+20e0ce1a7ef4,2,ICB,INC,5
+b3ab4960096c,2,Ramuri Tei,INC,5
+d9e192cd9afb,2,Ziduri Mosi,INC,5
 a848ad5e40e9,3,SC.6C3/2 - Module Termice - Partial,INC,0
 7dd6e1222a21,2,1 Colentina 3,INC,0
 e8e4170fe566,2,1 Fundeni,INC,0
@@ -315,6 +277,7 @@ ede3029e7694,2,P10 Foisor,INC,0
 da7ea9800e93,2,P7 Foisor,INC,0
 321a08761ab6,2,P7A Foisor,INC,0
 7c7e1c576b7a,2,P8 Foisor,INC,0
-605b3a80f170,2,ICB,ACC,1
-8255e1ffbc9c,2,Modul Bl. 6 Stefan cel Mare,INC,1
-38f1728c9749,2,5 Colentina,ACC,1
+605b3a80f170,2,ICB,ACC,2
+20036b1f6f4c,2,8 Doamna Ghica,ACC,0
+46d1139ea355,2,3 Fundeni,INC,0
+29d1d5c476ba,2,ALMO,INC,1
