@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-13T10:30:07",
+  "scraped_at": "2026-12-13T11:30:07",
   "status": "ok",
   "outages": [
     {
@@ -2280,18 +2280,6 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Ale Solidarităţii - Modul bl.M36A • Str Liviu Rebreanu - Module bl. M14, M15, M36 • Ale Barajul Bistriţei - Module bl. G2, G3"
-    },
-    {
-      "sector": 4,
-      "pt_name": "Norilor",
-      "blocks": 4,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-13T23:30",
-      "on_time_probability": 0.459,
-      "basis_n": 74,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Maria Tănase - bl. 28, 29 • Bld Gheorghe Şincai - bl. 30, 30A"
     },
     {
       "sector": 4,
