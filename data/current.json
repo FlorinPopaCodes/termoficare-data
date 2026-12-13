@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-13T05:45:08",
+  "scraped_at": "2026-12-13T06:15:07",
   "status": "ok",
   "outages": [
     {
@@ -2439,18 +2439,6 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Ale Solidarităţii - Modul bl.M36A • Str Liviu Rebreanu - Module bl. M14, M15, M36 • Ale Barajul Bistriţei - Module bl. G2, G3"
-    },
-    {
-      "sector": 4,
-      "pt_name": "4 Zona II",
-      "blocks": 28,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-13T12:00",
-      "on_time_probability": 0.239,
-      "basis_n": 1600,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Stupilor - bl. A8, A12, A13, Gradinita nr.175, Scoala nr.98 • Str Turnu Măgurele - bl. C2, C3 • Bld Constantin Brâncoveanu - bl. VB, V5, V6, V7, V8 • Ale Dorohoi - bl. A10, A11, A20, A24, E19, E20, E21, F20 ,F21 • Ale Covasna - bl. A6, A7, A9, A19, E18, E25, E27, F19, F26"
     },
     {
       "sector": 4,
