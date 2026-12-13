@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-14T00:15:07",
+  "scraped_at": "2026-12-14T00:45:07",
   "status": "ok",
   "outages": [
     {
@@ -2811,6 +2811,18 @@
     },
     {
       "sector": 4,
+      "pt_name": "2 Oltenitei",
+      "blocks": 12,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-14T18:00",
+      "on_time_probability": 0.329,
+      "basis_n": 70,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Mărţişor - Scoala Gimnaziala Martisor • Şos Olteniţei - bl. 1, 2, 3, 7, 8, 9, G1, G2, G3, G4, G5"
+    },
+    {
+      "sector": 4,
       "pt_name": "Tudor Gociu",
       "blocks": 17,
       "service": "Deficienta ACC/INC",
@@ -3552,6 +3564,18 @@
       "basis_n": 82,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Grădiştea - bl. A9, A10 • Ale Reşiţa D - A1, A3, A4, A5, A7, A8 • Str Reşiţa - bl. A2, A6 • Str Uioara - bl. A11, A12, A13, A14"
+    },
+    {
+      "sector": 4,
+      "pt_name": "Pieptanari",
+      "blocks": 14,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-14T18:00",
+      "on_time_probability": 0.38,
+      "basis_n": 79,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Constantin Mănescu - bl. 6, 7, 8, Comunitatea Musulmană • Bld Pieptănari - bl. 5 • Str Dârste - Imobil nr.3 • Şos Viilor - bl. 4AB • Str Dumitru P. Botez - bl. Plomba 12 • Cal Şerban Vodă - bl. 2, 3A, 3B, 11 • Str Pandele Roşca - Scoala Gimnaziala Princepesa Margareta • Str Nicolae Galea - bl. 10 • Str Scarlat Otulescu - bl. 9"
     },
     {
       "sector": 4,
