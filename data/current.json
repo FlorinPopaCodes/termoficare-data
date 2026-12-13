@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-13T17:45:08",
+  "scraped_at": "2026-12-13T18:00:08",
   "status": "ok",
   "outages": [
     {
@@ -2352,6 +2352,18 @@
     },
     {
       "sector": 4,
+      "pt_name": "Curcani",
+      "blocks": 32,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.244,
+      "basis_n": 45,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Semenic - bl. 20 • Str Huedin - bl. 1, 2, 3, 6, 7, 11, III/21A • Str Izvorul Oltului - bl. 4, 21, 22, III/25 • Str Lamoteşti - bl. 4, 5, 10, 11A, 11B, 12, 13, 14, 15, 62, III/21B • Bld Constantin Brâncoveanu - bl. 8, 9, 18, 19 • Ale Crevedia - bl. 16, 17 • Str Cetatea Veche - bl. III/4, III/5A, III/5B"
+    },
+    {
+      "sector": 4,
       "pt_name": "Tudor Gociu",
       "blocks": 17,
       "service": "Deficienta ACC/INC",
@@ -2388,6 +2400,18 @@
     },
     {
       "sector": 4,
+      "pt_name": "1 Bis Zona I",
+      "blocks": 19,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.321,
+      "basis_n": 184,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Slt. p.m. Dragoş Mladinovici - bl. I15 • Ale Terasei - bl. R12A, R12B • Bld Alexandru Obregia - bl. I2A, I2B, I2C, I1, I4, M1, M2, M5, M6, M7, M8, R13A, R13B, R14, Scoala nr.194, Gradinita nr.29 • Str Emil Racoviţă - bl. R1, R18,U1"
+    },
+    {
+      "sector": 4,
       "pt_name": "2 Nitu Vasile",
       "blocks": 17,
       "service": "Deficienta ACC/INC",
@@ -2397,6 +2421,30 @@
       "basis_n": 174,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Sg. Niţu Vasile - bl. 10, 11V, 25, 26 • Str Rezonanţei - bl. 7, 8, 12V, 13V, 14V, N26 • Bld Constantin Brâncoveanu - bl. 27, 28 • Ale Cricovul Sărat - bl. 11, 12, 13, 14, N27"
+    },
+    {
+      "sector": 4,
+      "pt_name": "Urziceni",
+      "blocks": 37,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.181,
+      "basis_n": 105,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Slătioara - bl. 4, 12, 13, 15, 16, C1, C2, C3, C8, C10, C11 • Str Luica - bl. 1, 2, 3, 4, 5, 6, 7, 106 • Str Răzăchiei - bl. 11 • Str Reşiţa - bl. 8, 9, 10, 42, 42A, 43, 44, 45, 46, 47 • Str Urziceni - bl. 14, 17. 41, C9 • Ale Călineşti - bl. C4, C5, C6, C7, C12"
+    },
+    {
+      "sector": 4,
+      "pt_name": "4 Vifornita",
+      "blocks": 20,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.207,
+      "basis_n": 58,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Straja - bl. 69 • Str Straja - bl. 62, 62Bis, 63 • Str Argeşelu - bl. A4, A7 • Drm Găzarului - bl. A1, A2, A3, 133, 136, 138 • Ale Reşiţa A - bl. A6 • Str Reşiţa - bl. A5 • Str Izvorul Rece - bl. A8 • Ale Dolina - bl. 64, 68, 70, 134, 137"
     },
     {
       "sector": 4,
@@ -2421,6 +2469,18 @@
       "basis_n": 176,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Alunişului - bl. 1 • Şos Giurgiului - bl. 4, 9, 9T, G, N, O • Str Ghimpaţi - bl. 3, 2, 1T, 2T, 3T, 8T • Int Târgu Frumos - bl. 5, 6, 7, 4T"
+    },
+    {
+      "sector": 4,
+      "pt_name": "Huedin",
+      "blocks": 17,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.226,
+      "basis_n": 53,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Straja - bl. 52 • Str Moldoveni - bl. B15, B21 • Str Grădiştea - bl. 48, B5 • Str Reşiţa - bl. 49, 50, 51, Biserica Sf. Daniel • Str Huedin - bl. A26, 34, M1/2 • Ale Huedin - bl. 2, 3, 4, 5 • Str Uioara - bl. 33"
     },
     {
       "sector": 4,
@@ -2469,6 +2529,18 @@
       "basis_n": 99,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Râul Mara - bl. M4, M5, Vila Antonescu • Bld Constantin Brâncoveanu - bl. M6 • Str Cimpoierilor - Sc British College,Vila Raduica"
+    },
+    {
+      "sector": 4,
+      "pt_name": "Spinis",
+      "blocks": 26,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.262,
+      "basis_n": 122,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Spiniş - bl. 19, 24, 43, 45, 48, 104, 105 • Str Râul Şoimului - bl. 25, 26, 27, 28, 46, 47, 49 • Şos Giurgiului - bl. 4A, 4B • Str Grădiştea - bl. 101 • Drm Găzarului - bl. 18, 21, 22, 50 • Str Tătuleşti - bl. 44, 98, 100A, 100B, 103"
     },
     {
       "sector": 4,
@@ -2556,6 +2628,18 @@
     },
     {
       "sector": 4,
+      "pt_name": "6 Vifornita",
+      "blocks": 17,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.187,
+      "basis_n": 107,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Giurgiului - bl. 1, 2A, 2B, • Str Grădiştea - bl. 86, 87 • Str Tătuleşti - bl. 18, 20, 82, 83, 84, 85 • Ale Călineşti - bl. 11, 12, 13, 14, 15, 81"
+    },
+    {
+      "sector": 4,
       "pt_name": "Posta",
       "blocks": 9,
       "service": "Deficienta ACC/INC",
@@ -2628,6 +2712,18 @@
     },
     {
       "sector": 4,
+      "pt_name": "Luica",
+      "blocks": 29,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.275,
+      "basis_n": 40,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Luica - bl. M1, M2, M3, M4, M4Bis, M5, M6, IV/1A • Str Reşiţa - bl. M1, P4 • Str Uioara - bl. IV/1B, IV/1C, IV/1 sc.A; M2 • Str Ucea - bl. P3, P4, P7, P8, P9, P10, P11, P12, IV/2 • Str Coştila - bl. P1, P2, P5, P6, P9"
+    },
+    {
+      "sector": 4,
       "pt_name": "2 Zona II",
       "blocks": 19,
       "service": "Deficienta ACC/INC",
@@ -2664,6 +2760,30 @@
     },
     {
       "sector": 4,
+      "pt_name": "Dealul Cernei",
+      "blocks": 13,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.267,
+      "basis_n": 30,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Uioara - bl. 12Bis, 35, 36, 46 • Ale Cetatea Veche - bl. 2Bis, 3Bis, 5, 37, 38, 39, 40, 41, 47"
+    },
+    {
+      "sector": 4,
+      "pt_name": "3 Zona V",
+      "blocks": 16,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.22,
+      "basis_n": 41,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Reşiţa - bl. D17 • Str Huedin - bl. A13, D18, D19, D20 • Str Izvorul Mureşului - bl. 10, A4 • Str Izvorul Crişului - bl. A5, A6, A7, A8, A14, A15, A16, D16, D21"
+    },
+    {
+      "sector": 4,
       "pt_name": "5 Zona I",
       "blocks": 9,
       "service": "Deficienta ACC/INC",
@@ -2673,6 +2793,18 @@
       "basis_n": 46,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Străduinţei - bl. O4 • Str Aliorului - bl. E11, Gradinita 101 Dalmatieni • Bld Alexandru Obregia - bl. O3 • Ale Ciceu - bl. 5B, E12, E13, E14, R10"
+    },
+    {
+      "sector": 4,
+      "pt_name": "Uioara",
+      "blocks": 31,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.19,
+      "basis_n": 58,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Semenic - bl. 23, 24 • Str Luica - bl. 59, 60, 61, III/6, III/7 • Ale Gorneşti - bl. 55, 56 • Ale Uioara - bl. 4Bis, 42, 43, 44, 45, 48, 49, 50, 51, 52, 53, 54, 58 • Ale Izvorul Oltului - bl. 25, 26, 27, 28, 29, 33, 62Bis • Bld Constantin Brâncoveanu - bl. 30, 34-35"
     },
     {
       "sector": 4,
@@ -2688,6 +2820,18 @@
     },
     {
       "sector": 4,
+      "pt_name": "Almașul Mare",
+      "blocks": 19,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.212,
+      "basis_n": 66,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Moldoveni - bl. B19, B20 • Str Almaşu Mic - bl. B6, B7, B8, B10, B11, B12, B17, B18, Gradinita nr.62 • Str Almaşu Mare - bl. B2, B9, B16 • Str Grădiştea - bl. B1, B3, B4, B13, B14"
+    },
+    {
+      "sector": 4,
       "pt_name": "6 Brancoveanu",
       "blocks": 14,
       "service": "Deficienta ACC/INC",
@@ -2700,6 +2844,18 @@
     },
     {
       "sector": 4,
+      "pt_name": "2 Vifornita",
+      "blocks": 26,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.23,
+      "basis_n": 87,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Straja - bl. 30, 31, 32, 40, 65, 66 • Str Spiniş - bl. 52, 53, 54 • Str Moldoveni - bl. 55, 59, 60, 61 • Str Almaşu Mare - bl. 51, 56, 57, 58 • Str Argeşelu - bl. 33, 34, 35, 37, 39, 67 • Drm Găzarului - bl. 29 • Str Reşiţa - bl. 36, 38"
+    },
+    {
+      "sector": 4,
       "pt_name": "8 Brancoveanu",
       "blocks": 12,
       "service": "Deficienta ACC/INC",
@@ -2709,6 +2865,18 @@
       "basis_n": 82,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Secuilor - bl. B27, B29, B31 • Str Păduroiu - bl. B30 • Str Huşi - bl. B32, B36, B37,B35 • Str Băltiţa - bl. B26, B28, B33, B34, B35"
+    },
+    {
+      "sector": 4,
+      "pt_name": "1 Zona IV",
+      "blocks": 14,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.293,
+      "basis_n": 82,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Grădiştea - bl. A9, A10 • Ale Reşiţa D - A1, A3, A4, A5, A7, A8 • Str Reşiţa - bl. A2, A6 • Str Uioara - bl. A11, A12, A13, A14"
     },
     {
       "sector": 4,
@@ -2733,6 +2901,18 @@
       "basis_n": 45,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Reşiţa - bl. A18, A19 • Str Izvorul Rece - bl. A10 • Str Izvorul Mureşului - bl. A9 ,D5, D6, D7, D23 • Str Izvorul Crişului - bl. D3, D4 • Str Trotuşului - bl. A17, D8"
+    },
+    {
+      "sector": 4,
+      "pt_name": "1 Zona I",
+      "blocks": 17,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru furnizare apa calda si incalzire din cauza CTE Progresul",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.293,
+      "basis_n": 123,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Străduinţei - bl. A3, A4, A5, D2, D3, PE1, R5 • Ale Terasei - bl. A1, A2, D1, E1, E2, E3, PE2, PE3, R2 • Str Emil Racoviţă - bl. I9, R19, U1"
     },
     {
       "sector": 5,
