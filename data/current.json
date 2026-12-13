@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-13T18:30:08",
+  "scraped_at": "2026-12-13T19:00:07",
   "status": "ok",
   "outages": [
     {
@@ -2904,6 +2904,30 @@
     },
     {
       "sector": 5,
+      "pt_name": "4 Sălaj",
+      "blocks": 9,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru furnizare apa calda de comsum si încalzire din cauza CTE Progresu",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.419,
+      "basis_n": 31,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Sălaj - bl. 58A, 126A, 128B • Ale Tulcea - bl. 126B, 128 • Cal Ferentari - bl. 125, 123, 124, 124A, 126"
+    },
+    {
+      "sector": 5,
+      "pt_name": "3 Sălaj",
+      "blocks": 7,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru furnizare apa calda de comsum si încalzire din cauza CTE Progresu",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.326,
+      "basis_n": 43,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Petre Păun - bl. 69D, 69C • Şos Sălaj - bl. 68, 69A 69B • Str Sg. Turturică - bl. 70A, 70B"
+    },
+    {
+      "sector": 5,
       "pt_name": "Giurgiu Farado",
       "blocks": 15,
       "service": "Deficienta ACC/INC",
@@ -2913,6 +2937,30 @@
       "basis_n": 68,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Podul Giurgiului - 2, 3, 4, 5, 6, 7, 8, 9, 11, 12,13 • Str Vigoniei - 1, 8, 15 • Şos Giurgiului - 16"
+    },
+    {
+      "sector": 5,
+      "pt_name": "1 Salaj",
+      "blocks": 25,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru furnizare apa calda de comsum si încalzire din cauza CTE Progresu",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.438,
+      "basis_n": 32,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Pricopan - 51 • Şos Sălaj - 50A,122B, • Str Dunavăţ - 57,58,59,60,61A,65,60A,61 • Str Teliţa - 52A,56,66A,120,121,116,122A,119C • Cal Ferentari - 117,119A,70A+B,119B,119D,117A"
+    },
+    {
+      "sector": 5,
+      "pt_name": "Doina",
+      "blocks": 9,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru furnizare apa calda de comsum si încalzire din cauza CTE Progresu",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.528,
+      "basis_n": 36,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Doina - bl. 12, 17, 18 • Str Spătaru Preda - bl. 11, 19 • Str Sg. Constantin Muşat - bl. 16 • Str Sg. maj. Florea Blejan - bl. 13, 14, 15"
     },
     {
       "sector": 5,
@@ -2940,6 +2988,18 @@
     },
     {
       "sector": 5,
+      "pt_name": "6 Sălaj",
+      "blocks": 8,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru furnizare apa calda de comsum si încalzire din cauza CTE Progresu",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.5,
+      "basis_n": 46,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Spătarul Preda - bl. 97A, 129,129A • Cal Ferentari - bl. 126B, 96, 97, 129B • Str Năsăud - bl. 95"
+    },
+    {
+      "sector": 5,
       "pt_name": "6 Farado",
       "blocks": 6,
       "service": "Deficienta ACC/INC",
@@ -2961,18 +3021,6 @@
       "basis_n": 72,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Progresului - bl. 5A"
-    },
-    {
-      "sector": 5,
-      "pt_name": "5 Chirigiu",
-      "blocks": 7,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru furnizare încalzire din cauza CTE Progresu",
-      "estimated_restore": "2026-12-13T23:30",
-      "on_time_probability": 0.352,
-      "basis_n": 54,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Cal Rahovei - bl. 12, 13 • Str Năsăud - bl. 20, 21, 23, 24, 25"
     },
     {
       "sector": 5,
