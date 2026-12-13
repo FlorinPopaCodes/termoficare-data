@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-13T21:00:09",
+  "scraped_at": "2026-12-13T22:45:09",
   "status": "ok",
   "outages": [
     {
@@ -3480,6 +3480,18 @@
       "basis_n": 56,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Pecineaga - bl. 46, 47A • Str Cartojani - bl. 53A, 55A • Ale Sălaj - bl. 47, 48, 49, 50, 55, 53 • Str Dunavăţ - bl. 49C, 49D, 49E, 51A"
+    },
+    {
+      "sector": 5,
+      "pt_name": "2 Alexandria",
+      "blocks": 27,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru furnizare apa calda de comsum si încalzire din cauza CTE Progresu",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.277,
+      "basis_n": 47,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Lereşti - bl D1, D2, D3, A2, 37, 38, Sc.126, Cresa Sf. Stelian • Str Antiaeriană - bl A1, A1Prim • Şos Alexandria - bl L21, L22, L23, L24, L25, L26, L27, L28, L29, M1, M2, M3, M4, M5, OD1, PC9, PC10, PC11, PC12"
     },
     {
       "sector": 5,
