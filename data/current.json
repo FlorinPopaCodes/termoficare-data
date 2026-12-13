@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-13T17:15:12",
+  "scraped_at": "2026-12-13T17:45:08",
   "status": "ok",
   "outages": [
     {
@@ -2757,6 +2757,18 @@
       "basis_n": 56,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Podul Giurgiului - 9,14 • Str Vigoniei - 10, 10Turn, 14Turn"
+    },
+    {
+      "sector": 5,
+      "pt_name": "1 Giurgiu",
+      "blocks": 9,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru furnizare apa calda de comsum si încalzire din cauza CTE Progresu",
+      "estimated_restore": "2026-12-13T23:30",
+      "on_time_probability": 0.207,
+      "basis_n": 58,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Verigei - bl. 1, 2, Z 3, Z5 • Şos Giurgiului - bl. A, H1, H2 • Str Ştefan Vodă - imobil Decu Aurel • Str Măgurei - bl. D1"
     },
     {
       "sector": 5,
