@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-14T15:45:08",
+  "scraped_at": "2026-12-14T16:15:07",
   "status": "ok",
   "outages": [
     {
@@ -2928,18 +2928,6 @@
       "basis_n": 193,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Simion - Imobil nr. 42 • Str G-ral Candiano Popescu - bl. 2 • Cal Şerban Vodă - bl. 1, 2, 2B"
-    },
-    {
-      "sector": 5,
-      "pt_name": "Doina - Partial",
-      "blocks": 5,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-14T17:00",
-      "on_time_probability": 0.503,
-      "basis_n": 6678,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Spătaru Preda - bl. 19 • Str Sg. Constantin Muşat - bl. 16 • Str Sg. maj. Florea Blejan - bl. 13, 14, 15"
     },
     {
       "sector": 5,
