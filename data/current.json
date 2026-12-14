@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-14T13:30:09",
+  "scraped_at": "2026-12-14T13:45:08",
   "status": "ok",
   "outages": [
     {
@@ -1119,30 +1119,6 @@
       "basis_n": 62,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Câmpia Libertăţii - bl. G14 • Str Baba Novac - bl. 1, 2, 3, G15, G16, G17"
-    },
-    {
-      "sector": 3,
-      "pt_name": "4 Dudești",
-      "blocks": 2,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-14T15:30",
-      "on_time_probability": 0.486,
-      "basis_n": 70,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Brăiliţa - bl. D9B, D9A"
-    },
-    {
-      "sector": 3,
-      "pt_name": "J2 Unirii",
-      "blocks": 7,
-      "service": "Oprire ACC",
-      "cause": "Avarie APA NOVA",
-      "estimated_restore": "2026-12-14T13:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Bld Unirii - bl. J1, J3B, J4, J2, J3A • Pţa Alba Iulia - bl. I6, I7"
     },
     {
       "sector": 3,
