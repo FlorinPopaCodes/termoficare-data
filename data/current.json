@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-14T08:15:07",
+  "scraped_at": "2026-12-14T08:45:08",
   "status": "ok",
   "outages": [
     {
@@ -3303,6 +3303,18 @@
     },
     {
       "sector": 5,
+      "pt_name": "4 Drumul Sarii",
+      "blocks": 15,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie în punctul termic pe circuitul primar",
+      "estimated_restore": "2026-12-14T15:30",
+      "on_time_probability": 0.366,
+      "basis_n": 781,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Lacul Plopului - bl. V7, P73 • Cal 13 Septembrie - bl. V1, V3, V4, V5, V6 • Str Şerbota - bl. P74, V8, V9, V19, V20, V21 • Str Sg. maj. Ion Nedeleanu - bl. V22, V23"
+    },
+    {
+      "sector": 5,
       "pt_name": "6 Chirigiu",
       "blocks": 1,
       "service": "Deficienta INC",
@@ -3792,6 +3804,18 @@
       "basis_n": 1722,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Pecineaga - bl 23A, 23B, 25, 26, 28A, 28C, 29C • Str Cap. Ilina - bl 11B, 13A • Str Vicina - bl 29, 29A, 29B, 32, 33, 37, 38 • Str Oltina - bl 23, 27, 28, 28B • Str Slt. Popa - bl 13B, 13C, 15, 15A, 15B • Str Sg. Scarlat - bl 12 • Cal Rahovei - bl 11, 11A, 11C, 13, 28, 26, 30, 30A, imobil Ioniţă"
+    },
+    {
+      "sector": 6,
+      "pt_name": "MILITARI - 5 Placare",
+      "blocks": 9,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - (str Lujerului.)",
+      "estimated_restore": "2026-12-14T21:30",
+      "on_time_probability": 0.366,
+      "basis_n": 41,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Lujerului - bl. 22C, 100 • Bld Iuliu Maniu - bl. 17, 17A, 18P, 22A • Int Vagonetului - bl. 101 • Str Cupolei - bl. 105, 106"
     },
     {
       "sector": 6,
