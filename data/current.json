@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-14T09:15:08",
+  "scraped_at": "2026-12-14T09:45:07",
   "status": "ok",
   "outages": [
     {
@@ -1023,6 +1023,66 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Popa Lazăr - bl. Aversa • Şos Pantelimon - bl. P2, 5D, 5C, 5A, 5B, • Bld Ferdinand I - bl. E1- E4, G1- G3, imob.Nr.125"
+    },
+    {
+      "sector": 3,
+      "pt_name": "J2 Unirii",
+      "blocks": 7,
+      "service": "Oprire ACC",
+      "cause": "Avarie APA NOVA",
+      "estimated_restore": "2026-12-14T13:30",
+      "on_time_probability": 0.397,
+      "basis_n": 58,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Unirii - bl. J1, J3B, J4, J2, J3A • Pţa Alba Iulia - bl. I6, I7"
+    },
+    {
+      "sector": 3,
+      "pt_name": "2 Mărășești",
+      "blocks": 16,
+      "service": "Oprire ACC/INC",
+      "cause": "Depistare si remediere avarie retea primara",
+      "estimated_restore": "2026-12-15T23:30",
+      "on_time_probability": 0.484,
+      "basis_n": 64,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Vlad Dracul - bl. B1, B2 • Str Nerva Traian - bl. M70, M71, M66, M69, M68, M65 • Str Emil Gârleanu - bl. A8, A9 • Str Logofătul Tăutu - bl. C3, C4, C5 • Str Lt. col. Dumitru Papazoglu - bl. B5 • Str Alexandru Moruzzi Voievod - bl. B1, A10"
+    },
+    {
+      "sector": 3,
+      "pt_name": "M107",
+      "blocks": 25,
+      "service": "Oprire ACC/INC",
+      "cause": "Depistare si remediere avarie retea primara",
+      "estimated_restore": "2026-12-15T23:30",
+      "on_time_probability": 0.462,
+      "basis_n": 65,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Nerva Traian - bl. K6 • Bld Octavian Goga - bl. M103, M106 • Str Emil Botta - bl. M109, M105, M104, M107, M108 • Bld Unirii - bl. K3, K4, K2, K5 • Str Lucian Blaga - bl. K1"
+    },
+    {
+      "sector": 3,
+      "pt_name": "3 Mărăşeşti",
+      "blocks": 10,
+      "service": "Oprire ACC/INC",
+      "cause": "Depistare si remediere avarie retea primara",
+      "estimated_restore": "2026-12-15T23:30",
+      "on_time_probability": 0.457,
+      "basis_n": 94,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Ştefan Octavian Iosif - bl. M51, M54 • Str Panait Cerna - bl. M53, M52 • Str Nerva Traian - bl. M37, M36, M39, M55, M38 • Bld Octavian Goga - bl. M42, M61 • Str Alexandru Vlahuţă - bl. M49, M50"
+    },
+    {
+      "sector": 3,
+      "pt_name": "1 Mărăşeşti",
+      "blocks": 20,
+      "service": "Oprire ACC/INC",
+      "cause": "Depistare si remediere avarie retea primara",
+      "estimated_restore": "2026-12-15T23:30",
+      "on_time_probability": 0.488,
+      "basis_n": 80,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Nerva Traian - bl M64 • Bld Octavian Goga - bl. V53C, M62, M63 • Str Emil Gârleanu - bl. V52C, V53D, A1, F • Str Foişorului - bl. F1C, F2C, F3C, D, E • Str Anastasie Panu - bl. A1, A2, A3"
     },
     {
       "sector": 3,
@@ -3840,6 +3900,30 @@
       "basis_n": 1722,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Pecineaga - bl 23A, 23B, 25, 26, 28A, 28C, 29C • Str Cap. Ilina - bl 11B, 13A • Str Vicina - bl 29, 29A, 29B, 32, 33, 37, 38 • Str Oltina - bl 23, 27, 28, 28B • Str Slt. Popa - bl 13B, 13C, 15, 15A, 15B • Str Sg. Scarlat - bl 12 • Cal Rahovei - bl 11, 11A, 11C, 13, 28, 26, 30, 30A, imobil Ioniţă"
+    },
+    {
+      "sector": 6,
+      "pt_name": "2/7'",
+      "blocks": 27,
+      "service": "Oprire ACC/INC",
+      "cause": "Lucrari pe circuitul primar,locatie incinta PT",
+      "estimated_restore": "2026-12-14T14:00",
+      "on_time_probability": 0.366,
+      "basis_n": 2373,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Braşov - bl. D6, A11 • Str Valea Călugărească - bl.D5, Z3, Z2, Z1, D4, A6, Z4 • Ale Valea Călugărească - A10A, A10, • Prl Ghencea - bl.R3, R4 • Str Chilia Veche - bl. TD16, TD17, A8, A7, A9 • Str Valea lui Mihai - bl.6 • Str Valea Roşie - bl.Z9, Z8, Z7, Z6, Z5 • Ale Valea Roşie - bl. A5, MIIB8/5, MIIB8/4"
+    },
+    {
+      "sector": 6,
+      "pt_name": "1/1",
+      "blocks": 19,
+      "service": "Oprire ACC/INC",
+      "cause": "Lucrari pe circuitul primar , locatie incinta PT",
+      "estimated_restore": "2026-12-14T14:00",
+      "on_time_probability": 0.364,
+      "basis_n": 22,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Mihaela Ruxandra Marcu - bl. C7,107,108 • Str Drumul Taberei - bl. C2,T8 • Ale Poiana Sibiului - bl. MC1, MC2, C4, E25, C5 • Bld Timişoara - bl. 106A, 106B, C6 • Str Sibiu - bl. E1, E2, E3, T9"
     },
     {
       "sector": 6,
