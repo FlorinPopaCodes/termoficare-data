@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-14T19:15:08",
+  "scraped_at": "2026-12-14T19:30:07",
   "status": "ok",
   "outages": [
     {
@@ -1014,18 +1014,6 @@
       "basis_n": 56,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Baba Novac - bl. R1, T1, T2, U1"
-    },
-    {
-      "sector": 3,
-      "pt_name": "3Catelu",
-      "blocks": 7,
-      "service": "Oprire ACC/INC",
-      "cause": "Izolare racord primar pentru depistare si remediere avarie.",
-      "estimated_restore": "2026-12-14T23:00",
-      "on_time_probability": 0.677,
-      "basis_n": 62,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Câmpia Libertăţii - bl. G14 • Str Baba Novac - bl. 1, 2, 3, G15, G16, G17"
     },
     {
       "sector": 3,
@@ -2865,7 +2853,7 @@
       "pt_name": "4 Drumul Sarii",
       "blocks": 15,
       "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru furnizare încalzire din cauza CTE Progresu",
+      "cause": "Lipsa parametri pentru furnizare încalzire",
       "estimated_restore": "2026-12-14T23:00",
       "on_time_probability": 0.329,
       "basis_n": 897,
@@ -2877,7 +2865,7 @@
       "pt_name": "1 Drumul Sarii",
       "blocks": 14,
       "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru furnizare încalzire din cauza CTE Progresu",
+      "cause": "Lipsa parametri pentru furnizare încalzire",
       "estimated_restore": "2026-12-14T23:00",
       "on_time_probability": 0.329,
       "basis_n": 897,
@@ -3039,30 +3027,6 @@
       "basis_n": 101,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Dreptăţii - bl. O4, O10 • Str Roşia Montană - bl. O5, O7, 29, 30, 32 • Str Dezrobirii - bl. O8, O8A, O9, 27, 33 • Str Cetatea de Baltă - bl. O6, O7A, 28, 31"
-    },
-    {
-      "sector": 6,
-      "pt_name": "4/7 - Partial",
-      "blocks": 6,
-      "service": "Oprire INC",
-      "cause": "Lucrari pe circuitul de incalzire bl. D5",
-      "estimated_restore": "2026-12-14T19:30",
-      "on_time_probability": 0.366,
-      "basis_n": 2373,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Paşcani - bl. D5 • Str Drumul Taberei - bl. A6 • Str Cetatea Histria - bl.MIIB8/13 • Str Delineşti - TD45, MIIB8/11, MIIB8/12"
-    },
-    {
-      "sector": 6,
-      "pt_name": "MILITARI - 5 Placare",
-      "blocks": 9,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - (str Lujerului.)",
-      "estimated_restore": "2026-12-14T21:30",
-      "on_time_probability": 0.366,
-      "basis_n": 41,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Lujerului - bl. 22C, 100 • Bld Iuliu Maniu - bl. 17, 17A, 18P, 22A • Int Vagonetului - bl. 101 • Str Cupolei - bl. 105, 106"
     },
     {
       "sector": 6,
