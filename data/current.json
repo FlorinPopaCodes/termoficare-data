@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-14T13:15:07",
+  "scraped_at": "2026-12-14T13:30:09",
   "status": "ok",
   "outages": [
     {
@@ -58,7 +58,7 @@
       "blocks": 12,
       "service": "Oprire INC",
       "cause": "Mentenanță instalație interioară în punctul termic pentru circuit incalzire",
-      "estimated_restore": "2026-12-14T14:00",
+      "estimated_restore": "2026-12-14T15:00",
       "on_time_probability": 0.382,
       "basis_n": 2419,
       "basis_bucket": "sector_cause_slip",
@@ -1139,9 +1139,9 @@
       "service": "Oprire ACC",
       "cause": "Avarie APA NOVA",
       "estimated_restore": "2026-12-14T13:30",
-      "on_time_probability": 0.397,
-      "basis_n": 58,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Bld Unirii - bl. J1, J3B, J4, J2, J3A • Pţa Alba Iulia - bl. I6, I7"
     },
     {
