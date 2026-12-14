@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-14T13:45:08",
+  "scraped_at": "2026-12-14T14:15:05",
   "status": "ok",
   "outages": [
     {
@@ -3188,9 +3188,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Lucrari pe circuitul primar ,locatie incinta MT",
       "estimated_restore": "2026-12-14T14:00",
-      "on_time_probability": 0.366,
-      "basis_n": 2373,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Ale Sănduleşti - bl C1"
     },
     {
@@ -3224,9 +3224,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Lucrari pe circuitul primar,locatie incinta PT",
       "estimated_restore": "2026-12-14T14:00",
-      "on_time_probability": 0.366,
-      "basis_n": 2373,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Braşov - bl. D6, A11 • Str Valea Călugărească - bl.D5, Z3, Z2, Z1, D4, A6, Z4 • Ale Valea Călugărească - A10A, A10, • Prl Ghencea - bl.R3, R4 • Str Chilia Veche - bl. TD16, TD17, A8, A7, A9 • Str Valea lui Mihai - bl.6 • Str Valea Roşie - bl.Z9, Z8, Z7, Z6, Z5 • Ale Valea Roşie - bl. A5, MIIB8/5, MIIB8/4"
     },
     {
@@ -3235,7 +3235,7 @@
       "blocks": 19,
       "service": "Oprire ACC/INC",
       "cause": "Lucrari pe circuitul primar , locatie incinta PT",
-      "estimated_restore": "2026-12-14T14:00",
+      "estimated_restore": "2026-12-14T15:30",
       "on_time_probability": 0.364,
       "basis_n": 22,
       "basis_bucket": "pt_cause_slip",
