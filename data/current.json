@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-14T15:15:08",
+  "scraped_at": "2026-12-14T15:45:08",
   "status": "ok",
   "outages": [
     {
@@ -2931,18 +2931,6 @@
     },
     {
       "sector": 5,
-      "pt_name": "Ct Salaj - Partial",
-      "blocks": 5,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie în centrala termică pe circuitul de încălzire",
-      "estimated_restore": "2026-12-14T15:30",
-      "on_time_probability": 0.457,
-      "basis_n": 35,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Chimirului - bl. S4 • Şos Sălaj - Nr. 253 bl. S2, Nr. 251 bl. S3,, Nr. 255 bl. 1S, • Str Humuleşti - Bl. S5"
-    },
-    {
-      "sector": 5,
       "pt_name": "Doina - Partial",
       "blocks": 5,
       "service": "Oprire ACC",
@@ -3128,9 +3116,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Lucrari pe circuitul primar , locatie incinta PT",
       "estimated_restore": "2026-12-14T15:30",
-      "on_time_probability": 0.364,
-      "basis_n": 22,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Mihaela Ruxandra Marcu - bl. C7,107,108 • Str Drumul Taberei - bl. C2,T8 • Ale Poiana Sibiului - bl. MC1, MC2, C4, E25, C5 • Bld Timişoara - bl. 106A, 106B, C6 • Str Sibiu - bl. E1, E2, E3, T9"
     },
     {
