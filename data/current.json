@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-14T20:30:07",
+  "scraped_at": "2026-12-14T22:00:06",
   "status": "ok",
   "outages": [
     {
@@ -3000,18 +3000,6 @@
       "basis_n": 38,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Spl Independenţei - Instituție"
-    },
-    {
-      "sector": 6,
-      "pt_name": "4 Roșia Montană",
-      "blocks": 15,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie racord primar - (str.Rosia Montana.)",
-      "estimated_restore": "2026-12-15T23:30",
-      "on_time_probability": 0.495,
-      "basis_n": 101,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Dreptăţii - bl. O4, O10 • Str Roşia Montană - bl. O5, O7, 29, 30, 32 • Str Dezrobirii - bl. O8, O8A, O9, 27, 33 • Str Cetatea de Baltă - bl. O6, O7A, 28, 31"
     },
     {
       "sector": 6,
