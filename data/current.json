@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-14T17:45:08",
+  "scraped_at": "2026-12-14T18:00:07",
   "status": "ok",
   "outages": [
     {
@@ -1002,42 +1002,6 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Popa Lazăr - bl. Aversa • Şos Pantelimon - bl. P2, 5D, 5C, 5A, 5B, • Bld Ferdinand I - bl. E1- E4, G1- G3, imob.Nr.125"
-    },
-    {
-      "sector": 3,
-      "pt_name": "8C3/2",
-      "blocks": 10,
-      "service": "Oprire ACC",
-      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic - ale.Barajul Bistritei nr.14",
-      "estimated_restore": "2026-12-14T18:00",
-      "on_time_probability": 0.451,
-      "basis_n": 51,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Vasile Goldiş - bl.1 • Ale Barajul Rovinari - bl.Y12, Y13 • Ale Barajul Bistriţei - bl.4, Y4, Y5 • Bld 1 Decembrie 1918 - bl.2, 3, 5, Y11"
-    },
-    {
-      "sector": 3,
-      "pt_name": "SC.1Cornisa - Module Termice",
-      "blocks": 8,
-      "service": "Oprire ACC/INC",
-      "cause": "Izolare racord comun pentru depistare si remediere avarii.",
-      "estimated_restore": "2026-12-14T22:00",
-      "on_time_probability": 0.474,
-      "basis_n": 10470,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Barajul Iezeru - Module bl.M1A+B • Ale Barajul Bicaz - Module bl. M2A+B, M3A, M3B, M25A+B, M26 • Bld 1 Decembrie 1918 - Module bl.M27, M28"
-    },
-    {
-      "sector": 3,
-      "pt_name": "1CORNISA",
-      "blocks": 8,
-      "service": "Oprire ACC/INC",
-      "cause": "Izolare racord comun pentru depistare si remediere avarii.",
-      "estimated_restore": "2026-12-14T22:00",
-      "on_time_probability": 0.464,
-      "basis_n": 56,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Barajul Uzului - bl. L23A, L23B • Ale Barajul Bicaz - bl. G1, M31, M32A, M32B, M33, M33A"
     },
     {
       "sector": 3,
@@ -2891,9 +2855,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru furnizare încalzire din cauza CTE Progresu",
       "estimated_restore": "2026-12-14T18:00",
-      "on_time_probability": 0.329,
-      "basis_n": 897,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Lacul Plopului - bl. V7, P73 • Cal 13 Septembrie - bl. V1, V3, V4, V5, V6 • Str Şerbota - bl. P74, V8, V9, V19, V20, V21 • Str Sg. maj. Ion Nedeleanu - bl. V22, V23"
     },
     {
@@ -2903,9 +2867,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru furnizare încalzire din cauza CTE Progresu",
       "estimated_restore": "2026-12-14T18:00",
-      "on_time_probability": 0.329,
-      "basis_n": 897,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Ale Botorani - bl. V44, V50, V57, V49, V51 • Cal 13 Septembrie - bl. V53, V54, V47, V46, V45 • Drm Sării - bl. V58, V60, V55 • Str Năbucului - bl. V59"
     },
     {
