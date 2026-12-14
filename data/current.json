@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-14T14:15:05",
+  "scraped_at": "2026-12-14T14:30:07",
   "status": "ok",
   "outages": [
     {
@@ -2988,18 +2988,6 @@
       "basis_n": 6678,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Spătaru Preda - bl. 19 • Str Sg. Constantin Muşat - bl. 16 • Str Sg. maj. Florea Blejan - bl. 13, 14, 15"
-    },
-    {
-      "sector": 5,
-      "pt_name": "4 Drumul Sarii",
-      "blocks": 15,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie în punctul termic pe circuitul primar",
-      "estimated_restore": "2026-12-14T15:30",
-      "on_time_probability": 0.366,
-      "basis_n": 781,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Lacul Plopului - bl. V7, P73 • Cal 13 Septembrie - bl. V1, V3, V4, V5, V6 • Str Şerbota - bl. P74, V8, V9, V19, V20, V21 • Str Sg. maj. Ion Nedeleanu - bl. V22, V23"
     },
     {
       "sector": 5,
