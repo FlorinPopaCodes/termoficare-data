@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-14T14:45:11",
+  "scraped_at": "2026-12-14T15:15:08",
   "status": "ok",
   "outages": [
     {
@@ -51,18 +51,6 @@
       "basis_n": 2419,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Petru Poni - bl.1 • Cal Griviţei - bl.142 • Bld Gheorghe Duca - bl.3-11 • Str Pandele Ţăruşanu - imobile.18, 6, 14, 6Bis,12"
-    },
-    {
-      "sector": 1,
-      "pt_name": "3 Titulescu",
-      "blocks": 12,
-      "service": "Oprire INC",
-      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit incalzire",
-      "estimated_restore": "2026-12-14T15:00",
-      "on_time_probability": 0.382,
-      "basis_n": 2419,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Miron Costin - bl. 5A+5B • Şos Nicolae Titulescu - bl. 7, 10A, 9A+B, 8, 10, 6, 4, 2, 3 • Bld Alexandru Ioan Cuza - imob.Nr.80 • Str G-ral Alexandru Cernat - imob.Nr.24"
     },
     {
       "sector": 2,
@@ -2959,35 +2947,11 @@
       "blocks": 5,
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-14T15:00",
+      "estimated_restore": "2026-12-14T17:00",
       "on_time_probability": 0.503,
       "basis_n": 6678,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Spătaru Preda - bl. 19 • Str Sg. Constantin Muşat - bl. 16 • Str Sg. maj. Florea Blejan - bl. 13, 14, 15"
-    },
-    {
-      "sector": 5,
-      "pt_name": "3 Sălaj",
-      "blocks": 7,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru furnizare încalzire din cauza CTE Progresu",
-      "estimated_restore": "2026-12-14T18:00",
-      "on_time_probability": 0.125,
-      "basis_n": 32,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Petre Păun - bl. 69D, 69C • Şos Sălaj - bl. 68, 69A 69B • Str Sg. Turturică - bl. 70A, 70B"
-    },
-    {
-      "sector": 5,
-      "pt_name": "1 Salaj",
-      "blocks": 25,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru furnizare încalzire din cauza CTE Progresu",
-      "estimated_restore": "2026-12-14T18:00",
-      "on_time_probability": 0.333,
-      "basis_n": 24,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Pricopan - 51 • Şos Sălaj - 50A,122B, • Str Dunavăţ - 57,58,59,60,61A,65,60A,61 • Str Teliţa - 52A,56,66A,120,121,116,122A,119C • Cal Ferentari - 117,119A,70A+B,119B,119D,117A"
     },
     {
       "sector": 5,
@@ -3132,18 +3096,6 @@
       "basis_n": 38,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Spl Independenţei - Instituție"
-    },
-    {
-      "sector": 6,
-      "pt_name": "SC 3/3 -MODULE TERMICE - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Lucrari pe circuitul primar ,locatie incinta MT",
-      "estimated_restore": "2026-12-14T14:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Ale Sănduleşti - bl C1"
     },
     {
       "sector": 6,
