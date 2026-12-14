@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-14T19:45:08",
+  "scraped_at": "2026-12-14T20:30:07",
   "status": "ok",
   "outages": [
     {
@@ -3003,18 +3003,6 @@
     },
     {
       "sector": 6,
-      "pt_name": "1/8",
-      "blocks": 19,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie racord primar - Izolare tronson DN 250- Lucreaza SRP VEST",
-      "estimated_restore": "2026-12-15T23:00",
-      "on_time_probability": 0.5,
-      "basis_n": 50,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Obcina Mare - Institutie • Str Ţincani - bl. F6, F13, F12, F7, Z44, OS3, Z19, Z18 • Str Drumul Taberei - bl. 801, 802, 803, OS4, Z43, F5 • Ale Valea Prahovei - bl.825, 825BIS"
-    },
-    {
-      "sector": 6,
       "pt_name": "4 Roșia Montană",
       "blocks": 15,
       "service": "Oprire ACC/INC",
@@ -3031,7 +3019,7 @@
       "blocks": 1,
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie retea primara",
-      "estimated_restore": "2026-12-14T23:30",
+      "estimated_restore": "2026-12-15T23:30",
       "on_time_probability": 0.28,
       "basis_n": 1514,
       "basis_bucket": "sector_cause_slip",
@@ -3043,7 +3031,7 @@
       "blocks": 1,
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie retea primara",
-      "estimated_restore": "2026-12-14T23:30",
+      "estimated_restore": "2026-12-15T23:30",
       "on_time_probability": 0.28,
       "basis_n": 1514,
       "basis_bucket": "sector_cause_slip",
