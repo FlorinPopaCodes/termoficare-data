@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-14T10:30:12",
+  "scraped_at": "2026-12-14T10:45:08",
   "status": "ok",
   "outages": [
     {
@@ -3504,6 +3504,18 @@
       "basis_n": 23,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Cap. Ivan Anghelache - bl. M21, M25, M26, M27 • Str Sold. Ene Modoran - bl. M91, M92, M94 • Str Dumbrava Nouă - bl. M17, M28, M80, M81, M82 • Str Cap. Petre Mişcă - bl. M18, M19, M20, M22 • Str Mărgeanului - bl. M23, M23A, M24"
+    },
+    {
+      "sector": 6,
+      "pt_name": "ISCH",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Lucreaza firma Sicor -POIM LOT2 OBIECTIV 7",
+      "estimated_restore": "2026-12-14T23:30",
+      "on_time_probability": 0.332,
+      "basis_n": 1800,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Spl Independenţei - bl. ISCH"
     },
     {
       "sector": 6,
