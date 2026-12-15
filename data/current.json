@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-15T12:00:08",
+  "scraped_at": "2026-12-15T12:15:07",
   "status": "ok",
   "outages": [
     {
@@ -3087,6 +3087,18 @@
     },
     {
       "sector": 5,
+      "pt_name": "Tribunal",
+      "blocks": 7,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie retea primara.",
+      "estimated_restore": "2026-12-16T23:00",
+      "on_time_probability": 0.49,
+      "basis_n": 96,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
+    },
+    {
+      "sector": 5,
       "pt_name": "5 Lira - Partial",
       "blocks": 4,
       "service": "Oprire ACC",
@@ -3132,18 +3144,6 @@
       "basis_n": 1598,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Botorani - bl. V44, V50, V57, V49, V51 • Cal 13 Septembrie - bl. V53, V54, V47, V46, V45 • Drm Sării - bl. V58, V60, V55 • Str Năbucului - bl. V59"
-    },
-    {
-      "sector": 6,
-      "pt_name": "6/8 - Partial",
-      "blocks": 6,
-      "service": "Oprire ACC",
-      "cause": "Avarie CD Bl.F8",
-      "estimated_restore": "2026-12-15T13:00",
-      "on_time_probability": 0.19,
-      "basis_n": 21,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld 1 Mai - bl.12 • Ale Compozitorilor - bl. 1, 2, 3, 4, F8"
     },
     {
       "sector": 6,
