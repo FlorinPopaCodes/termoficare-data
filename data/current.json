@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-15T13:45:08",
+  "scraped_at": "2026-12-15T14:15:08",
   "status": "ok",
   "outages": [
     {
@@ -2703,18 +2703,6 @@
       "basis_n": 100,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Bld Dimitrie Cantemir - bl. P1, P2, P3 • Str Bibescu Vodă - bl. P4, P5, P5A"
-    },
-    {
-      "sector": 4,
-      "pt_name": "3 Nitu Vasile",
-      "blocks": 23,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar - Bd. Constantin Brancoveanu",
-      "estimated_restore": "2026-12-15T20:00",
-      "on_time_probability": 0.429,
-      "basis_n": 63,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Secuilor - bl. 21, 22 • Ale Donea Diana Alexandra - bl.19, 32, V18, 19B • Str Rezonanţei - bl. 15+16 • Bld Constantin Brâncoveanu - bl. 29, 30 • Ale Cricovul Dulce - bl. 15, 16, 17, 18, 17-18, N16, N17, N18, N19, N21, Policlinica • Ale Adrian Dan Urucu - bl. 20, 31, N17, Gradinița nr.227"
     },
     {
       "sector": 4,
