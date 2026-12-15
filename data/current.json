@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-15T21:00:09",
+  "scraped_at": "2026-12-15T21:15:08",
   "status": "ok",
   "outages": [
     {
@@ -3108,18 +3108,6 @@
       "basis_n": 11093,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Roşia Montană - bl. M20, sc 2"
-    },
-    {
-      "sector": 6,
-      "pt_name": "SC 4/3 -MODULE TERMICE - Partial",
-      "blocks": 5,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie retea primara - in asteptarea remedierii avariei ENEL",
-      "estimated_restore": "2026-12-16T23:30",
-      "on_time_probability": 0.163,
-      "basis_n": 43,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Drumul Taberei - bl. OS4, GIIB4/4, F3 • Ale Poiana Muntelui - bl.OD3 ,Liceu Antim Ivireanu"
     },
     {
       "sector": 6,
