@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-15T11:00:08",
+  "scraped_at": "2026-12-15T11:15:07",
   "status": "ok",
   "outages": [
     {
@@ -56,7 +56,7 @@
       "sector": 2,
       "pt_name": "8 Doamna Ghica",
       "blocks": 3,
-      "service": "Oprire ACC/INC",
+      "service": "Oprire INC",
       "cause": "Remediere avarie în punctul termic pe circuitul primar",
       "estimated_restore": "2026-12-15T13:00",
       "on_time_probability": 0.53,
