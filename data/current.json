@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-15T08:45:08",
+  "scraped_at": "2026-12-15T09:00:07",
   "status": "ok",
   "outages": [
     {
       "sector": 1,
-      "pt_name": "Ct Scala",
-      "blocks": 3,
+      "pt_name": "2 P-ta Victoriei",
+      "blocks": 4,
       "service": "Oprire ACC/INC",
-      "cause": "Avarie furnizor de energie electrica- lipsa alimentare cu energie electrica la Centrala Termica, Strada C A ROSETTI",
-      "estimated_restore": "2026-12-15T11:30",
-      "on_time_probability": 0.545,
-      "basis_n": 22,
+      "cause": "Remediere avarie racord primar",
+      "estimated_restore": "2026-12-15T23:30",
+      "on_time_probability": 0.365,
+      "basis_n": 96,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str C. A. Rosetti - Bl Scala,20 • Str Vasile Conta - Bl 9A"
+      "zone_raw": "• Şos Nicolae Titulescu - bl. A7, A1 • Str Buzeşti - bl. A5, A6"
     },
     {
       "sector": 2,
