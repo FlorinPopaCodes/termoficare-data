@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-15T15:30:08",
+  "scraped_at": "2026-12-15T15:45:09",
   "status": "ok",
   "outages": [
     {
@@ -39,18 +39,6 @@
       "basis_n": 32,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Johannes K. Kepler - bl.K/4/1; 2 • Bld Lacul Tei - bl.7, 8, 5, 6 • Str Păstorului - bl.4, 3, 4Bis"
-    },
-    {
-      "sector": 2,
-      "pt_name": "8 Pantelimon - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-15T15:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Şos Pantelimon - bl.11"
     },
     {
       "sector": 2,
@@ -1095,18 +1083,6 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Popa Lazăr - bl. Aversa • Şos Pantelimon - bl. P2, 5D, 5C, 5A, 5B, • Bld Ferdinand I - bl. E1- E4, G1- G3, imob.Nr.125"
-    },
-    {
-      "sector": 3,
-      "pt_name": "S14",
-      "blocks": 11,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum Bl.S12B",
-      "estimated_restore": "2026-12-15T15:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Theodor D. Speranţia - bl. S24, S25, S26, S27,S28 • Bld Decebal - bl. S12, S12A, S12B, S13, S14, S15"
     },
     {
       "sector": 3,
@@ -2734,10 +2710,10 @@
       "blocks": 19,
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-15T15:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-15T18:30",
+      "on_time_probability": 0.465,
+      "basis_n": 6125,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Mare - bl. A22"
     },
     {
@@ -2854,7 +2830,7 @@
       "blocks": 23,
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie în punctul termic pe circuitul primar",
-      "estimated_restore": "2026-12-15T17:00",
+      "estimated_restore": "2026-12-15T17:30",
       "on_time_probability": 0.449,
       "basis_n": 98,
       "basis_bucket": "pt_cause_slip",
@@ -3103,10 +3079,10 @@
       "blocks": 4,
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-15T15:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-15T20:30",
+      "on_time_probability": 0.503,
+      "basis_n": 6681,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Mihail Sebastian - bl. V85, V86, V87, V88"
     },
     {
@@ -3135,15 +3111,15 @@
     },
     {
       "sector": 6,
-      "pt_name": "2/6 - Partial",
-      "blocks": 4,
-      "service": "Oprire INC",
-      "cause": "Inlocuire conducta CD Bl.D2",
-      "estimated_restore": "2026-12-15T15:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Râul Doamnei - bl.C3,C4, M20 • Ale Callatis - Bl. D2"
+      "pt_name": "SC 4/3 -MODULE TERMICE - Partial",
+      "blocks": 5,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie retea primara - in asteptarea remedierii avariei ENEL",
+      "estimated_restore": "2026-12-16T23:30",
+      "on_time_probability": 0.163,
+      "basis_n": 43,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Drumul Taberei - bl. OS4, GIIB4/4, F3 • Ale Poiana Muntelui - bl.OD3 ,Liceu Antim Ivireanu"
     },
     {
       "sector": 6,
