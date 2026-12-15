@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-15T14:30:08",
+  "scraped_at": "2026-12-15T14:45:08",
   "status": "ok",
   "outages": [
     {
@@ -3075,18 +3075,6 @@
     },
     {
       "sector": 5,
-      "pt_name": "Ct Salaj - Partial",
-      "blocks": 5,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie in Centrala Termica, circuitul de incalzire",
-      "estimated_restore": "2026-12-15T14:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Chimirului - bl. S4 • Str Humuleşti - Bl. S1, S2, S3,S5"
-    },
-    {
-      "sector": 5,
       "pt_name": "Tribunal",
       "blocks": 7,
       "service": "Oprire ACC/INC",
@@ -3108,18 +3096,6 @@
       "basis_n": 6681,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Mihail Sebastian - bl. V85, V86, V87, V88"
-    },
-    {
-      "sector": 5,
-      "pt_name": "Ct Baciului - Partial",
-      "blocks": 1,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie retea secundara pe circuitul de incalzire, Strada Baciului",
-      "estimated_restore": "2026-12-15T15:00",
-      "on_time_probability": 0.503,
-      "basis_n": 6681,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Baciului - Bl 7"
     },
     {
       "sector": 5,
@@ -3156,18 +3132,6 @@
       "basis_n": 1802,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Râul Doamnei - bl.C3,C4, M20 • Ale Callatis - Bl. D2"
-    },
-    {
-      "sector": 6,
-      "pt_name": "12 Liniei",
-      "blocks": 15,
-      "service": "Oprire ACC/INC",
-      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de apa calda de consum și încălzire",
-      "estimated_restore": "2026-12-15T14:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Mălinului - bl. 3, 4, 12bis • Str Murguţa - bl. 7, 8, 9, 10, 11 • Str Moineşti - Grădinița Paradisul Piticilor, Școala Nr. 309 • Str Roşiori de Vede - bl. 6 • Int Viforului - bl. 12, 13"
     },
     {
       "sector": 6,
