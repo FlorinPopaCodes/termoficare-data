@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-15T12:15:07",
+  "scraped_at": "2026-12-15T12:30:08",
   "status": "ok",
   "outages": [
     {
@@ -432,6 +432,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "4 Cheile Zanoagei",
+      "blocks": 26,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru livrare apa calda si incalzire",
+      "estimated_restore": "2026-12-15T23:30",
+      "on_time_probability": 0.223,
+      "basis_n": 166,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Alexandru cel Bun - BL.T61; T50 sc.1 • Str Deleni - bl.T69, T65, T63; T66, T74, T64 • Str Grigore Ionescu - bl.T71, T75, T72, T59, T60, T73 • Str Maica Domnului - bl.T56, T57, T58, T54, T55, T52, T53, T51, T50 sc.2 • Str Oteşani - bl.T70, T68, T67, T62"
+    },
+    {
+      "sector": 2,
       "pt_name": "ALMO",
       "blocks": 5,
       "service": "Deficienta INC",
@@ -453,18 +465,6 @@
       "basis_n": 115,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Maşina de Pâine - bl.OD35, R30, OD39, R28, R29, OD37 • Şos Colentina - BL.R24, R26, R25, OD41, OD57"
-    },
-    {
-      "sector": 2,
-      "pt_name": "4 Cheile Zanoagei",
-      "blocks": 26,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-15T23:30",
-      "on_time_probability": 0.223,
-      "basis_n": 166,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Alexandru cel Bun - BL.T61; T50 sc.1 • Str Deleni - bl.T69, T65, T63; T66, T74, T64 • Str Grigore Ionescu - bl.T71, T75, T72, T59, T60, T73 • Str Maica Domnului - bl.T56, T57, T58, T54, T55, T52, T53, T51, T50 sc.2 • Str Oteşani - bl.T70, T68, T67, T62"
     },
     {
       "sector": 2,
@@ -2727,6 +2727,30 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Ale Solidarităţii - Modul bl.M36A • Str Liviu Rebreanu - Module bl. M14, M15, M36 • Ale Barajul Bistriţei - Module bl. G2, G3"
+    },
+    {
+      "sector": 4,
+      "pt_name": "P 5 A",
+      "blocks": 6,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie circuit primar - Bd. Unirii",
+      "estimated_restore": "2026-12-16T23:30",
+      "on_time_probability": 0.46,
+      "basis_n": 100,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Dimitrie Cantemir - bl. P1, P2, P3 • Str Bibescu Vodă - bl. P4, P5, P5A"
+    },
+    {
+      "sector": 4,
+      "pt_name": "3 Nitu Vasile",
+      "blocks": 23,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie circuit primar - Bd. Constantin Brancoveanu",
+      "estimated_restore": "2026-12-15T20:00",
+      "on_time_probability": 0.429,
+      "basis_n": 63,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Secuilor - bl. 21, 22 • Ale Donea Diana Alexandra - bl.19, 32, V18, 19B • Str Rezonanţei - bl. 15+16 • Bld Constantin Brâncoveanu - bl. 29, 30 • Ale Cricovul Dulce - bl. 15, 16, 17, 18, 17-18, N16, N17, N18, N19, N21, Policlinica • Ale Adrian Dan Urucu - bl. 20, 31, N17, Gradinița nr.227"
     },
     {
       "sector": 4,
