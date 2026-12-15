@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-15T10:30:08",
+  "scraped_at": "2026-12-15T10:45:19",
   "status": "ok",
   "outages": [
     {
@@ -80,7 +80,7 @@
       "sector": 2,
       "pt_name": "2 Stefan cel Mare - Partial",
       "blocks": 3,
-      "service": "Oprire INC",
+      "service": "Oprire ACC/INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
       "estimated_restore": "2026-12-15T15:30",
       "on_time_probability": 0.493,
