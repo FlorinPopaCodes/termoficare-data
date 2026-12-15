@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-15T13:15:07",
+  "scraped_at": "2026-12-15T13:45:08",
   "status": "ok",
   "outages": [
     {
@@ -56,8 +56,8 @@
       "sector": 2,
       "pt_name": "2 Stefan cel Mare - Partial",
       "blocks": 3,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
       "estimated_restore": "2026-12-15T15:30",
       "on_time_probability": 0.493,
       "basis_n": 11902,
@@ -1095,18 +1095,6 @@
       "basis_n": 57,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Theodor D. Speranţia - bl. S24, S25, S26, S27,S28 • Bld Decebal - bl. S12, S12A, S12B, S13, S14, S15"
-    },
-    {
-      "sector": 3,
-      "pt_name": "3 Placare-T - Partial",
-      "blocks": 6,
-      "service": "Oprire ACC",
-      "cause": "Avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-15T15:30",
-      "on_time_probability": 0.273,
-      "basis_n": 22,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Mizil - bl. 1, 3A, G17, 3 • Str Prevederii - bl. G15,G16"
     },
     {
       "sector": 3,
@@ -3200,9 +3188,9 @@
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
       "estimated_restore": "2026-12-15T13:30",
-      "on_time_probability": 0.448,
-      "basis_n": 29,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Bld Iuliu Maniu - bl. K"
     },
     {
