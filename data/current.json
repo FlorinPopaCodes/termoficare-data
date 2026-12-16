@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-16T23:45:08",
+  "scraped_at": "2026-12-17T00:00:09",
   "status": "ok",
   "outages": [
     {
@@ -2876,15 +2876,51 @@
       "zone_raw": "• Bld Dimitrie Cantemir - bl. P1, P2, P3 • Str Bibescu Vodă - bl. P4, P5, P5A"
     },
     {
+      "sector": 5,
+      "pt_name": "3 Drumul Sării",
+      "blocks": 19,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii in urma punerii in functiune",
+      "estimated_restore": "2026-12-17T10:00",
+      "on_time_probability": 0.385,
+      "basis_n": 921,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Baltagului - bl. V77, V78, V81 • Ale Botorani - bl. V28, V35, V36, V37, V42, V43, V80, V82, V83, V84 • Cal 13 Septembrie - bl. V38, V39, V40 • Str Mihail Sebastian - bl. V29, V30, V79"
+    },
+    {
+      "sector": 5,
+      "pt_name": "4 Drumul Sarii",
+      "blocks": 15,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii in urma punerii in functiune",
+      "estimated_restore": "2026-12-17T10:00",
+      "on_time_probability": 0.288,
+      "basis_n": 59,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Lacul Plopului - bl. V7, P73 • Cal 13 Septembrie - bl. V1, V3, V4, V5, V6 • Str Şerbota - bl. P74, V8, V9, V19, V20, V21 • Str Sg. maj. Ion Nedeleanu - bl. V22, V23"
+    },
+    {
+      "sector": 5,
+      "pt_name": "1 Drumul Sarii",
+      "blocks": 14,
+      "service": "Deficienta INC",
+      "cause": "Funcționare deficitară a încălzirii in urma punerii in functiune",
+      "estimated_restore": "2026-12-17T10:00",
+      "on_time_probability": 0.288,
+      "basis_n": 59,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Ale Botorani - bl. V44, V50, V57, V49, V51 • Cal 13 Septembrie - bl. V53, V54, V47, V46, V45 • Drm Sării - bl. V58, V60, V55 • Str Năbucului - bl. V59"
+    },
+    {
       "sector": 6,
       "pt_name": "Razoare",
       "blocks": 11,
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie racord primar MAPN",
-      "estimated_restore": "2026-12-16T23:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-17T10:00",
+      "on_time_probability": 0.425,
+      "basis_n": 40,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Int Lt. Gheorghe Caranda - bl. L • Int Drumul Taberei - bl. G4, K • Str Drumul Taberei - bl. I • Bld Timişoara - bl. B2, B3, B4, B5, H4 • Bld G-ral Vasile Milea - bl. B1"
     },
     {
@@ -2893,10 +2929,10 @@
       "blocks": 30,
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie racord primar MAPN",
-      "estimated_restore": "2026-12-16T23:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-17T10:00",
+      "on_time_probability": 0.352,
+      "basis_n": 54,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Lt. Gheorghe Caranda - bl.J • Int Drumul Taberei - bl. E1,E2, F, G, H • Str Mihaela Ruxandra Marcu - bl. B4, B5,A3 • Str Drumul Taberei - bl. A1, A2, B3, D1, D2 • Ale Poiana Mare - bl. B6, B7, B8, B9 • Str Poiana Câmpina - bl. A5, A6, A7, A8 • Bld Timişoara - bl. H1 • Bld G-ral Vasile Milea - bl. A, B, C, A4, B1, B2"
     },
     {
