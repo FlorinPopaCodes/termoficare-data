@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-16T17:30:14",
+  "scraped_at": "2026-12-16T17:45:08",
   "status": "ok",
   "outages": [
     {
@@ -336,18 +336,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "ICB",
-      "blocks": 2,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametrii pentru livrare apa calda si incalzire",
-      "estimated_restore": "2026-12-16T23:30",
-      "on_time_probability": 0.258,
-      "basis_n": 97,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Lacul Tei -"
-    },
-    {
-      "sector": 2,
       "pt_name": "Galvani Tei",
       "blocks": 9,
       "service": "Deficienta ACC/INC",
@@ -357,6 +345,18 @@
       "basis_n": 121,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Johannes K. Kepler - bl.K/4/1; 2 • Bld Lacul Tei - bl.7, 8, 5, 6 • Str Păstorului - bl.4, 3, 4Bis"
+    },
+    {
+      "sector": 2,
+      "pt_name": "ICB",
+      "blocks": 2,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-16T23:30",
+      "on_time_probability": 0.258,
+      "basis_n": 97,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Lacul Tei -"
     },
     {
       "sector": 2,
@@ -2826,66 +2826,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "1 Bis Zona I",
-      "blocks": 19,
-      "service": "Oprire ACC/INC",
-      "cause": "REABILITAREA SISTEMULUI DE TERMOFICARE -LUCRARI POIM ,LOT 4 ,OBIECTIV 17",
-      "estimated_restore": "2026-12-16T23:00",
-      "on_time_probability": 0.232,
-      "basis_n": 590,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Slt. p.m. Dragoş Mladinovici - bl. I15 • Ale Terasei - bl. R12A, R12B • Bld Alexandru Obregia - bl. I2A, I2B, I2C, I1, I4, M1, M2, M5, M6, M7, M8, R13A, R13B, R14, Scoala nr.194, Gradinita nr.29 • Str Emil Racoviţă - bl. R1, R18,U1"
-    },
-    {
-      "sector": 4,
-      "pt_name": "2 Zona I",
-      "blocks": 14,
-      "service": "Oprire ACC/INC",
-      "cause": "REABILITAREA SISTEMULUI DE TERMOFICARE -LUCRARI POIM ,LOT 4 ,OBIECTIV 17",
-      "estimated_restore": "2026-12-16T23:00",
-      "on_time_probability": 0.346,
-      "basis_n": 587,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Străduinţei - bl. R4, R20 • Ale Niculiţel - bl. 1, 2, D4, E4, E5, E6, P1, P2 • Str Aliorului - bl. D5, D6 • Str Emil Racoviţă - bl. I11, R3, R21, U2"
-    },
-    {
-      "sector": 4,
-      "pt_name": "3 Bis Zona I",
-      "blocks": 9,
-      "service": "Oprire ACC/INC",
-      "cause": "REABILITAREA SISTEMULUI DE TERMOFICARE -LUCRARI POIM ,LOT 4 ,OBIECTIV 17",
-      "estimated_restore": "2026-12-16T23:00",
-      "on_time_probability": 0.346,
-      "basis_n": 587,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Ornamentului - bl. D7, E8 ,E9 • Ale Râul Târgului - bl. D8, D9 • Ale Râul Sadului - bl. A11, A12, R7 • Str Aliorului - bl. R8"
-    },
-    {
-      "sector": 4,
-      "pt_name": "3 Zona I",
-      "blocks": 10,
-      "service": "Oprire ACC/INC",
-      "cause": "REABILITAREA SISTEMULUI DE TERMOFICARE -LUCRARI POIM ,LOT 4 ,OBIECTIV 17",
-      "estimated_restore": "2026-12-16T23:00",
-      "on_time_probability": 0.346,
-      "basis_n": 587,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Ornamentului - bl. E7 • Ale Râul Sadului - bl. R22 • Str Emil Racoviţă - bl. I13, R6, R9, R23, U3 • Str Turnu Măgurele - bl. A14, A15, S1"
-    },
-    {
-      "sector": 4,
-      "pt_name": "4 Zona I",
-      "blocks": 7,
-      "service": "Oprire ACC/INC",
-      "cause": "REABILITAREA SISTEMULUI DE TERMOFICARE -LUCRARI POIM ,LOT 4 ,OBIECTIV 17",
-      "estimated_restore": "2026-12-16T23:00",
-      "on_time_probability": 0.229,
-      "basis_n": 210,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Slt. p.m. Dragoş Mladinovici - bl. R11, R15, R16, R17 • Str Străduinţei - bl. A197 • Bld Alexandru Obregia - bl. A18, I5"
-    },
-    {
-      "sector": 4,
       "pt_name": "6 Zona I",
       "blocks": 12,
       "service": "Oprire ACC/INC",
@@ -2895,42 +2835,6 @@
       "basis_n": 587,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Cald - bl. D10, PE5 • Ale Râul Sadului - bl. PE4 • Str Aliorului - bl. A6, A7, A8, A9, A10, S2 • Str Turnu Măgurele - bl. A17, S2 • Ale Ciceu - bl. A113, I66"
-    },
-    {
-      "sector": 4,
-      "pt_name": "7 Zona I",
-      "blocks": 9,
-      "service": "Oprire ACC/INC",
-      "cause": "REABILITAREA SISTEMULUI DE TERMOFICARE -LUCRARI POIM ,LOT 4 ,OBIECTIV 17",
-      "estimated_restore": "2026-12-16T23:00",
-      "on_time_probability": 0.346,
-      "basis_n": 587,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Someşul Cald - bl. O2 • Str Aliorului - bl. D13 • Bld Alexandru Obregia - bl. 35, 35A, O1 • Str Turnu Măgurele - bl. A16 • Ale Ciceu - bl. D11, D12, E10"
-    },
-    {
-      "sector": 4,
-      "pt_name": "5 Zona I",
-      "blocks": 9,
-      "service": "Oprire ACC/INC",
-      "cause": "REABILITAREA SISTEMULUI DE TERMOFICARE -LUCRARI POIM ,LOT 4 ,OBIECTIV 17",
-      "estimated_restore": "2026-12-16T23:00",
-      "on_time_probability": 0.232,
-      "basis_n": 590,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Străduinţei - bl. O4 • Str Aliorului - bl. E11, Gradinita 101 Dalmatieni • Bld Alexandru Obregia - bl. O3 • Ale Ciceu - bl. 5B, E12, E13, E14, R10"
-    },
-    {
-      "sector": 4,
-      "pt_name": "1 Zona I",
-      "blocks": 17,
-      "service": "Oprire ACC/INC",
-      "cause": "REABILITAREA SISTEMULUI DE TERMOFICARE -LUCRARI POIM ,LOT 4 ,OBIECTIV 17",
-      "estimated_restore": "2026-12-16T23:00",
-      "on_time_probability": 0.232,
-      "basis_n": 590,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Străduinţei - bl. A3, A4, A5, D2, D3, PE1, R5 • Ale Terasei - bl. A1, A2, D1, E1, E2, E3, PE2, PE3, R2 • Str Emil Racoviţă - bl. I9, R19, U1"
     },
     {
       "sector": 4,
