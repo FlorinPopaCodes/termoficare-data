@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-16T19:45:08",
+  "scraped_at": "2026-12-16T20:00:09",
   "status": "ok",
   "outages": [
     {
@@ -11,9 +11,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie circuit primar",
       "estimated_restore": "2026-12-16T20:00",
-      "on_time_probability": 0.5,
-      "basis_n": 98,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Doamna Ghica - Bl.15 • Str Stolnicul Vasile - bl.28, 33, 27, 30, 18, 17Bis, 29Bis • Str Popa Nicolae - bl.24, 23, 21, 22, 31, 32, 25 • Str Răuşeni - bl.26, 16, 17, 29, 31"
     },
     {
@@ -1071,18 +1071,6 @@
       "basis_n": 0,
       "basis_bucket": "overdue",
       "zone_raw": "• Int Părului - bl. 59, 59bis • Str Complexului - bl. 60, 61 • Str Alexandru Papiu Ilarian - bl. 42,"
-    },
-    {
-      "sector": 3,
-      "pt_name": "3 Placare-T - Partial",
-      "blocks": 5,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum - Str.Mizil",
-      "estimated_restore": "2026-12-16T19:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Mizil - bl. G17,C1, 3 • Str Prevederii - bl. G15,G16"
     },
     {
       "sector": 3,
