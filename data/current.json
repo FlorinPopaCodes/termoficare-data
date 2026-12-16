@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-16T21:30:10",
+  "scraped_at": "2026-12-16T21:45:09",
   "status": "ok",
   "outages": [
     {
@@ -1059,18 +1059,6 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Popa Lazăr - bl. Aversa • Şos Pantelimon - bl. P2, 5D, 5C, 5A, 5B, • Bld Ferdinand I - bl. E1- E4, G1- G3, imob.Nr.125"
-    },
-    {
-      "sector": 3,
-      "pt_name": "3 Papiu Ilarian - Partial",
-      "blocks": 5,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie incalzire canal distanta camin racord bl.42.",
-      "estimated_restore": "2026-12-16T18:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Int Părului - bl. 59, 59bis • Str Complexului - bl. 60, 61 • Str Alexandru Papiu Ilarian - bl. 42,"
     },
     {
       "sector": 3,
