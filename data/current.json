@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-16T15:15:08",
+  "scraped_at": "2026-12-16T15:30:08",
   "status": "ok",
   "outages": [
     {
@@ -15,18 +15,6 @@
       "basis_n": 63,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Gării de Nord - bl. A, C • Cal Griviţei - bl. 139 • Str Atelierului -"
-    },
-    {
-      "sector": 1,
-      "pt_name": "Ct Luterana",
-      "blocks": 5,
-      "service": "Oprire ACC/INC",
-      "cause": "Lucrari modernizare",
-      "estimated_restore": "2026-12-16T15:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Ion Câmpineanu - Bl. 3, 6, 4, 5, 6A"
     },
     {
       "sector": 2,
@@ -1114,7 +1102,7 @@
       "blocks": 5,
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum - Str.Mizil",
-      "estimated_restore": "2026-12-16T15:30",
+      "estimated_restore": "2026-12-16T18:30",
       "on_time_probability": 0.304,
       "basis_n": 23,
       "basis_bucket": "pt_cause_slip",
