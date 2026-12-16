@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-16T08:15:06",
+  "scraped_at": "2026-12-16T09:00:07",
   "status": "ok",
   "outages": [
     {
@@ -15,6 +15,18 @@
       "basis_n": 26,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str George Călinescu - bl. 19A, 20B, 20A • Str Constantin D. Aricescu - bl. 21, 20"
+    },
+    {
+      "sector": 2,
+      "pt_name": "3 Petricani - Partial",
+      "blocks": 1,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
+      "estimated_restore": "2026-12-16T11:00",
+      "on_time_probability": 0.366,
+      "basis_n": 41,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Luntrei - bl.7"
     },
     {
       "sector": 2,
@@ -2648,11 +2660,11 @@
       "sector": 4,
       "pt_name": "Posta",
       "blocks": 9,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-16T23:30",
-      "on_time_probability": 0.327,
-      "basis_n": 98,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie racord primar",
+      "estimated_restore": "2026-12-17T12:00",
+      "on_time_probability": 0.586,
+      "basis_n": 29,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Bld Alexandru Obregia - bl. 18A, 20Bis, A15, R3, R13, II/30, II/31 • Str Vatra Dornei - bl. A16, 18B+C"
     },
@@ -3024,6 +3036,18 @@
       "basis_n": 1598,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Botorani - bl. V44, V50, V57, V49, V51 • Cal 13 Septembrie - bl. V53, V54, V47, V46, V45 • Drm Sării - bl. V58, V60, V55 • Str Năbucului - bl. V59"
+    },
+    {
+      "sector": 6,
+      "pt_name": "4/7 - Partial",
+      "blocks": 6,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - (str.Pascani.)",
+      "estimated_restore": "2026-12-16T19:30",
+      "on_time_probability": 0.235,
+      "basis_n": 34,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Paşcani - bl. D5 • Str Drumul Taberei - bl. TD47, A6 • Str Cetatea Histria - bl.MIIB8/13 • Str Delineşti - bl. MIIB8/11, MIIB8/12"
     },
     {
       "sector": 6,
