@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-16T10:30:08",
+  "scraped_at": "2026-12-16T10:45:08",
   "status": "ok",
   "outages": [
     {
@@ -51,6 +51,18 @@
       "basis_n": 26,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str George Călinescu - bl. 19A, 20B, 20A • Str Constantin D. Aricescu - bl. 21, 20"
+    },
+    {
+      "sector": 2,
+      "pt_name": "5 Colentina - Partial",
+      "blocks": 3,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
+      "estimated_restore": "2026-12-16T14:00",
+      "on_time_probability": 0.493,
+      "basis_n": 11907,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Şos Colentina - bl. OD44, R13, OD45"
     },
     {
       "sector": 2,
@@ -3139,10 +3151,10 @@
       "blocks": 10,
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-16T10:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-16T12:00",
+      "on_time_probability": 0.3,
+      "basis_n": 30,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Dumbrava Nouă - bl. M5, M85 • Str Cap. Petre Mişcă - bl. M9 • Str Bârca - bl. M6, M7, M8, M10, M86 • Str Mărgeanului - bl. M11, M11A"
     },
     {
