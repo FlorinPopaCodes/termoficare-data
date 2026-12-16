@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-16T10:15:09",
+  "scraped_at": "2026-12-16T10:30:08",
   "status": "ok",
   "outages": [
     {
@@ -1119,6 +1119,18 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Popa Lazăr - bl. Aversa • Şos Pantelimon - bl. P2, 5D, 5C, 5A, 5B, • Bld Ferdinand I - bl. E1- E4, G1- G3, imob.Nr.125"
+    },
+    {
+      "sector": 3,
+      "pt_name": "12Tomis",
+      "blocks": 26,
+      "service": "Oprire ACC/INC",
+      "cause": "Lucrari circuit primar in PT.",
+      "estimated_restore": "2026-12-16T13:00",
+      "on_time_probability": 0.29,
+      "basis_n": 31,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Tudor Gheorghe Bogdan - bl. 21G, 21, 21F, 20B, 20B1, 20A, 22C, • Str Istriei - bl. 21E, 21C, 21D, • Str Danubiu - bl. 20E, 17, 20H, 20G • Bld Râmnicu Sărat - bl. 21B, 21A, 16, 20, 20J • Str Râmnicu Vâlcea - bl. 20C, 23, 22A, 20D, 22B, 16, 17"
     },
     {
       "sector": 3,
@@ -3120,6 +3132,18 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Dimitrie Cantemir - bl. P1, P2, P3 • Str Bibescu Vodă - bl. P4, P5, P5A"
+    },
+    {
+      "sector": 5,
+      "pt_name": "5 Margeanului - Partial",
+      "blocks": 10,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
+      "estimated_restore": "2026-12-16T10:00",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
+      "zone_raw": "• Str Dumbrava Nouă - bl. M5, M85 • Str Cap. Petre Mişcă - bl. M9 • Str Bârca - bl. M6, M7, M8, M10, M86 • Str Mărgeanului - bl. M11, M11A"
     },
     {
       "sector": 5,
