@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-16T10:45:08",
+  "scraped_at": "2026-12-16T11:00:08",
   "status": "ok",
   "outages": [
     {
@@ -54,6 +54,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "Ramuri Tei",
+      "blocks": 13,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie în punctul termic pe circuitul primar",
+      "estimated_restore": "2026-12-16T17:30",
+      "on_time_probability": 0.378,
+      "basis_n": 45,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Vidin - bl.59, 58 Bis, 54, 57, 58, 55, 53, 56 • Str Gheorghe Ţiţeica - bl.54Bis, 52Bis, 56BIS • Str Zambilelor - bl.62; TEI"
+    },
+    {
+      "sector": 2,
       "pt_name": "5 Colentina - Partial",
       "blocks": 3,
       "service": "Oprire INC",
@@ -95,9 +107,9 @@
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
       "estimated_restore": "2026-12-16T11:00",
-      "on_time_probability": 0.366,
-      "basis_n": 41,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Luntrei - bl.7"
     },
     {
@@ -1143,18 +1155,6 @@
       "basis_n": 31,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Tudor Gheorghe Bogdan - bl. 21G, 21, 21F, 20B, 20B1, 20A, 22C, • Str Istriei - bl. 21E, 21C, 21D, • Str Danubiu - bl. 20E, 17, 20H, 20G • Bld Râmnicu Sărat - bl. 21B, 21A, 16, 20, 20J • Str Râmnicu Vâlcea - bl. 20C, 23, 22A, 20D, 22B, 16, 17"
-    },
-    {
-      "sector": 3,
-      "pt_name": "E6",
-      "blocks": 4,
-      "service": "Oprire ACC",
-      "cause": "Curatat schimbatoare apa calda de consum.",
-      "estimated_restore": "2026-12-16T12:00",
-      "on_time_probability": 0.291,
-      "basis_n": 1700,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Unirii - bl. E4, E4A • Str Traian - bl. E5, E6"
     },
     {
       "sector": 3,
@@ -2799,18 +2799,6 @@
       "basis_n": 29,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Bld Alexandru Obregia - bl. 18A, 20Bis, A15, R3, R13, II/30, II/31 • Str Vatra Dornei - bl. A16, 18B+C"
-    },
-    {
-      "sector": 4,
-      "pt_name": "4 Nitu Vasile - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum (str./Bd.) Secuilor",
-      "estimated_restore": "2026-12-16T15:00",
-      "on_time_probability": 0.465,
-      "basis_n": 6133,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Secuilor - bl. 23"
     },
     {
       "sector": 4,
