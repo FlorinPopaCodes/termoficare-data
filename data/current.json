@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-16T21:00:08",
+  "scraped_at": "2026-12-16T21:30:10",
   "status": "ok",
   "outages": [
     {
@@ -2958,18 +2958,6 @@
       "basis_n": 11099,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Drumul Taberei - bl. OS2, OS4, GIIB4/3, GIIB4/4, GIIB4/5, F3 • Str Braşov - bl. OD1, Z132A, Z132B • Ale Poiana Muntelui - bl.OD3 • Str Crinul de Pădure - bl. G5, G6, G7, F2"
-    },
-    {
-      "sector": 6,
-      "pt_name": "3 Dreptății - Partial",
-      "blocks": 1,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire. Apartine asociatiei. (Str. Rosia Montana.)",
-      "estimated_restore": "2026-12-16T23:30",
-      "on_time_probability": 0.415,
-      "basis_n": 11099,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Roşia Montană - bl. M20, sc 2"
     },
     {
       "sector": 6,
