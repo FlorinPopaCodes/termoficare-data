@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-16T06:30:08",
+  "scraped_at": "2026-12-16T07:30:08",
   "status": "ok",
   "outages": [
     {
@@ -3163,10 +3163,10 @@
       "blocks": 1,
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie retea primara",
-      "estimated_restore": "2026-12-15T23:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-16T23:30",
+      "on_time_probability": 0.28,
+      "basis_n": 1514,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Drm Taberei - Instituție"
     },
     {
@@ -3175,10 +3175,10 @@
       "blocks": 1,
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie retea primara",
-      "estimated_restore": "2026-12-15T23:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-16T23:30",
+      "on_time_probability": 0.28,
+      "basis_n": 1514,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Drumul Taberei -"
     }
   ]
