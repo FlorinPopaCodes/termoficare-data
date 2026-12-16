@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-16T09:15:09",
+  "scraped_at": "2026-12-16T09:45:08",
   "status": "ok",
   "outages": [
     {
@@ -3156,6 +3156,18 @@
       "basis_n": 98,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Botorani - bl. V44, V50, V57, V49, V51 • Cal 13 Septembrie - bl. V53, V54, V47, V46, V45 • Drm Sării - bl. V58, V60, V55 • Str Năbucului - bl. V59"
+    },
+    {
+      "sector": 6,
+      "pt_name": "SC 4/3 -MODULE TERMICE - Partial",
+      "blocks": 4,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie racord primar",
+      "estimated_restore": "2026-12-16T23:30",
+      "on_time_probability": 0.2,
+      "basis_n": 45,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Drumul Taberei - bl. OS4, GIIB4/5, F3 • Ale Poiana Muntelui - bl.OD3"
     },
     {
       "sector": 6,
