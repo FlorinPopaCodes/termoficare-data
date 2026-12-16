@@ -1,6 +1,7 @@
 episode_id,sector,pt_name,utility,slip_count
 a0f533aa65e7,2,17-18 Petricani,INC,13
 898385b8b829,2,19 Pantelimon,INC,9
+ab05bf9c8b3e,4,17 Dolhasca,INC,14
 68de45f4f7f0,3,16 C5/2,INC,4
 ace139dc20d1,3,SC.G2 - Module Termice,INC,4
 57629cbc5989,3,SC.G3 - Module Termice,INC,4
@@ -83,7 +84,7 @@ c680e26c2488,2,Mecanica Fina,INC,0
 85ef767fd7be,2,U1 Avrig,INC,0
 b4ac7a1c305d,2,U2 Avrig,INC,0
 53d7b514d447,2,7 Doamna Ghica,INC,0
-267a865593be,2,8 Doamna Ghica,INC,0
+267a865593be,2,8 Doamna Ghica,INC,2
 78e44103fc1a,3,1 Anexa,INC,0
 e9070609475c,3,1 C3/1,INC,0
 798e7e42e338,3,1 C5/1,INC,0
@@ -239,23 +240,23 @@ db8a34b02016,2,Sp. Fundeni,INC,0
 c86f219ca9db,2,Sp. Fundeni - Camine Fundeni,INC,0
 f7f75c0f85fc,2,Universitatea Tehnica OGA,INC,0
 80e29a03968c,2,17-18 Petricani,ACC,0
-4b2d2c26152e,2,1 Cheile Zanoagei,INC,7
-c46f18958dc7,2,2 Cheile Zanoagei,INC,7
-a1448609e6fa,2,4 Cheile Zanoagei,INC,7
-c34f6572d056,2,Galvani Tei,INC,7
-20e0ce1a7ef4,2,ICB,INC,7
+4b2d2c26152e,2,1 Cheile Zanoagei,INC,9
+c46f18958dc7,2,2 Cheile Zanoagei,INC,9
+a1448609e6fa,2,4 Cheile Zanoagei,INC,9
+c34f6572d056,2,Galvani Tei,INC,9
+20e0ce1a7ef4,2,ICB,INC,9
 a848ad5e40e9,3,SC.6C3/2 - Module Termice - Partial,INC,0
 e8e4170fe566,2,1 Fundeni,INC,0
 cb03ddbf01d5,2,3 Mosilor,INC,0
 47b4058e1415,2,5 Doamna Ghica,INC,0
 90a8e010a2cd,2,6 Mosilor,INC,0
-605b3a80f170,2,ICB,ACC,4
-4697f0e95f59,5,1 Drumul Sarii,INC,4
-99702bda2b51,5,4 Drumul Sarii,INC,5
+605b3a80f170,2,ICB,ACC,6
+4697f0e95f59,5,1 Drumul Sarii,INC,6
+99702bda2b51,5,4 Drumul Sarii,INC,7
 537de565f77d,2,4 Mosilor,INC,0
-2b6efa9e5c97,4,5 Zona I,INC,2
-4af7bb0df648,4,1 Bis Zona I,INC,2
-44d74409f02f,4,1 Zona I,INC,2
+2b6efa9e5c97,4,5 Zona I,INC,3
+4af7bb0df648,4,1 Bis Zona I,INC,3
+44d74409f02f,4,1 Zona I,INC,3
 a7a66be16a34,2,1 Colentina 3,INC,0
 c3e8876d3f54,2,1 Mosilor,INC,0
 8c832ba64e4b,2,2 Colentina 2,INC,0
@@ -301,46 +302,43 @@ b90fe506c945,3,SC.2Catelu-module,INC,0
 529d8bfa089b,4,2 Vacaresti,INC,0
 67f6f7fd12fc,4,3 Tineretului,INC,0
 d2e3c8326b17,4,4 Lanariei,INC,0
-08b9a6c20636,4,4 Tineretului,INC,0
+08b9a6c20636,4,4 Tineretului,INC,2
 1fc63bace91e,4,B 3 Cauzasi,INC,0
 40834fb55ef6,4,Norilor,INC,0
 3c2592e58b9e,4,P 5 A,INC,0
 42b59d1487c4,4,Plugarilor,INC,0
 2a84d9bd8520,4,Sincai,INC,0
 2ec19b94f2ed,2,6 Doamna Ghica,INC,0
-c64a7f86ab98,4,4 Zona I,INC,1
-7cbfe1e9b641,3,1 Mărăşeşti,ACC,0
-887735ebb269,3,2 Mărășești,ACC,0
-a2abd21ffa1f,3,3 Mărăşeşti,ACC,0
-ae972aaf385e,3,M107,ACC,0
-8c9fdc0ff8d6,4,1 Bis Zona I,ACC,0
-4cb827fc612e,4,1 Zona I,ACC,0
-dc2fc9ba203b,4,2 Zona I,ACC,0
-b4bc0ec334f2,4,2 Zona I,INC,0
-85646e2ebff3,4,3 Bis Zona I,ACC,0
-793967dd367c,4,3 Bis Zona I,INC,0
-3f5c8a1f223f,4,3 Zona I,ACC,0
-9899a0d5ea2a,4,3 Zona I,INC,0
-6ba086d8cd73,4,4 Zona I,ACC,0
-9d8ec7464030,4,5 Zona I,ACC,0
-ac0538430cd7,4,6 Zona I,ACC,0
-c800128aa5e8,4,6 Zona I,INC,0
-c7fda071b95a,4,7 Zona I,ACC,0
-4f8d885e81d6,4,7 Zona I,INC,0
-5ea5850b1977,6,Ansamblul QUADRA PLACE I,ACC,0
-aae79fbd7d34,6,Ansamblul QUADRA PLACE I,INC,0
-4ffb250de41f,6,Liceul Mircea Eliade,ACC,0
-d4c30f07cbfa,6,Liceul Mircea Eliade,INC,0
-4c50b86ee2a3,6,"Liceul Teoretic ""Tudor Vladimirescu""",ACC,0
-40d26b6ada67,6,"Liceul Teoretic ""Tudor Vladimirescu""",INC,0
-e619364e304b,6,MILITARI - 6 Placare,ACC,0
-29ae7dca555b,6,MILITARI - 6 Placare,INC,0
-680772ff3e0c,6,Campus Studenți Noul Local UPB,ACC,0
-4f49abd20945,6,Campus Studenți Noul Local UPB,INC,0
-f2cf729d832a,6,S.C. AMA (ELMEF PROD),ACC,0
-096cd0c5942a,6,S.C. AMA (ELMEF PROD),INC,0
-f2bc62a84cc9,6,UM 02296,ACC,0
-cb9c15585206,6,UM 02296,INC,0
+54070ba5727c,5,4 Drumul Sarii,ACC,2
+c64a7f86ab98,4,4 Zona I,INC,2
+8c9fdc0ff8d6,4,1 Bis Zona I,ACC,1
+4cb827fc612e,4,1 Zona I,ACC,1
+dc2fc9ba203b,4,2 Zona I,ACC,1
+b4bc0ec334f2,4,2 Zona I,INC,1
+85646e2ebff3,4,3 Bis Zona I,ACC,1
+793967dd367c,4,3 Bis Zona I,INC,1
+3f5c8a1f223f,4,3 Zona I,ACC,1
+9899a0d5ea2a,4,3 Zona I,INC,1
+6ba086d8cd73,4,4 Zona I,ACC,1
+9d8ec7464030,4,5 Zona I,ACC,1
+ac0538430cd7,4,6 Zona I,ACC,1
+c800128aa5e8,4,6 Zona I,INC,1
+c7fda071b95a,4,7 Zona I,ACC,1
+4f8d885e81d6,4,7 Zona I,INC,1
+5ea5850b1977,6,Ansamblul QUADRA PLACE I,ACC,1
+aae79fbd7d34,6,Ansamblul QUADRA PLACE I,INC,1
+4ffb250de41f,6,Liceul Mircea Eliade,ACC,1
+d4c30f07cbfa,6,Liceul Mircea Eliade,INC,1
+4c50b86ee2a3,6,"Liceul Teoretic ""Tudor Vladimirescu""",ACC,1
+40d26b6ada67,6,"Liceul Teoretic ""Tudor Vladimirescu""",INC,1
+e619364e304b,6,MILITARI - 6 Placare,ACC,1
+29ae7dca555b,6,MILITARI - 6 Placare,INC,1
+680772ff3e0c,6,Campus Studenți Noul Local UPB,ACC,1
+4f49abd20945,6,Campus Studenți Noul Local UPB,INC,1
+f2cf729d832a,6,S.C. AMA (ELMEF PROD),ACC,1
+096cd0c5942a,6,S.C. AMA (ELMEF PROD),INC,1
+f2bc62a84cc9,6,UM 02296,ACC,1
+cb9c15585206,6,UM 02296,INC,1
 985c907e20f3,6,10 Liniei,ACC,0
 2fb14d85d1a3,6,10 Liniei,INC,0
 1399e117314e,6,Depoul STB Bujoreni,ACC,0
@@ -349,6 +347,39 @@ cb9c15585206,6,UM 02296,INC,0
 024153873216,6,PT ALCAZ,INC,0
 bcfb2850a52e,6,RATB-ETA - Autobaza Militari,ACC,0
 7fae7c4c6ed6,6,RATB-ETA - Autobaza Militari,INC,0
-a87d8407d52e,2,ALMO,INC,0
-756f4a907cf7,2,Ziduri Mosi,INC,0
-9afca2cf2916,4,Izvorul Cosbuc,INC,0
+a87d8407d52e,2,ALMO,INC,2
+756f4a907cf7,2,Ziduri Mosi,INC,2
+ac5dd27c74c7,2,3 Colentina,INC,2
+19ca90d44c33,4,17 Dolhasca,ACC,1
+adebb393367d,4,2 Oltenitei,ACC,1
+6d7722672e35,4,2 Oltenitei,INC,1
+cb3f9c776843,4,5 Oltenita,ACC,1
+63a4b9532e21,4,5 Oltenita,INC,1
+acff2c091747,4,Complex Comercial,ACC,1
+41161833b5b1,4,Complex Comercial,INC,1
+6a23f1c0d423,4,1 Oltenita Placare,ACC,0
+9684cc095928,4,1 Oltenita Placare,INC,0
+51649292e6cb,4,Sala Polivalenta,ACC,0
+d2f2df970cf0,4,Sala Polivalenta,INC,0
+a904183b1694,5,1 Drumul Sarii,ACC,1
+d778f08186e3,2,Judetului,INC,1
+80c5385c2cf7,4,Observator Astronomic,ACC,0
+57022bd532f3,4,Observator Astronomic,INC,0
+23ac75a30220,4,SC Conexir Roell Group SA,ACC,0
+67407dda78f1,4,SC Conexir Roell Group SA,INC,0
+2d3078a2759f,4,Scoala Gimnaziala Nr.190,ACC,0
+f6957ff90d27,4,Scoala Gimnaziala Nr.190,INC,0
+b53810569b79,2,4 Cheile Zanoagei,ACC,1
+6f1e42677384,2,5 Colentina,ACC,1
+eb380ac3c708,2,5 Colentina,INC,1
+35cc6ce579c3,2,4 Colentina,INC,1
+5fdcf67b35d3,2,5 Lacul Tei,INC,1
+b7c4628a59f7,2,Luncsoara,INC,1
+14ac32b27918,2,Opanez,INC,1
+e53f30359014,6,3 Dreptății - Partial,INC,0
+a9f5b0a928de,2,Ramuri Tei,ACC,1
+bd5a622d1e2c,2,Ramuri Tei,INC,1
+0cba52cffb01,2,3 Cheile Zanoagei,INC,1
+6718ef42d8e7,4,4 Nitu Vasile - Partial,ACC,0
+92ceb6eeec8f,4,Posta,ACC,0
+0edc18aeb951,4,Posta,INC,0
