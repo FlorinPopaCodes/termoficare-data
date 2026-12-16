@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-17T00:30:09",
+  "scraped_at": "2026-12-17T01:30:09",
   "status": "ok",
   "outages": [
     {
@@ -2646,6 +2646,18 @@
     },
     {
       "sector": 4,
+      "pt_name": "9 Brâncoveanu",
+      "blocks": 4,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-17T10:00",
+      "on_time_probability": 0.383,
+      "basis_n": 81,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Secuilor - bl. B46 • Str Sg. Gheorghe Tache - bl. B41, B43, B44"
+    },
+    {
+      "sector": 4,
       "pt_name": "2 Vacaresti",
       "blocks": 21,
       "service": "Oprire ACC/INC",
@@ -2910,6 +2922,18 @@
       "basis_n": 59,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Botorani - bl. V44, V50, V57, V49, V51 • Cal 13 Septembrie - bl. V53, V54, V47, V46, V45 • Drm Sării - bl. V58, V60, V55 • Str Năbucului - bl. V59"
+    },
+    {
+      "sector": 6,
+      "pt_name": "SC 4/3 -MODULE TERMICE - Partial",
+      "blocks": 2,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie racord primar",
+      "estimated_restore": "2026-12-17T23:30",
+      "on_time_probability": 0.2,
+      "basis_n": 45,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Drumul Taberei - bl. F3 • Ale Poiana Muntelui - bl.OD3,Liceu Antim Ivireanu"
     },
     {
       "sector": 6,
