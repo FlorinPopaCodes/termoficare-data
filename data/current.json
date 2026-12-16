@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-16T15:45:12",
+  "scraped_at": "2026-12-16T16:00:08",
   "status": "ok",
   "outages": [
     {
@@ -15,6 +15,18 @@
       "basis_n": 63,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Gării de Nord - bl. A, C • Cal Griviţei - bl. 139 • Str Atelierului -"
+    },
+    {
+      "sector": 2,
+      "pt_name": "5 Colentina - Partial",
+      "blocks": 3,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
+      "estimated_restore": "2026-12-17T15:30",
+      "on_time_probability": 0.493,
+      "basis_n": 11907,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Şos Colentina - bl. OD44, R13, OD45"
     },
     {
       "sector": 2,
@@ -3099,18 +3111,6 @@
     },
     {
       "sector": 6,
-      "pt_name": "ISCH",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie în punctul termic pe circuitul primar",
-      "estimated_restore": "2026-12-16T16:30",
-      "on_time_probability": 0.41,
-      "basis_n": 100,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Spl Independenţei - bl. ISCH"
-    },
-    {
-      "sector": 6,
       "pt_name": "SC 4/3 -MODULE TERMICE",
       "blocks": 16,
       "service": "Oprire ACC/INC",
@@ -3127,7 +3127,7 @@
       "blocks": 6,
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-16T17:30",
+      "estimated_restore": "2026-12-16T18:30",
       "on_time_probability": 0.433,
       "basis_n": 30,
       "basis_bucket": "pt_cause_slip",
