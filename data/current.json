@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-16T14:00:08",
+  "scraped_at": "2026-12-16T14:15:07",
   "status": "ok",
   "outages": [
     {
@@ -10,7 +10,7 @@
       "blocks": 4,
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-16T15:00",
+      "estimated_restore": "2026-12-16T19:30",
       "on_time_probability": 0.429,
       "basis_n": 63,
       "basis_bucket": "pt_cause_slip",
@@ -27,18 +27,6 @@
       "basis_n": 2430,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Ion Câmpineanu - Bl. 3, 6, 4, 5, 6A"
-    },
-    {
-      "sector": 1,
-      "pt_name": "Radu Beller - Partial",
-      "blocks": 5,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-16T15:00",
-      "on_time_probability": 0.385,
-      "basis_n": 26,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str George Călinescu - bl. 19A, 20B, 20A • Str Constantin D. Aricescu - bl. 21, 20"
     },
     {
       "sector": 2,
@@ -63,18 +51,6 @@
       "basis_n": 45,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Vidin - bl.59, 58 Bis, 54, 57, 58, 55, 53, 56 • Str Gheorghe Ţiţeica - bl.54Bis, 52Bis, 56BIS • Str Zambilelor - bl.62; TEI"
-    },
-    {
-      "sector": 2,
-      "pt_name": "5 Colentina - Partial",
-      "blocks": 3,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-16T14:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Şos Colentina - bl. OD44, R13, OD45"
     },
     {
       "sector": 2,
@@ -1155,18 +1131,6 @@
       "basis_n": 23,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Mizil - bl. G17,C1, 3 • Str Prevederii - bl. G15,G16"
-    },
-    {
-      "sector": 3,
-      "pt_name": "2 Baia de Arama - Partial",
-      "blocks": 3,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum - Bd.Basarabia",
-      "estimated_restore": "2026-12-16T14:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Bld Basarabia - bl. A,G7, G7bis"
     },
     {
       "sector": 3,
@@ -3183,15 +3147,15 @@
     },
     {
       "sector": 6,
-      "pt_name": "SC 4/3 -MODULE TERMICE - Partial",
-      "blocks": 5,
+      "pt_name": "SC 4/3 -MODULE TERMICE",
+      "blocks": 16,
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie racord primar",
       "estimated_restore": "2026-12-16T23:30",
-      "on_time_probability": 0.2,
-      "basis_n": 45,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Drumul Taberei - bl. OS4, GIIB4/4, GIIB4/5, F3 • Ale Poiana Muntelui - bl.OD3"
+      "on_time_probability": 0.415,
+      "basis_n": 11099,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Drumul Taberei - bl. OS2, OS4, GIIB4/3, GIIB4/4, GIIB4/5, F3 • Str Braşov - bl. OD1, Z132A, Z132B • Ale Poiana Muntelui - bl.OD3 • Str Crinul de Pădure - bl. G5, G6, G7, F2"
     },
     {
       "sector": 6,
@@ -3204,18 +3168,6 @@
       "basis_n": 30,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Int Jarului - bl. 52, M27 • Str Apusului - bl. 42, M26 • Bld Iuliu Maniu - bl. 40, 41"
-    },
-    {
-      "sector": 6,
-      "pt_name": "6 Roșia Montană - Partial",
-      "blocks": 1,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-16T13:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Bld Uverturii - bl. O15"
     },
     {
       "sector": 6,
