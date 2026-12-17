@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-17T09:45:10",
+  "scraped_at": "2026-12-17T10:00:10",
   "status": "ok",
   "outages": [
     {
@@ -27,6 +27,18 @@
       "basis_n": 51,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Paharnicului - imob.Nr.2, 4, 3 • Int Anda Călugăreanu - imob.Nr. 1 • Str Clucerului - bl. 49, imob. Nr. 21C, 27, 23A • Bld Ion Mihalache - bl. 52, 41, 45, 44A1, 44A2, 44B, 41, imob Nr.66 • Str Serdarului - bl. 46A, 46B, 47, 48 • Str Radu Boiangiu - bl.42"
+    },
+    {
+      "sector": 2,
+      "pt_name": "5 Lacul Tei",
+      "blocks": 12,
+      "service": "Oprire ACC/INC",
+      "cause": "Deblindare si reintregire tronson magistrală retea primară.",
+      "estimated_restore": "2026-12-18T23:30",
+      "on_time_probability": 0.374,
+      "basis_n": 1370,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Tuzla - bl.11, 11A • Str Grigore C. Moisil - bl.9, 10, 8, 6A, 6 • Bld Lacul Tei - bl.5A2, 5, 5A1, 4, 6B"
     },
     {
       "sector": 2,
@@ -1364,7 +1376,7 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
       "estimated_restore": null,
-      "zone_raw": "• Bld Unirii - bl. J1, J3B, J4, J2, J3A • Pţa Alba Iulia - bl. I6, I7"
+      "zone_raw": "• Bld Unirii - bl. J1, J3B, J4, J2, J3A • Str Lucian Blaga - bl. J5 • Pţa Alba Iulia - bl. I6, I7"
     },
     {
       "sector": 3,
