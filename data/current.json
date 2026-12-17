@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-17T19:15:07",
+  "scraped_at": "2026-12-17T19:30:07",
   "status": "ok",
   "outages": [
     {
@@ -276,6 +276,15 @@
       "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Doamna Ghica - bl.62 • Str Deva - imob. Nr. 5, 7, 3 • Str Trei Scaune - imob. Nr. 4, 7, 9, 11, 13, 17, 19, 21, 12 • Str Oradea - imob. Nr.5, 16, 54, 52, 56, 66 • Str Odorhei - imob. Nr. 12, 16, 60, 62, 64, • Şos Colentina - bl.10, 9A,9B, 9C"
+    },
+    {
+      "sector": 2,
+      "pt_name": "7 Doamna Ghica",
+      "blocks": 3,
+      "service": "Deficienta INC",
+      "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
+      "estimated_restore": null,
+      "zone_raw": "• Str Sinaia - bl. 16 sc. A-B • Str Pâncota - bl.14, 16 sc. 3-4-5; 15"
     },
     {
       "sector": 2,
@@ -3104,9 +3113,9 @@
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - Aleea Poiana Sibiului",
       "estimated_restore": "2026-12-17T19:30",
-      "on_time_probability": 0.136,
-      "basis_n": 22,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Drumul Taberei - bl. C2,T8 • Ale Poiana Sibiului - bl. C4, C5 • Str Sibiu - bl. E1, E2, E3, T9"
     }
   ]
