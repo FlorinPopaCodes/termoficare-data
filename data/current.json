@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-17T15:30:08",
+  "scraped_at": "2026-12-17T15:45:08",
   "status": "ok",
   "outages": [
     {
@@ -1258,10 +1258,10 @@
       "blocks": 26,
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie circuit primar in punctul termic",
-      "estimated_restore": "2026-12-17T15:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-17T19:30",
+      "on_time_probability": 0.455,
+      "basis_n": 3820,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Tudor Gheorghe Bogdan - bl. 21G, 21, 21F, 20B, 20B1, 20A, 22C, • Str Istriei - bl. 21E, 21C, 21D, • Str Danubiu - bl. 20E, 17, 20H, 20G • Bld Râmnicu Sărat - bl. 21B, 21A, 16, 20, 20J • Str Râmnicu Vâlcea - bl. 20C, 23, 22A, 20D, 22B, 16, 17"
     },
     {
