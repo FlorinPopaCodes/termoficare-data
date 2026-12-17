@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-17T06:00:08",
+  "scraped_at": "2026-12-17T06:45:11",
   "status": "ok",
   "outages": [
     {
@@ -2886,6 +2886,18 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Dimitrie Cantemir - bl. P1, P2, P3 • Str Bibescu Vodă - bl. P4, P5, P5A"
+    },
+    {
+      "sector": 5,
+      "pt_name": "6 Chirigiu",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-17T12:00",
+      "on_time_probability": 0.413,
+      "basis_n": 75,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Progresului - bl. 5A"
     },
     {
       "sector": 6,
