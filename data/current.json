@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-17T18:00:07",
+  "scraped_at": "2026-12-17T18:30:09",
   "status": "ok",
   "outages": [
     {
@@ -23,9 +23,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie circuit primar",
       "estimated_restore": "2026-12-17T18:30",
-      "on_time_probability": 0.469,
-      "basis_n": 9934,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Carol Knappe -"
     },
     {
@@ -498,15 +498,15 @@
     },
     {
       "sector": 2,
-      "pt_name": "13 Lacul Tei",
-      "blocks": 11,
+      "pt_name": "3 Stefan cel Mare",
+      "blocks": 18,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-17T23:30",
-      "on_time_probability": 0.34,
-      "basis_n": 100,
+      "on_time_probability": 0.353,
+      "basis_n": 51,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Grigore C. Moisil - bl. 13B, 7B, 7 • Bld Lacul Tei - bl. 14, 15A, 18, 16, 17, 13A, imob. nr.89-91, 77 • Str Opanez - bl.15B"
+      "zone_raw": "• Şos Ştefan cel Mare - bl. 30A, 30B, 27A, 27, 26A, 26, 24A, 24B, 26 • Str Vasile Lascăr - bl. 31A, 31B; imobil 203 • Str Tunari - bl. 24C, 24D • Str Serg. Năstase Pamfil - bl. 29, 32; imobil 38 • Str Ghiocei - bl. 30C"
     },
     {
       "sector": 2,
@@ -1233,18 +1233,6 @@
     },
     {
       "sector": 3,
-      "pt_name": "3 Labirint",
-      "blocks": 7,
-      "service": "Oprire ACC/INC",
-      "cause": "Izolare bretea pentru executie lucrari de \"Modernizarea de termoficare a Municipiului Bucuresti\"",
-      "estimated_restore": "2026-12-18T23:30",
-      "on_time_probability": 0.182,
-      "basis_n": 439,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Matei Basarab - bl. 119bis, L121, L118A, L116A • Str Labirint - bl. L117, L119, L117bis"
-    },
-    {
-      "sector": 3,
       "pt_name": "1 Labirint",
       "blocks": 5,
       "service": "Oprire ACC/INC",
@@ -1254,18 +1242,6 @@
       "basis_n": 448,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Matei Basarab - bl. L111A, L109, L108, L109bis, L110"
-    },
-    {
-      "sector": 3,
-      "pt_name": "4 Labirint",
-      "blocks": 5,
-      "service": "Oprire ACC/INC",
-      "cause": "Izolare bretea pentru executie lucrari de \"Modernizarea de termoficare a Municipiului Bucuresti\"",
-      "estimated_restore": "2026-12-18T23:30",
-      "on_time_probability": 0.533,
-      "basis_n": 448,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Matei Basarab - bl. L112, L112A, L113A, L113 • Str Traian - bl. L112B"
     },
     {
       "sector": 3,
@@ -1341,6 +1317,15 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
       "estimated_restore": null,
       "zone_raw": "• Str Complexului - bl. 40, 41 • Bld Camil Ressu - bl. 56, 57, 57A, 58, 58A, 58B, 56A"
+    },
+    {
+      "sector": 3,
+      "pt_name": "3 Labirint",
+      "blocks": 7,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
+      "estimated_restore": null,
+      "zone_raw": "• Str Matei Basarab - bl. 119bis, L121, L118A, L116A • Str Labirint - bl. L117, L119, L117bis"
     },
     {
       "sector": 3,
@@ -1881,6 +1866,15 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
       "estimated_restore": null,
       "zone_raw": "• Bld Mircea Vodă - bl. M11, M14, M20bis, M9,M8, M1, M21, M22, M6, M20 • Str Panait Cerna - bl. M5 • Spl Unirii - bl. M3, M4, M12, M19, M10, M15, M7, M18, M16, M13"
+    },
+    {
+      "sector": 3,
+      "pt_name": "4 Labirint",
+      "blocks": 5,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
+      "estimated_restore": null,
+      "zone_raw": "• Str Matei Basarab - bl. L112, L112A, L113A, L113 • Str Traian - bl. L112B"
     },
     {
       "sector": 3,
