@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-17T20:30:08",
+  "scraped_at": "2026-12-17T21:00:07",
   "status": "ok",
   "outages": [
     {
@@ -2939,6 +2939,15 @@
       "zone_raw": "• Str Mocăncuţei - Imobil nr.12 • Bld Gheorghe Şincai - bl. 2, 4 • Str Tineretului - bl 5,Z1 • Str Trestiana - bl. 3 • Str Constantin Rădulescu-Motru - bl. 1, 35 • Str Cuza Vodă - bl. 37A"
     },
     {
+      "sector": 5,
+      "pt_name": "Tribunal",
+      "blocks": 7,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
+      "estimated_restore": null,
+      "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
+    },
+    {
       "sector": 6,
       "pt_name": "SC 7/2 - MODULE TERMICE - Partial",
       "blocks": 1,
@@ -2954,7 +2963,7 @@
       "sector": 6,
       "pt_name": "10 Liniei",
       "blocks": 9,
-      "service": "Deficienta ACC/INC",
+      "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
       "estimated_restore": "2026-12-17T23:30",
       "on_time_probability": 0.444,
@@ -2966,7 +2975,7 @@
       "sector": 6,
       "pt_name": "PT ALCAZ",
       "blocks": 3,
-      "service": "Deficienta ACC/INC",
+      "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
       "estimated_restore": "2026-12-17T23:30",
       "on_time_probability": 0.438,
