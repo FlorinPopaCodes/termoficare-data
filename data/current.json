@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-17T13:30:07",
+  "scraped_at": "2026-12-17T13:45:07",
   "status": "ok",
   "outages": [
     {
@@ -411,54 +411,6 @@
       "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Piatra Mare - bl.5, 6 ,7, 9, 11 • Str Maior Vasile Băcilă - bl.2, 3, 4 • Str Răscoala 1907 - bl.1, 8, 12, 13, 14, 15"
-    },
-    {
-      "sector": 2,
-      "pt_name": "1 Cheile Zanoagei",
-      "blocks": 19,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametrii pentru livrare apa calda si incalzire",
-      "estimated_restore": "2026-12-17T23:30",
-      "on_time_probability": 0.222,
-      "basis_n": 158,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Cristea Mateescu - bl.T4A, T6A, T4B • Str Petre Antonescu - bl.T3A, T3B, T3C • Str Grigore Ionescu - bl.T8A, T7A , T7B, T7C, T6B • Str Brebu - bl.T9B, T9A, T10, T11, T5 • Str Oteşani - bl.T1, T2, T8B"
-    },
-    {
-      "sector": 2,
-      "pt_name": "2 Cheile Zanoagei",
-      "blocks": 23,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametrii pentru livrare apa calda si incalzire",
-      "estimated_restore": "2026-12-17T23:30",
-      "on_time_probability": 0.279,
-      "basis_n": 104,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Alexandru cel Bun - bl.T21A, T19A, T16; T18, T17A, T21B, T17B, T19B; T20, T22 ; • Str Cristea Mateescu - bl.T15C,T15A,T15B • Str Grigore Ionescu - bl.T26, T14, T13, T28, T27 , T25 • Str Oteşani - bl.T23A, T24A, T24, T23B"
-    },
-    {
-      "sector": 2,
-      "pt_name": "4 Cheile Zanoagei",
-      "blocks": 26,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametrii pentru livrare apa calda si incalzire",
-      "estimated_restore": "2026-12-17T23:30",
-      "on_time_probability": 0.223,
-      "basis_n": 166,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Alexandru cel Bun - BL.T61; T50 sc.1 • Str Deleni - bl.T69, T65, T63; T66, T74, T64 • Str Grigore Ionescu - bl.T71, T75, T72, T59, T60, T73 • Str Maica Domnului - bl.T56, T57, T58, T54, T55, T52, T53, T51, T50 sc.2 • Str Oteşani - bl.T70, T68, T67, T62"
-    },
-    {
-      "sector": 2,
-      "pt_name": "5 Colentina",
-      "blocks": 18,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametrii pentru livrare apa calda si incalzire",
-      "estimated_restore": "2026-12-17T23:30",
-      "on_time_probability": 0.434,
-      "basis_n": 3008,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Petre Antonescu - Bl. OD51 • Str Ion Berindei - bl.60, 3; OD18; OD21B, OD21A, OD17,OD16 ;OD21C, 20; • Şos Colentina - bl.59, OD44, OD18, R12, OD46, R14, R11, R13, OD45, 83"
     },
     {
       "sector": 2,
@@ -2922,18 +2874,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "Spinis - Partial",
-      "blocks": 24,
-      "service": "Oprire ACC",
-      "cause": "Conducta acc sparat bi. 49",
-      "estimated_restore": "2026-12-17T13:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Spiniş - bl. 19, 24, 43, 45, 48, 104, 105 • Str Râul Şoimului - bl. 25, 26, 27, 28, 46, 47, 49 • Str Grădiştea - bl. 101 • Drm Găzarului - bl. 18, 21, 22, 50 • Str Tătuleşti - bl. 44, 98, 100A, 100B, 103"
-    },
-    {
-      "sector": 4,
       "pt_name": "5 Zona II - Partial",
       "blocks": 4,
       "service": "Oprire INC",
@@ -3336,39 +3276,15 @@
     },
     {
       "sector": 6,
-      "pt_name": "1/1 - Partial",
-      "blocks": 8,
+      "pt_name": "1/1",
+      "blocks": 19,
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - Aleea Poiana Sibiului",
-      "estimated_restore": "2026-12-17T15:00",
-      "on_time_probability": 0.136,
-      "basis_n": 22,
+      "estimated_restore": "2026-12-17T19:30",
+      "on_time_probability": 0.342,
+      "basis_n": 38,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Drumul Taberei - bl. C2, T8 • Ale Poiana Sibiului - bl. C4, C5 • Str Sibiu - bl. E1, E2, E3, T9"
-    },
-    {
-      "sector": 6,
-      "pt_name": "SC 3/3 -MODULE TERMICE - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie în modulul termic pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-17T14:00",
-      "on_time_probability": 0.6,
-      "basis_n": 40,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Sănduleşti - bl. C1"
-    },
-    {
-      "sector": 6,
-      "pt_name": "6/8 - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Inlocuire bucla contorizare",
-      "estimated_restore": "2026-12-17T13:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Bozieni - bl. 833"
+      "zone_raw": "• Str Mihaela Ruxandra Marcu - bl. C7,107,108 • Str Drumul Taberei - bl. C2,T8 • Ale Poiana Sibiului - bl. MC1, MC2, C4, E25, C5 • Bld Timişoara - bl. 106A, 106B, C6 • Str Sibiu - bl. E1, E2, E3, T9"
     },
     {
       "sector": 6,
