@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-17T10:45:08",
+  "scraped_at": "2026-12-17T11:30:09",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "CAROL KNAPPE",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie circuit primar",
+      "estimated_restore": "2026-12-17T18:30",
+      "on_time_probability": 0.469,
+      "basis_n": 9934,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Carol Knappe -"
+    },
     {
       "sector": 1,
       "pt_name": "150 Grivita",
@@ -126,18 +138,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "3 Stefan cel Mare",
-      "blocks": 18,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie în punctul termic pe circuitul primar",
-      "estimated_restore": "2026-12-17T11:00",
-      "on_time_probability": 0.5,
-      "basis_n": 88,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Şos Ştefan cel Mare - bl. 30A, 30B, 27A, 27, 26A, 26, 24A, 24B, 26 • Str Vasile Lascăr - bl. 31A, 31B; imobil 203 • Str Tunari - bl. 24C, 24D • Str Serg. Năstase Pamfil - bl. 29, 32; imobil 38 • Str Ghiocei - bl. 30C"
-    },
-    {
-      "sector": 2,
       "pt_name": "21 Pantelimon",
       "blocks": 17,
       "service": "Oprire ACC",
@@ -150,15 +150,15 @@
     },
     {
       "sector": 2,
-      "pt_name": "Mecanica Fina",
-      "blocks": 9,
+      "pt_name": "Mecanica Fina - Partial",
+      "blocks": 2,
       "service": "Oprire ACC",
       "cause": "Înlocuire conducta pe circuitul de apă caldă de consum bl.G1-G3",
       "estimated_restore": "2026-12-17T17:30",
       "on_time_probability": 0.374,
       "basis_n": 1370,
       "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Popa Lazăr - bl. Aversa • Şos Pantelimon - bl. P2, 5D, 5C, 5A, 5B, • Bld Ferdinand I - bl. E1- E4, G1- G3, imob.Nr.125"
+      "zone_raw": "• Bld Ferdinand I - bl. G1- G3"
     },
     {
       "sector": 2,
@@ -2889,18 +2889,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "9 Brâncoveanu",
-      "blocks": 4,
-      "service": "Oprire ACC/INC",
-      "cause": "Lucrari in punctul termic",
-      "estimated_restore": "2026-12-17T12:00",
-      "on_time_probability": 0.4,
-      "basis_n": 25,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Secuilor - bl. B46 • Str Sg. Gheorghe Tache - bl. B41, B43, B44"
-    },
-    {
-      "sector": 4,
       "pt_name": "5 Zona II - Partial",
       "blocks": 4,
       "service": "Oprire INC",
@@ -3243,6 +3231,18 @@
     },
     {
       "sector": 5,
+      "pt_name": "3 Sălaj",
+      "blocks": 7,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie în punctul termic pe circuitul primar",
+      "estimated_restore": "2026-12-17T15:00",
+      "on_time_probability": 0.596,
+      "basis_n": 94,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Petre Păun - bl. 69D, 69C • Şos Sălaj - bl. 68, 69A 69B • Str Sg. Turturică - bl. 70A, 70B"
+    },
+    {
+      "sector": 5,
       "pt_name": "Tribunal",
       "blocks": 7,
       "service": "Oprire ACC/INC",
@@ -3288,6 +3288,30 @@
       "basis_n": 75,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Progresului - bl. 5A"
+    },
+    {
+      "sector": 6,
+      "pt_name": "MILITARI - 6 Placare",
+      "blocks": 8,
+      "service": "Oprire ACC/INC",
+      "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la punctul termic",
+      "estimated_restore": "2026-12-17T14:00",
+      "on_time_probability": 0.299,
+      "basis_n": 1445,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Bld Iuliu Maniu - bl. D3, D4, D5, D6, R1, R2, 21P"
+    },
+    {
+      "sector": 6,
+      "pt_name": "J Giulești - Partial",
+      "blocks": 1,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - apartine asociatiei .",
+      "estimated_restore": "2026-12-17T19:30",
+      "on_time_probability": 0.367,
+      "basis_n": 30,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Constructorilor - bl. H1"
     },
     {
       "sector": 6,
@@ -3420,90 +3444,6 @@
       "basis_n": 3737,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Valea Cascadelor - bl. F1, G2, H3, 13, bloc locuinte Valea Cascadelor nr. 15"
-    },
-    {
-      "sector": 6,
-      "pt_name": "MILITARI - 6 Placare",
-      "blocks": 8,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar - (Bd.Iuliu Maniu)",
-      "estimated_restore": "2026-12-17T23:30",
-      "on_time_probability": 0.299,
-      "basis_n": 1445,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Iuliu Maniu - bl. D3, D4, D5, D6, R1, R2, 21P"
-    },
-    {
-      "sector": 6,
-      "pt_name": "Ansamblul QUADRA PLACE I",
-      "blocks": 11,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar - (Bd.Iuliu Maniu)",
-      "estimated_restore": "2026-12-17T23:30",
-      "on_time_probability": 0.299,
-      "basis_n": 1445,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Fabricii - Ansamblu Rezidențial"
-    },
-    {
-      "sector": 6,
-      "pt_name": "S.C. AMA (ELMEF PROD)",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar - (Bd.Iuliu Maniu)",
-      "estimated_restore": "2026-12-17T23:30",
-      "on_time_probability": 0.299,
-      "basis_n": 1445,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Iuliu Maniu - Instituție"
-    },
-    {
-      "sector": 6,
-      "pt_name": "UM 02296",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar - (Bd.Iuliu Maniu)",
-      "estimated_restore": "2026-12-17T23:30",
-      "on_time_probability": 0.299,
-      "basis_n": 1445,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Iuliu Maniu -"
-    },
-    {
-      "sector": 6,
-      "pt_name": "Campus Studenți Noul Local UPB",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar - (Bd.Iuliu Maniu)",
-      "estimated_restore": "2026-12-17T23:30",
-      "on_time_probability": 0.299,
-      "basis_n": 1445,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Spl Independenţei - Instituție"
-    },
-    {
-      "sector": 6,
-      "pt_name": "Liceul Teoretic \"Tudor Vladimirescu\"",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar - (Bd.Iuliu Maniu)",
-      "estimated_restore": "2026-12-17T23:30",
-      "on_time_probability": 0.299,
-      "basis_n": 1445,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Iuliu Maniu - Instituție"
-    },
-    {
-      "sector": 6,
-      "pt_name": "Liceul Mircea Eliade",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar - (Bd.Iuliu Maniu)",
-      "estimated_restore": "2026-12-17T23:30",
-      "on_time_probability": 0.299,
-      "basis_n": 1445,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Spl Independenţei - Instituție"
     }
   ]
 }
