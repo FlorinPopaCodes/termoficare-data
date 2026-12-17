@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-17T22:30:09",
+  "scraped_at": "2026-12-17T22:45:09",
   "status": "ok",
   "outages": [
     {
@@ -1074,18 +1074,6 @@
     },
     {
       "sector": 3,
-      "pt_name": "1 Labirint",
-      "blocks": 5,
-      "service": "Oprire ACC/INC",
-      "cause": "Izolare bretea pentru executie lucrari de \"Modernizarea de termoficare a Municipiului Bucuresti\"",
-      "estimated_restore": "2026-12-18T23:30",
-      "on_time_probability": 0.533,
-      "basis_n": 448,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Matei Basarab - bl. L111A, L109, L108, L109bis, L110"
-    },
-    {
-      "sector": 3,
       "pt_name": "3 Tomis",
       "blocks": 19,
       "service": "Deficienta INC",
@@ -1290,6 +1278,15 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
       "estimated_restore": null,
       "zone_raw": "• Spl Unirii - 443"
+    },
+    {
+      "sector": 3,
+      "pt_name": "1 Labirint",
+      "blocks": 5,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
+      "estimated_restore": null,
+      "zone_raw": "• Str Matei Basarab - bl. L111A, L109, L108, L109bis, L110"
     },
     {
       "sector": 3,
@@ -2940,7 +2937,7 @@
       "pt_name": "10 Liniei",
       "blocks": 9,
       "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-17T23:30",
       "on_time_probability": 0.444,
       "basis_n": 36,
