@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-17T18:30:09",
+  "scraped_at": "2026-12-17T18:45:09",
   "status": "ok",
   "outages": [
     {
@@ -111,18 +111,6 @@
       "basis_n": 1370,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Tuzla - bl.11, 11A • Str Grigore C. Moisil - bl.9, 10, 8, 6A, 6 • Bld Lacul Tei - bl.5A2, 5, 5A1, 4, 6B"
-    },
-    {
-      "sector": 2,
-      "pt_name": "Bl.100",
-      "blocks": 1,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie circuit primar",
-      "estimated_restore": "2026-12-17T23:30",
-      "on_time_probability": 0.628,
-      "basis_n": 43,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Şos Pantelimon - bl. 100"
     },
     {
       "sector": 2,
@@ -3192,18 +3180,6 @@
       "basis_n": 22,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Drumul Taberei - bl. C2,T8 • Ale Poiana Sibiului - bl. C4, C5 • Str Sibiu - bl. E1, E2, E3, T9"
-    },
-    {
-      "sector": 6,
-      "pt_name": "SC 4/3 -MODULE TERMICE - Partial",
-      "blocks": 6,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie racord primar",
-      "estimated_restore": "2026-12-17T23:30",
-      "on_time_probability": 0.374,
-      "basis_n": 3737,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Drumul Taberei - bl. OS4, GIIB4/4, GIIB4/5, F3 modul 1 • Ale Poiana Muntelui - bl.OD3, Liceul Sf. Antim Ivireanu"
     }
   ]
 }
