@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-17T19:30:07",
+  "scraped_at": "2026-12-17T19:45:08",
   "status": "ok",
   "outages": [
     {
@@ -3111,11 +3111,11 @@
       "pt_name": "1/1 - Partial",
       "blocks": 8,
       "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - Aleea Poiana Sibiului",
-      "estimated_restore": "2026-12-17T19:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - in incarcare si probe",
+      "estimated_restore": "2026-12-17T22:30",
+      "on_time_probability": 0.136,
+      "basis_n": 22,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Drumul Taberei - bl. C2,T8 • Ale Poiana Sibiului - bl. C4, C5 • Str Sibiu - bl. E1, E2, E3, T9"
     }
   ]
