@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-17T15:00:07",
+  "scraped_at": "2026-12-17T15:30:08",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "Ct Baneasa agronomi - Partial",
+      "blocks": 1,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie canal distanta pe circuitul apa calda de consum/Centrala Termica Baneasa Agronom.",
+      "estimated_restore": "2026-12-18T20:30",
+      "on_time_probability": 0.469,
+      "basis_n": 9934,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Ale Someşul Rece - Bl 8,sc 1,2,3,4,5"
+    },
     {
       "sector": 1,
       "pt_name": "CAROL KNAPPE",
@@ -1206,18 +1218,6 @@
     },
     {
       "sector": 3,
-      "pt_name": "4 Theodor Speranţia",
-      "blocks": 32,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie pe circuitul de apa calda de consum,bl.D1",
-      "estimated_restore": "2026-12-17T15:30",
-      "on_time_probability": 0.437,
-      "basis_n": 87,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Voroneţ - bl. A15+A15bis, A22, D8, D7, D6, D5A, D4, D5, D2, D3, D1 • Str Meşterul Manole - bl. D17, D10, D9, D11, D15 • Str Negoiu - bl. D18, D16, D14, D12 • Str Ion Păunescu-Paltin - bl. D13 • Str Dristorului - bl. A21, B14, A23, B13, A20, B7, B14, B20 • Int Arenei - bl. B2, B3"
-    },
-    {
-      "sector": 3,
       "pt_name": "3 Labirint",
       "blocks": 7,
       "service": "Oprire ACC/INC",
@@ -1259,9 +1259,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie circuit primar in punctul termic",
       "estimated_restore": "2026-12-17T15:30",
-      "on_time_probability": 0.455,
-      "basis_n": 3820,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Tudor Gheorghe Bogdan - bl. 21G, 21, 21F, 20B, 20B1, 20A, 22C, • Str Istriei - bl. 21E, 21C, 21D, • Str Danubiu - bl. 20E, 17, 20H, 20G • Bld Râmnicu Sărat - bl. 21B, 21A, 16, 20, 20J • Str Râmnicu Vâlcea - bl. 20C, 23, 22A, 20D, 22B, 16, 17"
     },
     {
