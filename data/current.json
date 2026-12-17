@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-17T21:00:07",
+  "scraped_at": "2026-12-17T21:30:08",
   "status": "ok",
   "outages": [
     {
@@ -2989,10 +2989,10 @@
       "blocks": 9,
       "service": "Oprire ACC",
       "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
-      "estimated_restore": "2026-12-17T20:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-17T22:30",
+      "on_time_probability": 0.373,
+      "basis_n": 59,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Giuleşti - bl. Z1, Z2, Z3, OD4 • Str Prunaru - bl. 6, 7, 9, OD5,8"
     },
     {
