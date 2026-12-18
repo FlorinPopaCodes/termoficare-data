@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-18T18:15:11",
+  "scraped_at": "2026-12-18T18:30:08",
   "status": "ok",
   "outages": [
     {
@@ -2920,10 +2920,10 @@
       "blocks": 11,
       "service": "Oprire INC",
       "cause": "Lucrari pe circuitul de incalzire, locatie bl. C50",
-      "estimated_restore": "2026-12-18T15:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-18T19:30",
+      "on_time_probability": 0.365,
+      "basis_n": 2384,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Sergent Major Cara Anghel - bl. C50, C49, C43, C55, C56,C57, C58, B9 • Str Tolbei - bl. C54 • Str Serg. Gheorghe Lăţea - bl. C59 • Str Gârleni - bl. C44"
     }
   ]
