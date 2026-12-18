@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-18T00:00:08",
+  "scraped_at": "2026-12-18T06:00:07",
   "status": "ok",
   "outages": [
     {
@@ -11,8 +11,8 @@
       "service": "Oprire ACC",
       "cause": "Remediere avarie canal distanta pe circuitul apa calda de consum/Centrala Termica Baneasa Agronom.",
       "estimated_restore": "2026-12-18T20:30",
-      "on_time_probability": 0.469,
-      "basis_n": 9934,
+      "on_time_probability": 0.47,
+      "basis_n": 9939,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Rece - Bl 8,sc 1,2,3,4,5"
     },
@@ -327,30 +327,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "ALMO",
-      "blocks": 5,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-18T23:30",
-      "on_time_probability": 0.338,
-      "basis_n": 4737,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Câmpul Moşilor - bl.ALMO4; ALMO5 • Şos Mihai Bravu - bl.ALMO2; ALMO3 • Şos Colentina - bl.ALMO 1"
-    },
-    {
-      "sector": 2,
-      "pt_name": "5 Lacul Tei",
-      "blocks": 12,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-18T23:30",
-      "on_time_probability": 0.316,
-      "basis_n": 225,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Tuzla - bl.11, 11A • Str Grigore C. Moisil - bl.9, 10, 8, 6A, 6 • Bld Lacul Tei - bl.5A2, 5, 5A1, 4, 6B"
-    },
-    {
-      "sector": 2,
       "pt_name": "1 Cheile Zanoagei",
       "blocks": 19,
       "service": "Deficienta INC",
@@ -368,8 +344,8 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-18T23:30",
-      "on_time_probability": 0.279,
-      "basis_n": 104,
+      "on_time_probability": 0.4,
+      "basis_n": 305,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Alexandru cel Bun - bl.T21A, T19A, T16; T18, T17A, T21B, T17B, T19B; T20, T22 ; • Str Cristea Mateescu - bl.T15C,T15A,T15B • Str Grigore Ionescu - bl.T26, T14, T13, T28, T27 , T25 • Str Oteşani - bl.T23A, T24A, T24, T23B"
     },
@@ -387,51 +363,15 @@
     },
     {
       "sector": 2,
-      "pt_name": "4 Colentina",
-      "blocks": 12,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-18T23:30",
-      "on_time_probability": 0.579,
-      "basis_n": 76,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Maşina de Pâine - bl.OD23 • Str Ion Berindei - bl.S22, OD19, OD47 • Str Oteşani - bl.OD53A, OD52-54 • Str Teiul Doamnei - bl. 10 • Şos Colentina - bl.R49, OD42, R15, OD43, R48"
-    },
-    {
-      "sector": 2,
-      "pt_name": "Luncsoara",
-      "blocks": 13,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-18T23:30",
-      "on_time_probability": 0.263,
-      "basis_n": 171,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Deda - bl.48B • Şos Ştefan cel Mare - bl. 46, 45 ,44, 43 • Str Viitorului - bl.49 • Str Luncşoara - bl.48A, 52, 54 • Str Făinari - bl.50 , 51, 53, 55"
-    },
-    {
-      "sector": 2,
       "pt_name": "5 Colentina",
       "blocks": 18,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-18T23:30",
-      "on_time_probability": 0.434,
-      "basis_n": 3008,
+      "on_time_probability": 0.338,
+      "basis_n": 4753,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Petre Antonescu - Bl. OD51 • Str Ion Berindei - bl.60, 3; OD18; OD21B, OD21A, OD17,OD16 ;OD21C, 20; • Şos Colentina - bl.59, OD44, OD18, R12, OD46, R14, R11, R13, OD45, 83"
-    },
-    {
-      "sector": 2,
-      "pt_name": "Ziduri Mosi",
-      "blocks": 7,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-18T23:30",
-      "on_time_probability": 0.364,
-      "basis_n": 55,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Câmpul Moşilor - bl. 2; 1 • Şos Colentina - bl. 4A; 3; 4; 5 • Str Ziduri Moşi - bl. 6"
     },
     {
       "sector": 2,
@@ -2663,8 +2603,8 @@
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
       "estimated_restore": "2026-12-18T15:00",
-      "on_time_probability": 0.465,
-      "basis_n": 6137,
+      "on_time_probability": 0.464,
+      "basis_n": 6154,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Cetatea Veche - bl. 41"
     },
@@ -2675,9 +2615,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie retea primara - Aleea Niculitel nr. 8 -10",
       "estimated_restore": "2026-12-18T23:00",
-      "on_time_probability": 0.406,
-      "basis_n": 32,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.338,
+      "basis_n": 1566,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Slt. p.m. Dragoş Mladinovici - bl. I15 • Ale Terasei - bl. R12A, R12B • Bld Alexandru Obregia - bl. I2A, I2B, I2C, I1, I4, M1, M2, M5, M6, M7, M8, R13A, R13B, R14, Scoala nr.194, Gradinita nr.29 • Str Emil Racoviţă - bl. R1, R18,U1"
     },
     {
@@ -2687,9 +2627,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie retea primara - Aleea Niculitel nr. 8 -10",
       "estimated_restore": "2026-12-18T23:00",
-      "on_time_probability": 0.481,
-      "basis_n": 27,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.38,
+      "basis_n": 1155,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Străduinţei - bl. R4, R20 • Ale Niculiţel - bl. 1, 2, D4, E4, E5, E6, P1, P2 • Str Aliorului - bl. D5, D6 • Str Emil Racoviţă - bl. I11, R3, R21, U2"
     },
     {
@@ -2699,9 +2639,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie retea primara - Aleea Niculitel nr. 8 -10",
       "estimated_restore": "2026-12-18T23:00",
-      "on_time_probability": 0.517,
-      "basis_n": 29,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.38,
+      "basis_n": 1155,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Ornamentului - bl. D7, E8 ,E9 • Ale Râul Târgului - bl. D8, D9 • Ale Râul Sadului - bl. A11, A12, R7 • Str Aliorului - bl. R8"
     },
     {
@@ -2711,9 +2651,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie retea primara - Aleea Niculitel nr. 8 -10",
       "estimated_restore": "2026-12-18T23:00",
-      "on_time_probability": 0.556,
-      "basis_n": 27,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.38,
+      "basis_n": 1155,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Ornamentului - bl. E7 • Ale Râul Sadului - bl. R22 • Str Emil Racoviţă - bl. I13, R6, R9, R23, U3 • Str Turnu Măgurele - bl. A14, A15, S1"
     },
     {
@@ -2723,9 +2663,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie retea primara - Aleea Niculitel nr. 8 -10",
       "estimated_restore": "2026-12-18T23:00",
-      "on_time_probability": 0.571,
-      "basis_n": 28,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.338,
+      "basis_n": 1566,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Slt. p.m. Dragoş Mladinovici - bl. R11, R15, R16, R17 • Str Străduinţei - bl. A197 • Bld Alexandru Obregia - bl. A18, I5"
     },
     {
@@ -2735,9 +2675,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie retea primara - Aleea Niculitel nr. 8 -10",
       "estimated_restore": "2026-12-18T23:00",
-      "on_time_probability": 0.516,
-      "basis_n": 31,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.38,
+      "basis_n": 1155,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Cald - bl. D10, PE5 • Ale Râul Sadului - bl. PE4 • Str Aliorului - bl. A6, A7, A8, A9, A10, S2 • Str Turnu Măgurele - bl. A17, S2 • Ale Ciceu - bl. A113, I66"
     },
     {
@@ -2747,9 +2687,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie retea primara - Aleea Niculitel nr. 8 -10",
       "estimated_restore": "2026-12-18T23:00",
-      "on_time_probability": 0.561,
-      "basis_n": 41,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.38,
+      "basis_n": 1155,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Cald - bl. O2 • Str Aliorului - bl. D13 • Bld Alexandru Obregia - bl. 35, 35A, O1 • Str Turnu Măgurele - bl. A16 • Ale Ciceu - bl. D11, D12, E10"
     },
     {
@@ -2759,9 +2699,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie retea primara - Aleea Niculitel nr. 8 -10",
       "estimated_restore": "2026-12-18T23:00",
-      "on_time_probability": 0.516,
-      "basis_n": 31,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.338,
+      "basis_n": 1566,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Străduinţei - bl. O4 • Str Aliorului - bl. E11, Gradinita 101 Dalmatieni • Bld Alexandru Obregia - bl. O3 • Ale Ciceu - bl. 5B, E12, E13, E14, R10"
     },
     {
@@ -2771,9 +2711,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie retea primara - Aleea Niculitel nr. 8 -10",
       "estimated_restore": "2026-12-18T23:00",
-      "on_time_probability": 0.394,
-      "basis_n": 33,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.338,
+      "basis_n": 1566,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Străduinţei - bl. A3, A4, A5, D2, D3, PE1, R5 • Ale Terasei - bl. A1, A2, D1, E1, E2, E3, PE2, PE3, R2 • Str Emil Racoviţă - bl. I9, R19, U1"
     },
     {
@@ -2924,9 +2864,9 @@
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-18T12:00",
-      "on_time_probability": 0.444,
-      "basis_n": 36,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.352,
+      "basis_n": 2172,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Liniei - BL 15-16 • Str Apusului - CAMIN TELECONSTRUCTIA • Str Vistiernicul Stavrinos - bl. 55, 56 • Str Băbeşti - bl.57, 57A, CAMIN FIROS • Str Trenului - UNITATE MILITARA, Imobil"
     },
     {
@@ -2936,9 +2876,9 @@
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - apartine asociatiei .",
       "estimated_restore": "2026-12-18T19:30",
-      "on_time_probability": 0.367,
-      "basis_n": 30,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.374,
+      "basis_n": 3771,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Bld Constructorilor - bl. H1"
     }
   ]
