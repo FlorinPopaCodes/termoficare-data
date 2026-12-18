@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-18T13:45:08",
+  "scraped_at": "2026-12-18T15:15:07",
   "status": "ok",
   "outages": [
     {
@@ -27,6 +27,18 @@
       "basis_n": 9939,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Rece - Bl 8,sc 1,2,3,4,5"
+    },
+    {
+      "sector": 2,
+      "pt_name": "1 Cheile Zanoagei",
+      "blocks": 19,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare încălzire si apa calda de consum",
+      "estimated_restore": "2026-12-18T23:30",
+      "on_time_probability": 0.222,
+      "basis_n": 158,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Cristea Mateescu - bl.T4A, T6A, T4B • Str Petre Antonescu - bl.T3A, T3B, T3C • Str Grigore Ionescu - bl.T8A, T7A , T7B, T7C, T6B • Str Brebu - bl.T9B, T9A, T10, T11, T5 • Str Oteşani - bl.T1, T2, T8B"
     },
     {
       "sector": 2,
@@ -375,27 +387,15 @@
     },
     {
       "sector": 2,
-      "pt_name": "1 Cheile Zanoagei",
-      "blocks": 19,
+      "pt_name": "4 Cheile Zanoagei",
+      "blocks": 26,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-18T23:30",
-      "on_time_probability": 0.222,
-      "basis_n": 158,
+      "on_time_probability": 0.223,
+      "basis_n": 166,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Cristea Mateescu - bl.T4A, T6A, T4B • Str Petre Antonescu - bl.T3A, T3B, T3C • Str Grigore Ionescu - bl.T8A, T7A , T7B, T7C, T6B • Str Brebu - bl.T9B, T9A, T10, T11, T5 • Str Oteşani - bl.T1, T2, T8B"
-    },
-    {
-      "sector": 2,
-      "pt_name": "7 Doamna Ghica",
-      "blocks": 3,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-18T23:30",
-      "on_time_probability": 0.448,
-      "basis_n": 125,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Sinaia - bl. 16 sc. A-B • Str Pâncota - bl.14, 16 sc. 3-4-5; 15"
+      "zone_raw": "• Str Alexandru cel Bun - BL.T61; T50 sc.1 • Str Deleni - bl.T69, T65, T63; T66, T74, T64 • Str Grigore Ionescu - bl.T71, T75, T72, T59, T60, T73 • Str Maica Domnului - bl.T56, T57, T58, T54, T55, T52, T53, T51, T50 sc.2 • Str Oteşani - bl.T70, T68, T67, T62"
     },
     {
       "sector": 2,
@@ -2648,9 +2648,9 @@
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
       "estimated_restore": "2026-12-18T15:00",
-      "on_time_probability": 0.464,
-      "basis_n": 6154,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Ale Cetatea Veche - bl. 41"
     },
     {
@@ -2883,6 +2883,18 @@
     },
     {
       "sector": 5,
+      "pt_name": "2 din 13 Septembrie - Partial",
+      "blocks": 11,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
+      "estimated_restore": "2026-12-18T20:00",
+      "on_time_probability": 0.503,
+      "basis_n": 6689,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Cal 13 Septembrie - bl. 93, 95, 97, 98, 101, 103, 105, 107, 109, 111 • Str Sabinelor - bl. 113"
+    },
+    {
+      "sector": 5,
       "pt_name": "Tribunal",
       "blocks": 7,
       "service": "Deficienta INC",
@@ -2897,9 +2909,9 @@
       "service": "Oprire ACC",
       "cause": "Avarie subsol bl. 713",
       "estimated_restore": "2026-12-18T14:00",
-      "on_time_probability": 0.414,
-      "basis_n": 11144,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Drumul Taberei - bl.714, 713"
     },
     {
