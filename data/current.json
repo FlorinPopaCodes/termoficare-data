@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-18T20:30:08",
+  "scraped_at": "2026-12-18T22:00:09",
   "status": "ok",
   "outages": [
     {
@@ -82,10 +82,10 @@
       "blocks": 9,
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-18T20:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-18T22:30",
+      "on_time_probability": 0.28,
+      "basis_n": 25,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Măgura Vulturului - bl. 446 • Str Elev Ştefan Ştefănescu - bl.444, 449, 450, 451, 445, 443 • Str Avrig - bl.441,442"
     },
     {
@@ -2889,18 +2889,6 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
-    },
-    {
-      "sector": 6,
-      "pt_name": "10 Liniei",
-      "blocks": 9,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum. (intr. Trenului.)",
-      "estimated_restore": "2026-12-18T20:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Liniei - BL 15-16 • Str Apusului - CAMIN TELECONSTRUCTIA • Str Vistiernicul Stavrinos - bl. 55, 56 • Str Băbeşti - bl.57, 57A, CAMIN FIROS • Str Trenului - UNITATE MILITARA, Imobil"
     }
   ]
 }
