@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-18T17:45:07",
+  "scraped_at": "2026-12-18T18:15:11",
   "status": "ok",
   "outages": [
     {
@@ -387,39 +387,27 @@
     },
     {
       "sector": 2,
-      "pt_name": "ICB",
-      "blocks": 2,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-18T23:30",
-      "on_time_probability": 0.257,
-      "basis_n": 101,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Lacul Tei -"
-    },
-    {
-      "sector": 2,
-      "pt_name": "ALMO",
-      "blocks": 5,
+      "pt_name": "5 Colentina",
+      "blocks": 18,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-18T23:30",
       "on_time_probability": 0.338,
       "basis_n": 4753,
       "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Câmpul Moşilor - bl.ALMO4; ALMO5 • Şos Mihai Bravu - bl.ALMO2; ALMO3 • Şos Colentina - bl.ALMO 1"
+      "zone_raw": "• Ale Petre Antonescu - Bl. OD51 • Str Ion Berindei - bl.60, 3; OD18; OD21B, OD21A, OD17,OD16 ;OD21C, 20; • Şos Colentina - bl.59, OD44, OD18, R12, OD46, R14, R11, R13, OD45, 83"
     },
     {
       "sector": 2,
-      "pt_name": "4 Cheile Zanoagei",
-      "blocks": 26,
+      "pt_name": "Modul Bl. 6 Stefan cel Mare",
+      "blocks": 1,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-18T23:30",
-      "on_time_probability": 0.223,
-      "basis_n": 166,
+      "on_time_probability": 0.425,
+      "basis_n": 40,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Alexandru cel Bun - BL.T61; T50 sc.1 • Str Deleni - bl.T69, T65, T63; T66, T74, T64 • Str Grigore Ionescu - bl.T71, T75, T72, T59, T60, T73 • Str Maica Domnului - bl.T56, T57, T58, T54, T55, T52, T53, T51, T50 sc.2 • Str Oteşani - bl.T70, T68, T67, T62"
+      "zone_raw": "• Şos Ştefan cel Mare - bl.6"
     },
     {
       "sector": 2,
@@ -2899,7 +2887,7 @@
       "blocks": 11,
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-18T20:00",
+      "estimated_restore": "2026-12-18T20:30",
       "on_time_probability": 0.503,
       "basis_n": 6689,
       "basis_bucket": "sector_cause_slip",
@@ -2937,18 +2925,6 @@
       "basis_n": 0,
       "basis_bucket": "overdue",
       "zone_raw": "• Str Sergent Major Cara Anghel - bl. C50, C49, C43, C55, C56,C57, C58, B9 • Str Tolbei - bl. C54 • Str Serg. Gheorghe Lăţea - bl. C59 • Str Gârleni - bl. C44"
-    },
-    {
-      "sector": 6,
-      "pt_name": "J Giulești - Partial",
-      "blocks": 1,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - apartine asociatiei .",
-      "estimated_restore": "2026-12-18T19:30",
-      "on_time_probability": 0.374,
-      "basis_n": 3771,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Constructorilor - bl. H1"
     }
   ]
 }
