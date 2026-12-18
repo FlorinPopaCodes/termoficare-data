@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-18T11:30:08",
+  "scraped_at": "2026-12-18T11:45:08",
   "status": "ok",
   "outages": [
     {
@@ -15,18 +15,6 @@
       "basis_n": 9939,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Şos Nicolae Titulescu - bl. 14-13,"
-    },
-    {
-      "sector": 1,
-      "pt_name": "Av. Sanatescu",
-      "blocks": 9,
-      "service": "Oprire ACC",
-      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de apa calda de consum",
-      "estimated_restore": "2026-12-18T12:00",
-      "on_time_probability": 0.385,
-      "basis_n": 2441,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Mr. Ştefan Sănătescu - Nr.28 Vilă • Ale Lt. Gheorghe Stâlpeanu - bl.1, 2, 3, 4, 5, 6, 7, 8"
     },
     {
       "sector": 1,
