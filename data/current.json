@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-19T10:30:07",
+  "scraped_at": "2026-12-19T11:30:06",
   "status": "ok",
   "outages": [
     {
@@ -2844,6 +2844,30 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
+    },
+    {
+      "sector": 6,
+      "pt_name": "MILITARI - 4 Placare",
+      "blocks": 20,
+      "service": "Oprire INC",
+      "cause": "Lucrări în punctul termic la pompele de circulație",
+      "estimated_restore": "2026-12-19T15:00",
+      "on_time_probability": 0.364,
+      "basis_n": 2386,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Bld Iuliu Maniu - bl. 14M, OD16, 16C, 42S14, 10A • Str Răsăritului - bl. 9M • Ale Zorelelor - bl. 8A, 9A, 10M, 11M, 12M, 13M, 43, 44, 45 • Drm Timonierului - bl. 16A, 40S14 • Str Centurii - bl. 15M, 16B, 41S14,Școala nr.142"
+    },
+    {
+      "sector": 6,
+      "pt_name": "10 Aragonitului",
+      "blocks": 20,
+      "service": "Oprire INC",
+      "cause": "Lucrări în punctul termic la pompele de circulație",
+      "estimated_restore": "2026-12-19T15:00",
+      "on_time_probability": 0.6,
+      "basis_n": 20,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Aleşd - bl. N18, N20, N22, N23, N24 • Str Aragonitului - bl. N17 • Str Apusului - bl. N19, N21 • Str Partiturii - bl. 66 • Str Floare Roşie - bl. 65 • Str Estacadei - bl. 80, 81, 82, N14, N15, N25 • Ale Brădişului - bl. N16 • Str Ghirlandei - bl. 64, 78, 79"
     }
   ]
 }
