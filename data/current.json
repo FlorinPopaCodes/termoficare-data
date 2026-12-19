@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-19T06:00:09",
+  "scraped_at": "2026-12-19T06:30:08",
   "status": "ok",
   "outages": [
     {
@@ -27,18 +27,6 @@
       "basis_n": 101,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Bld Lacul Tei -"
-    },
-    {
-      "sector": 2,
-      "pt_name": "ALMO",
-      "blocks": 5,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare încălzire si apa calda de consum",
-      "estimated_restore": "2026-12-19T10:00",
-      "on_time_probability": 0.476,
-      "basis_n": 63,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Câmpul Moşilor - bl.ALMO4; ALMO5 • Şos Mihai Bravu - bl.ALMO2; ALMO3 • Şos Colentina - bl.ALMO 1"
     },
     {
       "sector": 2,
