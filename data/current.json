@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-19T18:30:08",
+  "scraped_at": "2026-12-19T20:30:07",
   "status": "ok",
   "outages": [
     {
@@ -15,18 +15,6 @@
       "basis_n": 3562,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Rece - Bl 8,sc 1,2,3,4,5"
-    },
-    {
-      "sector": 2,
-      "pt_name": "ICB",
-      "blocks": 2,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare încălzire si apa calda de consum",
-      "estimated_restore": "2026-12-19T23:30",
-      "on_time_probability": 0.257,
-      "basis_n": 101,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Lacul Tei -"
     },
     {
       "sector": 2,
@@ -372,27 +360,39 @@
     },
     {
       "sector": 2,
-      "pt_name": "5 Colentina",
-      "blocks": 18,
+      "pt_name": "ICB",
+      "blocks": 2,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-19T23:30",
-      "on_time_probability": 0.5,
-      "basis_n": 36,
+      "on_time_probability": 0.257,
+      "basis_n": 101,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Petre Antonescu - Bl. OD51 • Str Ion Berindei - bl.60, 3; OD18; OD21B, OD21A, OD17,OD16 ;OD21C, 20; • Şos Colentina - bl.59, OD44, OD18, R12, OD46, R14, R11, R13, OD45, 83"
+      "zone_raw": "• Bld Lacul Tei -"
     },
     {
       "sector": 2,
-      "pt_name": "Modul Bl. 6 Stefan cel Mare",
-      "blocks": 1,
+      "pt_name": "ALMO",
+      "blocks": 5,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-19T23:30",
-      "on_time_probability": 0.507,
-      "basis_n": 6952,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Şos Ştefan cel Mare - bl.6"
+      "on_time_probability": 0.476,
+      "basis_n": 63,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Câmpul Moşilor - bl.ALMO4; ALMO5 • Şos Mihai Bravu - bl.ALMO2; ALMO3 • Şos Colentina - bl.ALMO 1"
+    },
+    {
+      "sector": 2,
+      "pt_name": "4 Colentina",
+      "blocks": 12,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-19T23:30",
+      "on_time_probability": 0.403,
+      "basis_n": 139,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Maşina de Pâine - bl.OD23 • Str Ion Berindei - bl.S22, OD19, OD47 • Str Oteşani - bl.OD53A, OD52-54 • Str Teiul Doamnei - bl. 10 • Şos Colentina - bl.R49, OD42, R15, OD43, R48"
     },
     {
       "sector": 2,
