@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-19T13:15:08",
+  "scraped_at": "2026-12-19T18:15:08",
   "status": "ok",
   "outages": [
     {
@@ -2844,6 +2844,18 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Dimitrie Cantemir - bl. P1, P2, P3 • Str Bibescu Vodă - bl. P4, P5, P5A"
+    },
+    {
+      "sector": 5,
+      "pt_name": "3 din 13 Septembrie",
+      "blocks": 19,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-19T23:00",
+      "on_time_probability": 0.471,
+      "basis_n": 70,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Uranus - bl. U8, 53 • Str Ion Creangă - bl. 87, 89, 91 • Cal 13 Septembrie - bl. 55-57, 59-61, 63, 65-67, 69 ,71, 73-75, 77ABC,79 ,81, 83, 85"
     },
     {
       "sector": 5,
