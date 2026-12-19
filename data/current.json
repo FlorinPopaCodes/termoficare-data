@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-19T22:30:08",
+  "scraped_at": "2026-12-19T23:15:08",
   "status": "ok",
   "outages": [
     {
@@ -2743,7 +2743,7 @@
       "blocks": 19,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-19T23:00",
+      "estimated_restore": "2026-12-20T10:00",
       "on_time_probability": 0.471,
       "basis_n": 70,
       "basis_bucket": "pt_cause_slip",
