@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-20T13:00:08",
+  "scraped_at": "2026-12-20T16:15:08",
   "status": "ok",
   "outages": [
     {
@@ -1011,6 +1011,18 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Popa Lazăr - bl. Aversa • Şos Pantelimon - bl. P2, 5D, 5C, 5A, 5B, • Bld Ferdinand I - bl. E1- E4, G1- G3, imob.Nr.125"
+    },
+    {
+      "sector": 3,
+      "pt_name": "6 Mărășești - Partial",
+      "blocks": 1,
+      "service": "Oprire ACC",
+      "cause": "Avarie conducta apa calda de comsum bl.M22.",
+      "estimated_restore": "2026-12-21T15:30",
+      "on_time_probability": 0.474,
+      "basis_n": 10489,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Bld Mircea Vodă - bl. M22"
     },
     {
       "sector": 3,
