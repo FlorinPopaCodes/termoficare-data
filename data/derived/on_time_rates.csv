@@ -4494,9 +4494,9 @@ pt_cause_slip,2,4 Cheile Zanoagei,maneuvers,0,5,10
 pt_cause_slip,2,4 Cheile Zanoagei,maneuvers,1,5,7
 pt_cause_slip,2,4 Cheile Zanoagei,maneuvers,2,3,4
 pt_cause_slip,2,4 Cheile Zanoagei,maneuvers,3+,1,2
-pt_cause_slip,2,4 Cheile Zanoagei,missing_params,0,72,254
-pt_cause_slip,2,4 Cheile Zanoagei,missing_params,1,65,146
-pt_cause_slip,2,4 Cheile Zanoagei,missing_params,2,29,65
+pt_cause_slip,2,4 Cheile Zanoagei,missing_params,0,72,255
+pt_cause_slip,2,4 Cheile Zanoagei,missing_params,1,65,147
+pt_cause_slip,2,4 Cheile Zanoagei,missing_params,2,30,66
 pt_cause_slip,2,4 Cheile Zanoagei,missing_params,3+,38,175
 pt_cause_slip,2,4 Cheile Zanoagei,other,0,8,23
 pt_cause_slip,2,4 Cheile Zanoagei,other,1,4,15
@@ -4730,9 +4730,9 @@ pt_cause_slip,2,5 Colentina,maneuvers,0,3,5
 pt_cause_slip,2,5 Colentina,maneuvers,1,3,4
 pt_cause_slip,2,5 Colentina,maneuvers,2,0,1
 pt_cause_slip,2,5 Colentina,maneuvers,3+,1,1
-pt_cause_slip,2,5 Colentina,missing_params,0,20,53
-pt_cause_slip,2,5 Colentina,missing_params,1,18,36
-pt_cause_slip,2,5 Colentina,missing_params,2,11,18
+pt_cause_slip,2,5 Colentina,missing_params,0,20,54
+pt_cause_slip,2,5 Colentina,missing_params,1,18,37
+pt_cause_slip,2,5 Colentina,missing_params,2,12,19
 pt_cause_slip,2,5 Colentina,missing_params,3+,6,14
 pt_cause_slip,2,5 Colentina,other,0,8,14
 pt_cause_slip,2,5 Colentina,other,1,3,7
@@ -5345,8 +5345,8 @@ pt_cause_slip,2,ALMO,maneuvers,0,2,3
 pt_cause_slip,2,ALMO,maneuvers,1,0,1
 pt_cause_slip,2,ALMO,maneuvers,2,0,1
 pt_cause_slip,2,ALMO,maneuvers,3+,0,1
-pt_cause_slip,2,ALMO,missing_params,0,78,176
-pt_cause_slip,2,ALMO,missing_params,1,30,63
+pt_cause_slip,2,ALMO,missing_params,0,78,178
+pt_cause_slip,2,ALMO,missing_params,1,32,65
 pt_cause_slip,2,ALMO,missing_params,2,10,26
 pt_cause_slip,2,ALMO,missing_params,3+,11,17
 pt_cause_slip,2,ALMO,other,0,5,18
@@ -5773,10 +5773,10 @@ pt_cause_slip,2,ICB,maneuvers,1,1,2
 pt_cause_slip,2,ICB,maneuvers,2,0,1
 pt_cause_slip,2,ICB,maneuvers,3+,1,1
 pt_cause_slip,2,ICB,missing_params,0,23,102
-pt_cause_slip,2,ICB,missing_params,1,27,70
-pt_cause_slip,2,ICB,missing_params,2,11,43
+pt_cause_slip,2,ICB,missing_params,1,27,71
+pt_cause_slip,2,ICB,missing_params,2,12,44
 pt_cause_slip,2,ICB,missing_params,3+,26,101
-pt_cause_slip,2,ICB,other,0,7,12
+pt_cause_slip,2,ICB,other,0,7,13
 pt_cause_slip,2,ICB,other,1,0,4
 pt_cause_slip,2,ICB,other,2,0,5
 pt_cause_slip,2,ICB,other,3+,2,7
@@ -6012,9 +6012,9 @@ pt_cause_slip,2,Modul Bl. 6 Stefan cel Mare,breakdown,3+,2,6
 pt_cause_slip,2,Modul Bl. 6 Stefan cel Mare,maneuvers,0,0,2
 pt_cause_slip,2,Modul Bl. 6 Stefan cel Mare,maneuvers,1,1,2
 pt_cause_slip,2,Modul Bl. 6 Stefan cel Mare,maneuvers,2,0,1
-pt_cause_slip,2,Modul Bl. 6 Stefan cel Mare,missing_params,0,17,40
-pt_cause_slip,2,Modul Bl. 6 Stefan cel Mare,missing_params,1,4,18
-pt_cause_slip,2,Modul Bl. 6 Stefan cel Mare,missing_params,2,7,17
+pt_cause_slip,2,Modul Bl. 6 Stefan cel Mare,missing_params,0,17,41
+pt_cause_slip,2,Modul Bl. 6 Stefan cel Mare,missing_params,1,4,19
+pt_cause_slip,2,Modul Bl. 6 Stefan cel Mare,missing_params,2,8,18
 pt_cause_slip,2,Modul Bl. 6 Stefan cel Mare,missing_params,3+,13,26
 pt_cause_slip,2,Modul Bl. 6 Stefan cel Mare,other,0,0,3
 pt_cause_slip,2,Modul Bl. 6 Stefan cel Mare,other,1,1,4
@@ -11242,19 +11242,20 @@ pt_cause_slip,4,1 Bis Zona I,balancing,1,2,2
 pt_cause_slip,4,1 Bis Zona I,breakdown,0,13,32
 pt_cause_slip,4,1 Bis Zona I,breakdown,1,9,17
 pt_cause_slip,4,1 Bis Zona I,breakdown,2,5,11
-pt_cause_slip,4,1 Bis Zona I,breakdown,3+,3,9
+pt_cause_slip,4,1 Bis Zona I,breakdown,3+,5,12
 pt_cause_slip,4,1 Bis Zona I,maneuvers,0,3,7
 pt_cause_slip,4,1 Bis Zona I,maneuvers,1,2,3
 pt_cause_slip,4,1 Bis Zona I,maneuvers,3+,0,1
-pt_cause_slip,4,1 Bis Zona I,missing_params,0,59,185
-pt_cause_slip,4,1 Bis Zona I,missing_params,1,14,31
+pt_cause_slip,4,1 Bis Zona I,missing_params,0,59,186
+pt_cause_slip,4,1 Bis Zona I,missing_params,1,14,32
 pt_cause_slip,4,1 Bis Zona I,missing_params,2,3,12
-pt_cause_slip,4,1 Bis Zona I,missing_params,3+,7,28
+pt_cause_slip,4,1 Bis Zona I,missing_params,3+,7,29
 pt_cause_slip,4,1 Bis Zona I,other,0,5,7
 pt_cause_slip,4,1 Bis Zona I,other,1,1,1
 pt_cause_slip,4,1 Bis Zona I,planned_works,0,6,11
 pt_cause_slip,4,1 Bis Zona I,planned_works,1,1,3
-pt_cause_slip,4,1 Bis Zona I,planned_works,3+,1,2
+pt_cause_slip,4,1 Bis Zona I,planned_works,2,0,1
+pt_cause_slip,4,1 Bis Zona I,planned_works,3+,1,3
 pt_cause_slip,4,1 Bis Zona I - Partial,breakdown,0,1,11
 pt_cause_slip,4,1 Bis Zona I - Partial,breakdown,1,3,5
 pt_cause_slip,4,1 Bis Zona I - Partial,breakdown,2,1,1
@@ -11456,18 +11457,19 @@ pt_cause_slip,4,1 Zona I,balancing,1,3,3
 pt_cause_slip,4,1 Zona I,breakdown,0,13,33
 pt_cause_slip,4,1 Zona I,breakdown,1,7,18
 pt_cause_slip,4,1 Zona I,breakdown,2,6,12
-pt_cause_slip,4,1 Zona I,breakdown,3+,2,9
+pt_cause_slip,4,1 Zona I,breakdown,3+,4,12
 pt_cause_slip,4,1 Zona I,maneuvers,0,3,6
 pt_cause_slip,4,1 Zona I,maneuvers,1,2,3
 pt_cause_slip,4,1 Zona I,maneuvers,3+,0,1
-pt_cause_slip,4,1 Zona I,missing_params,0,36,124
-pt_cause_slip,4,1 Zona I,missing_params,1,11,27
+pt_cause_slip,4,1 Zona I,missing_params,0,36,125
+pt_cause_slip,4,1 Zona I,missing_params,1,11,28
 pt_cause_slip,4,1 Zona I,missing_params,2,4,11
-pt_cause_slip,4,1 Zona I,missing_params,3+,4,21
+pt_cause_slip,4,1 Zona I,missing_params,3+,4,22
 pt_cause_slip,4,1 Zona I,other,0,4,6
 pt_cause_slip,4,1 Zona I,planned_works,0,7,10
 pt_cause_slip,4,1 Zona I,planned_works,1,0,2
-pt_cause_slip,4,1 Zona I,planned_works,3+,2,3
+pt_cause_slip,4,1 Zona I,planned_works,2,0,1
+pt_cause_slip,4,1 Zona I,planned_works,3+,2,4
 pt_cause_slip,4,1 Zona I - Partial,breakdown,0,2,16
 pt_cause_slip,4,1 Zona I - Partial,breakdown,1,1,2
 pt_cause_slip,4,1 Zona I - Partial,breakdown,2,1,1
@@ -11992,18 +11994,18 @@ pt_cause_slip,4,2 Zona I,balancing,0,2,5
 pt_cause_slip,4,2 Zona I,balancing,1,2,2
 pt_cause_slip,4,2 Zona I,breakdown,0,13,27
 pt_cause_slip,4,2 Zona I,breakdown,1,5,13
-pt_cause_slip,4,2 Zona I,breakdown,2,4,9
-pt_cause_slip,4,2 Zona I,breakdown,3+,3,9
+pt_cause_slip,4,2 Zona I,breakdown,2,4,10
+pt_cause_slip,4,2 Zona I,breakdown,3+,5,11
 pt_cause_slip,4,2 Zona I,maneuvers,0,2,5
 pt_cause_slip,4,2 Zona I,maneuvers,1,1,2
 pt_cause_slip,4,2 Zona I,maneuvers,3+,1,1
 pt_cause_slip,4,2 Zona I,missing_params,0,30,109
 pt_cause_slip,4,2 Zona I,missing_params,1,10,25
 pt_cause_slip,4,2 Zona I,missing_params,2,4,12
-pt_cause_slip,4,2 Zona I,missing_params,3+,5,21
+pt_cause_slip,4,2 Zona I,missing_params,3+,5,22
 pt_cause_slip,4,2 Zona I,other,0,4,8
-pt_cause_slip,4,2 Zona I,planned_works,0,5,14
-pt_cause_slip,4,2 Zona I,planned_works,1,0,4
+pt_cause_slip,4,2 Zona I,planned_works,0,5,15
+pt_cause_slip,4,2 Zona I,planned_works,1,0,5
 pt_cause_slip,4,2 Zona I,planned_works,2,0,1
 pt_cause_slip,4,2 Zona I,planned_works,3+,3,4
 pt_cause_slip,4,2 Zona I - Partial,breakdown,0,0,11
@@ -12086,19 +12088,19 @@ pt_cause_slip,4,3 Berceni Oltenița - Partial,other,1,0,1
 pt_cause_slip,4,3 Bis Zona I,balancing,0,2,3
 pt_cause_slip,4,3 Bis Zona I,breakdown,0,15,29
 pt_cause_slip,4,3 Bis Zona I,breakdown,1,4,15
-pt_cause_slip,4,3 Bis Zona I,breakdown,2,4,9
-pt_cause_slip,4,3 Bis Zona I,breakdown,3+,3,9
+pt_cause_slip,4,3 Bis Zona I,breakdown,2,4,10
+pt_cause_slip,4,3 Bis Zona I,breakdown,3+,5,11
 pt_cause_slip,4,3 Bis Zona I,maneuvers,0,3,6
 pt_cause_slip,4,3 Bis Zona I,maneuvers,1,2,3
 pt_cause_slip,4,3 Bis Zona I,maneuvers,3+,1,1
 pt_cause_slip,4,3 Bis Zona I,missing_params,0,21,91
 pt_cause_slip,4,3 Bis Zona I,missing_params,1,9,22
 pt_cause_slip,4,3 Bis Zona I,missing_params,2,2,7
-pt_cause_slip,4,3 Bis Zona I,missing_params,3+,2,8
+pt_cause_slip,4,3 Bis Zona I,missing_params,3+,2,9
 pt_cause_slip,4,3 Bis Zona I,other,0,2,8
 pt_cause_slip,4,3 Bis Zona I,other,1,4,4
-pt_cause_slip,4,3 Bis Zona I,planned_works,0,5,13
-pt_cause_slip,4,3 Bis Zona I,planned_works,1,0,2
+pt_cause_slip,4,3 Bis Zona I,planned_works,0,5,14
+pt_cause_slip,4,3 Bis Zona I,planned_works,1,0,3
 pt_cause_slip,4,3 Bis Zona I,planned_works,2,0,1
 pt_cause_slip,4,3 Bis Zona I,planned_works,3+,1,2
 pt_cause_slip,4,3 Bis Zona I - Partial,breakdown,0,0,1
@@ -12193,19 +12195,19 @@ pt_cause_slip,4,3 Tineretului - Partial,planned_works,0,0,1
 pt_cause_slip,4,3 Zona I,balancing,0,2,4
 pt_cause_slip,4,3 Zona I,breakdown,0,15,27
 pt_cause_slip,4,3 Zona I,breakdown,1,4,12
-pt_cause_slip,4,3 Zona I,breakdown,2,4,9
-pt_cause_slip,4,3 Zona I,breakdown,3+,3,9
+pt_cause_slip,4,3 Zona I,breakdown,2,4,10
+pt_cause_slip,4,3 Zona I,breakdown,3+,5,11
 pt_cause_slip,4,3 Zona I,maneuvers,0,2,5
 pt_cause_slip,4,3 Zona I,maneuvers,1,1,2
 pt_cause_slip,4,3 Zona I,maneuvers,3+,1,1
 pt_cause_slip,4,3 Zona I,missing_params,0,9,46
 pt_cause_slip,4,3 Zona I,missing_params,1,8,20
 pt_cause_slip,4,3 Zona I,missing_params,2,2,7
-pt_cause_slip,4,3 Zona I,missing_params,3+,2,10
+pt_cause_slip,4,3 Zona I,missing_params,3+,2,11
 pt_cause_slip,4,3 Zona I,other,0,4,8
 pt_cause_slip,4,3 Zona I,other,1,2,2
-pt_cause_slip,4,3 Zona I,planned_works,0,5,14
-pt_cause_slip,4,3 Zona I,planned_works,1,0,5
+pt_cause_slip,4,3 Zona I,planned_works,0,5,15
+pt_cause_slip,4,3 Zona I,planned_works,1,0,6
 pt_cause_slip,4,3 Zona I,planned_works,2,2,3
 pt_cause_slip,4,3 Zona I,planned_works,3+,3,4
 pt_cause_slip,4,3 Zona I - Partial,breakdown,0,2,7
@@ -12425,20 +12427,21 @@ pt_cause_slip,4,4 Vifornita,planned_works,2,0,1
 pt_cause_slip,4,4 Vifornita,planned_works,3+,0,3
 pt_cause_slip,4,4 Vifornița - Partial,breakdown,0,0,1
 pt_cause_slip,4,4 Zona I,balancing,0,1,3
-pt_cause_slip,4,4 Zona I,breakdown,0,16,27
+pt_cause_slip,4,4 Zona I,breakdown,0,16,28
 pt_cause_slip,4,4 Zona I,breakdown,1,4,13
 pt_cause_slip,4,4 Zona I,breakdown,2,3,9
-pt_cause_slip,4,4 Zona I,breakdown,3+,4,9
+pt_cause_slip,4,4 Zona I,breakdown,3+,6,12
 pt_cause_slip,4,4 Zona I,maneuvers,0,2,5
 pt_cause_slip,4,4 Zona I,maneuvers,1,1,2
 pt_cause_slip,4,4 Zona I,maneuvers,3+,1,1
 pt_cause_slip,4,4 Zona I,missing_params,0,13,34
 pt_cause_slip,4,4 Zona I,missing_params,1,3,12
 pt_cause_slip,4,4 Zona I,missing_params,2,3,6
-pt_cause_slip,4,4 Zona I,missing_params,3+,2,5
+pt_cause_slip,4,4 Zona I,missing_params,3+,2,6
 pt_cause_slip,4,4 Zona I,other,0,5,6
 pt_cause_slip,4,4 Zona I,planned_works,0,7,15
-pt_cause_slip,4,4 Zona I,planned_works,1,1,3
+pt_cause_slip,4,4 Zona I,planned_works,1,1,4
+pt_cause_slip,4,4 Zona I,planned_works,2,0,1
 pt_cause_slip,4,4 Zona I,planned_works,3+,1,2
 pt_cause_slip,4,4 Zona I - Partial,breakdown,0,1,9
 pt_cause_slip,4,4 Zona I - Partial,breakdown,1,1,3
@@ -12577,18 +12580,19 @@ pt_cause_slip,4,5 Zona I,balancing,2,0,1
 pt_cause_slip,4,5 Zona I,breakdown,0,16,31
 pt_cause_slip,4,5 Zona I,breakdown,1,6,14
 pt_cause_slip,4,5 Zona I,breakdown,2,5,9
-pt_cause_slip,4,5 Zona I,breakdown,3+,2,7
+pt_cause_slip,4,5 Zona I,breakdown,3+,4,10
 pt_cause_slip,4,5 Zona I,maneuvers,0,1,4
 pt_cause_slip,4,5 Zona I,maneuvers,1,1,2
 pt_cause_slip,4,5 Zona I,maneuvers,3+,1,1
-pt_cause_slip,4,5 Zona I,missing_params,0,12,47
-pt_cause_slip,4,5 Zona I,missing_params,1,7,21
+pt_cause_slip,4,5 Zona I,missing_params,0,12,48
+pt_cause_slip,4,5 Zona I,missing_params,1,7,22
 pt_cause_slip,4,5 Zona I,missing_params,2,3,11
-pt_cause_slip,4,5 Zona I,missing_params,3+,4,19
+pt_cause_slip,4,5 Zona I,missing_params,3+,4,20
 pt_cause_slip,4,5 Zona I,other,0,5,5
 pt_cause_slip,4,5 Zona I,planned_works,0,7,13
 pt_cause_slip,4,5 Zona I,planned_works,1,1,4
-pt_cause_slip,4,5 Zona I,planned_works,3+,1,2
+pt_cause_slip,4,5 Zona I,planned_works,2,0,1
+pt_cause_slip,4,5 Zona I,planned_works,3+,1,3
 pt_cause_slip,4,5 Zona I - Partial,breakdown,0,0,4
 pt_cause_slip,4,5 Zona I - Partial,other,0,0,1
 pt_cause_slip,4,5 Zona II,balancing,0,4,9
@@ -12699,18 +12703,18 @@ pt_cause_slip,4,6 Zona I,balancing,1,1,2
 pt_cause_slip,4,6 Zona I,balancing,2,1,1
 pt_cause_slip,4,6 Zona I,breakdown,0,16,31
 pt_cause_slip,4,6 Zona I,breakdown,1,6,14
-pt_cause_slip,4,6 Zona I,breakdown,2,3,9
-pt_cause_slip,4,6 Zona I,breakdown,3+,4,10
+pt_cause_slip,4,6 Zona I,breakdown,2,3,10
+pt_cause_slip,4,6 Zona I,breakdown,3+,6,12
 pt_cause_slip,4,6 Zona I,maneuvers,0,2,5
 pt_cause_slip,4,6 Zona I,maneuvers,1,2,3
 pt_cause_slip,4,6 Zona I,maneuvers,3+,1,1
 pt_cause_slip,4,6 Zona I,missing_params,0,10,42
 pt_cause_slip,4,6 Zona I,missing_params,1,8,19
 pt_cause_slip,4,6 Zona I,missing_params,2,2,7
-pt_cause_slip,4,6 Zona I,missing_params,3+,3,11
+pt_cause_slip,4,6 Zona I,missing_params,3+,3,12
 pt_cause_slip,4,6 Zona I,other,0,4,4
-pt_cause_slip,4,6 Zona I,planned_works,0,5,16
-pt_cause_slip,4,6 Zona I,planned_works,1,1,4
+pt_cause_slip,4,6 Zona I,planned_works,0,5,17
+pt_cause_slip,4,6 Zona I,planned_works,1,1,5
 pt_cause_slip,4,6 Zona I,planned_works,2,0,2
 pt_cause_slip,4,6 Zona I,planned_works,3+,2,22
 pt_cause_slip,4,6 Zona I - Partial,breakdown,0,2,9
@@ -12766,19 +12770,19 @@ pt_cause_slip,4,7 Zona I,balancing,0,2,6
 pt_cause_slip,4,7 Zona I,balancing,1,2,2
 pt_cause_slip,4,7 Zona I,breakdown,0,23,41
 pt_cause_slip,4,7 Zona I,breakdown,1,9,17
-pt_cause_slip,4,7 Zona I,breakdown,2,4,9
-pt_cause_slip,4,7 Zona I,breakdown,3+,3,11
+pt_cause_slip,4,7 Zona I,breakdown,2,4,10
+pt_cause_slip,4,7 Zona I,breakdown,3+,5,13
 pt_cause_slip,4,7 Zona I,maneuvers,0,2,5
 pt_cause_slip,4,7 Zona I,maneuvers,1,3,4
 pt_cause_slip,4,7 Zona I,maneuvers,3+,1,1
 pt_cause_slip,4,7 Zona I,missing_params,0,13,76
 pt_cause_slip,4,7 Zona I,missing_params,1,9,24
 pt_cause_slip,4,7 Zona I,missing_params,2,2,9
-pt_cause_slip,4,7 Zona I,missing_params,3+,3,14
+pt_cause_slip,4,7 Zona I,missing_params,3+,3,15
 pt_cause_slip,4,7 Zona I,other,0,5,7
 pt_cause_slip,4,7 Zona I,other,1,0,1
-pt_cause_slip,4,7 Zona I,planned_works,0,7,18
-pt_cause_slip,4,7 Zona I,planned_works,1,1,4
+pt_cause_slip,4,7 Zona I,planned_works,0,7,19
+pt_cause_slip,4,7 Zona I,planned_works,1,1,5
 pt_cause_slip,4,7 Zona I,planned_works,2,0,2
 pt_cause_slip,4,7 Zona I,planned_works,3+,2,23
 pt_cause_slip,4,7 Zona I - Partial,breakdown,0,3,8
@@ -14191,7 +14195,7 @@ pt_cause_slip,5,2 Ferentari - Partial,other,0,1,4
 pt_cause_slip,5,2 Ferentari - Partial,other,1,0,2
 pt_cause_slip,5,2 Panduri,balancing,0,5,15
 pt_cause_slip,5,2 Panduri,balancing,1,3,5
-pt_cause_slip,5,2 Panduri,breakdown,0,46,74
+pt_cause_slip,5,2 Panduri,breakdown,0,47,75
 pt_cause_slip,5,2 Panduri,breakdown,1,5,19
 pt_cause_slip,5,2 Panduri,breakdown,2,2,4
 pt_cause_slip,5,2 Panduri,breakdown,3+,2,5
@@ -16135,7 +16139,7 @@ pt_cause_slip,6,10 Aragonitului,other,0,3,13
 pt_cause_slip,6,10 Aragonitului,other,1,3,7
 pt_cause_slip,6,10 Aragonitului,other,2,1,3
 pt_cause_slip,6,10 Aragonitului,other,3+,0,1
-pt_cause_slip,6,10 Aragonitului,planned_works,0,12,20
+pt_cause_slip,6,10 Aragonitului,planned_works,0,13,21
 pt_cause_slip,6,10 Aragonitului,planned_works,1,1,3
 pt_cause_slip,6,10 Aragonitului,planned_works,2,1,1
 pt_cause_slip,6,10 Aragonitului,planned_works,3+,0,6
@@ -18270,7 +18274,7 @@ pt_cause_slip,6,MILITARI - 4 Placare,missing_params,2,4,11
 pt_cause_slip,6,MILITARI - 4 Placare,missing_params,3+,5,28
 pt_cause_slip,6,MILITARI - 4 Placare,other,0,4,6
 pt_cause_slip,6,MILITARI - 4 Placare,other,1,1,1
-pt_cause_slip,6,MILITARI - 4 Placare,planned_works,0,4,9
+pt_cause_slip,6,MILITARI - 4 Placare,planned_works,0,5,10
 pt_cause_slip,6,MILITARI - 4 Placare,planned_works,1,0,1
 pt_cause_slip,6,MILITARI - 4 Placare - Partial,breakdown,0,4,22
 pt_cause_slip,6,MILITARI - 4 Placare - Partial,breakdown,1,0,4
@@ -19440,11 +19444,11 @@ sector_cause_slip,2,,maneuvers,0,267,751
 sector_cause_slip,2,,maneuvers,1,287,504
 sector_cause_slip,2,,maneuvers,2,75,222
 sector_cause_slip,2,,maneuvers,3+,122,320
-sector_cause_slip,2,,missing_params,0,5679,15506
-sector_cause_slip,2,,missing_params,1,3525,6952
-sector_cause_slip,2,,missing_params,2,1306,3016
+sector_cause_slip,2,,missing_params,0,5679,15511
+sector_cause_slip,2,,missing_params,1,3527,6958
+sector_cause_slip,2,,missing_params,2,1310,3020
 sector_cause_slip,2,,missing_params,3+,1609,4767
-sector_cause_slip,2,,other,0,516,1374
+sector_cause_slip,2,,other,0,516,1375
 sector_cause_slip,2,,other,1,294,638
 sector_cause_slip,2,,other,2,115,314
 sector_cause_slip,2,,other,3+,98,306
@@ -19480,31 +19484,31 @@ sector_cause_slip,4,,balancing,0,223,628
 sector_cause_slip,4,,balancing,1,96,190
 sector_cause_slip,4,,balancing,2,48,104
 sector_cause_slip,4,,balancing,3+,73,220
-sector_cause_slip,4,,breakdown,0,2855,6156
+sector_cause_slip,4,,breakdown,0,2855,6157
 sector_cause_slip,4,,breakdown,1,832,2432
-sector_cause_slip,4,,breakdown,2,439,1164
-sector_cause_slip,4,,breakdown,3+,529,1566
+sector_cause_slip,4,,breakdown,2,439,1169
+sector_cause_slip,4,,breakdown,3+,547,1588
 sector_cause_slip,4,,maneuvers,0,169,424
 sector_cause_slip,4,,maneuvers,1,173,250
 sector_cause_slip,4,,maneuvers,2,28,103
 sector_cause_slip,4,,maneuvers,3+,77,250
-sector_cause_slip,4,,missing_params,0,2559,8302
-sector_cause_slip,4,,missing_params,1,1044,2286
+sector_cause_slip,4,,missing_params,0,2559,8305
+sector_cause_slip,4,,missing_params,1,1044,2289
 sector_cause_slip,4,,missing_params,2,322,1044
-sector_cause_slip,4,,missing_params,3+,394,1638
+sector_cause_slip,4,,missing_params,3+,394,1647
 sector_cause_slip,4,,other,0,290,912
 sector_cause_slip,4,,other,1,158,348
 sector_cause_slip,4,,other,2,31,127
 sector_cause_slip,4,,other,3+,21,100
-sector_cause_slip,4,,planned_works,0,660,1712
-sector_cause_slip,4,,planned_works,1,203,596
-sector_cause_slip,4,,planned_works,2,48,210
-sector_cause_slip,4,,planned_works,3+,137,593
+sector_cause_slip,4,,planned_works,0,660,1717
+sector_cause_slip,4,,planned_works,1,203,602
+sector_cause_slip,4,,planned_works,2,48,214
+sector_cause_slip,4,,planned_works,3+,137,596
 sector_cause_slip,5,,balancing,0,736,1586
 sector_cause_slip,5,,balancing,1,225,536
 sector_cause_slip,5,,balancing,2,70,290
 sector_cause_slip,5,,balancing,3+,152,510
-sector_cause_slip,5,,breakdown,0,3363,6690
+sector_cause_slip,5,,breakdown,0,3364,6691
 sector_cause_slip,5,,breakdown,1,690,1992
 sector_cause_slip,5,,breakdown,2,287,782
 sector_cause_slip,5,,breakdown,3+,325,854
@@ -19544,7 +19548,7 @@ sector_cause_slip,6,,other,0,599,1804
 sector_cause_slip,6,,other,1,231,585
 sector_cause_slip,6,,other,2,79,157
 sector_cause_slip,6,,other,3+,45,95
-sector_cause_slip,6,,planned_works,0,869,2386
+sector_cause_slip,6,,planned_works,0,871,2388
 sector_cause_slip,6,,planned_works,1,283,565
 sector_cause_slip,6,,planned_works,2,63,178
 sector_cause_slip,6,,planned_works,3+,43,181
@@ -19552,27 +19556,27 @@ cause_slip,,,balancing,0,4191,10256
 cause_slip,,,balancing,1,2347,5251
 cause_slip,,,balancing,2,1015,2841
 cause_slip,,,balancing,3+,1602,6199
-cause_slip,,,breakdown,0,26344,56345
+cause_slip,,,breakdown,0,26345,56347
 cause_slip,,,breakdown,1,8093,19572
-cause_slip,,,breakdown,2,3003,7674
-cause_slip,,,breakdown,3+,2613,9372
+cause_slip,,,breakdown,2,3003,7679
+cause_slip,,,breakdown,3+,2631,9394
 cause_slip,,,maneuvers,0,810,2273
 cause_slip,,,maneuvers,1,634,1373
 cause_slip,,,maneuvers,2,254,714
 cause_slip,,,maneuvers,3+,440,1526
-cause_slip,,,missing_params,0,17822,52900
-cause_slip,,,missing_params,1,10386,22322
-cause_slip,,,missing_params,2,4009,10440
-cause_slip,,,missing_params,3+,4364,17718
-cause_slip,,,other,0,2732,7448
+cause_slip,,,missing_params,0,17822,52908
+cause_slip,,,missing_params,1,10388,22331
+cause_slip,,,missing_params,2,4013,10444
+cause_slip,,,missing_params,3+,4364,17727
+cause_slip,,,other,0,2732,7449
 cause_slip,,,other,1,1112,2662
 cause_slip,,,other,2,335,938
 cause_slip,,,other,3+,253,924
-cause_slip,,,planned_works,0,5630,15259
-cause_slip,,,planned_works,1,1534,4187
-cause_slip,,,planned_works,2,407,1531
-cause_slip,,,planned_works,3+,653,2034
-slip,,,,0,57529,144481
-slip,,,,1,24106,55367
-slip,,,,2,9023,24138
-slip,,,,3+,9925,37773
+cause_slip,,,planned_works,0,5632,15266
+cause_slip,,,planned_works,1,1534,4193
+cause_slip,,,planned_works,2,407,1535
+cause_slip,,,planned_works,3+,653,2037
+slip,,,,0,57532,144499
+slip,,,,1,24108,55382
+slip,,,,2,9027,24151
+slip,,,,3+,9943,37807
