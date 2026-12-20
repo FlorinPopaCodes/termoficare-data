@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-20T23:00:08",
+  "scraped_at": "2026-12-20T23:15:10",
   "status": "ok",
   "outages": [
     {
@@ -15,6 +15,18 @@
       "basis_n": 3562,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Rece - Bl 8, SC.A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "3 Vaselor",
+      "blocks": 18,
+      "service": "Oprire ACC/INC",
+      "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la punctul termic",
+      "estimated_restore": "2026-12-21T01:00",
+      "on_time_probability": 0.49,
+      "basis_n": 96,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Mihai Bravu - bl.P3, P30A, 4, 4Bis, P14, P12, P15Bis, P15, P13 • Str Pictor Oscar Obedeanu - imob.Nr.18 • Ale Avrig - bl.P4, P5, P6, P18Bis, P30, P18, P19Bis, P19"
     },
     {
       "sector": 2,
@@ -361,7 +373,7 @@
       "blocks": 2,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-20T23:30",
+      "estimated_restore": "2026-12-21T23:30",
       "on_time_probability": 0.257,
       "basis_n": 101,
       "basis_bucket": "pt_cause_slip",
@@ -373,7 +385,7 @@
       "blocks": 19,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-20T23:30",
+      "estimated_restore": "2026-12-21T23:30",
       "on_time_probability": 0.222,
       "basis_n": 158,
       "basis_bucket": "pt_cause_slip",
@@ -385,7 +397,7 @@
       "blocks": 26,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-20T23:30",
+      "estimated_restore": "2026-12-21T23:30",
       "on_time_probability": 0.455,
       "basis_n": 66,
       "basis_bucket": "pt_cause_slip",
@@ -397,7 +409,7 @@
       "blocks": 12,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-20T23:30",
+      "estimated_restore": "2026-12-21T23:30",
       "on_time_probability": 0.403,
       "basis_n": 139,
       "basis_bucket": "pt_cause_slip",
@@ -409,7 +421,7 @@
       "blocks": 7,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-20T23:30",
+      "estimated_restore": "2026-12-21T23:30",
       "on_time_probability": 0.435,
       "basis_n": 46,
       "basis_bucket": "pt_cause_slip",
