@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-21T15:45:13",
+  "scraped_at": "2026-12-21T17:00:08",
   "status": "ok",
   "outages": [
     {
@@ -1188,6 +1188,18 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
+    },
+    {
+      "sector": 6,
+      "pt_name": "UM 02574 (02456) (MApN)",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Izolare Tronson racord MAPN (02456 BAICENI), inlocuire conducta Dn150 mm",
+      "estimated_restore": "2026-12-22T16:00",
+      "on_time_probability": 0.332,
+      "basis_n": 1804,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Drm Taberei - Instituție"
     },
     {
       "sector": 6,
