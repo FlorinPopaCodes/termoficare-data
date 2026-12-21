@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-21T12:00:07",
+  "scraped_at": "2026-12-21T12:30:08",
   "status": "ok",
   "outages": [
     {
@@ -66,26 +66,14 @@
     },
     {
       "sector": 2,
-      "pt_name": "19 Pantelimon",
-      "blocks": 18,
-      "service": "Oprire ACC",
-      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
-      "estimated_restore": "2026-12-21T12:30",
-      "on_time_probability": 0.453,
-      "basis_n": 106,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Slt. Gheorghe Stănescu - bl.219, 213, 212 • Str Slt. Dima Cristescu - bl.216, 215, 218, 217, 222, 221, 220, 214 • Şos Iancului - bl.104, 105A • Şos Pantelimon - bl.211, 209A, 210, 209, 210A"
-    },
-    {
-      "sector": 2,
       "pt_name": "Opanez - Partial",
       "blocks": 10,
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
       "estimated_restore": "2026-12-21T12:30",
-      "on_time_probability": 0.492,
-      "basis_n": 11921,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Opanez - L1. 70 72, C1, 71, 73, 75, 77, 74, 79BIS"
     },
     {
@@ -1474,7 +1462,7 @@
       "blocks": 1,
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-21T12:30",
+      "estimated_restore": "2026-12-21T14:30",
       "on_time_probability": 0.414,
       "basis_n": 11148,
       "basis_bucket": "sector_cause_slip",
