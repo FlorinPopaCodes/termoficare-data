@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-21T14:00:08",
+  "scraped_at": "2026-12-21T14:15:08",
   "status": "ok",
   "outages": [
     {
@@ -1293,18 +1293,6 @@
       "basis_n": 11148,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Vistiernicul Stavrinos - bl. 55"
-    },
-    {
-      "sector": 6,
-      "pt_name": "2/2 - Partial",
-      "blocks": 3,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - str. Drumul Taberei",
-      "estimated_restore": "2026-12-21T14:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Drumul Taberei - bl. T1, T2, OD3"
     },
     {
       "sector": 6,
