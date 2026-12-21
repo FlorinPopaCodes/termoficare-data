@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-21T18:30:08",
+  "scraped_at": "2026-12-21T18:45:07",
   "status": "ok",
   "outages": [
     {
@@ -681,18 +681,6 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Şos Pantelimon - bl.41, 46, 47"
-    },
-    {
-      "sector": 3,
-      "pt_name": "2 Placare-T - Partial",
-      "blocks": 8,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-21T18:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Mizil - G24 • Str Valea Buzăului - bl G24bis, G26bis • Str Gura Vadului - bl G21-22, G23, G25, G26, G27"
     },
     {
       "sector": 3,
