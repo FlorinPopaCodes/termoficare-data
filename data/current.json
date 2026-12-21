@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-21T11:00:07",
+  "scraped_at": "2026-12-21T11:15:06",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "CT Floreasca - Partial",
+      "blocks": 25,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie retea secundara pe circuitul termic pentru incalzire/Centrala Termica Floreasca.",
+      "estimated_restore": "2026-12-21T23:30",
+      "on_time_probability": 0.458,
+      "basis_n": 83,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Mihail Ivanovici Glinka - Nr. 1,3,5,7,9,11,15 • Cal Floreasca - Nr. 126,128,130,134,136,138,140,142, • Str Piotr Ilici Ceaikovski - Nr. 2,4,6,8,10,12,14 • Str Barbu Văcărescu - Nr.145,149 ,Banu Antonache 71."
+    },
     {
       "sector": 1,
       "pt_name": "MODUL TERMIC P11",
@@ -1496,6 +1508,18 @@
       "zone_raw": "• Ale Solidarităţii - Modul bl.M36A • Str Liviu Rebreanu - Module bl. M14, M15, M36 • Ale Barajul Bistriţei - Module bl. G2, G3"
     },
     {
+      "sector": 4,
+      "pt_name": "6 Zona I - Partial",
+      "blocks": 2,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
+      "estimated_restore": "2026-12-21T15:30",
+      "on_time_probability": 0.464,
+      "basis_n": 6157,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Turnu Măgurele - bl. A17, S2"
+    },
+    {
       "sector": 5,
       "pt_name": "1 Salaj - Partial",
       "blocks": 2,
@@ -1515,6 +1539,18 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
+    },
+    {
+      "sector": 6,
+      "pt_name": "10 Liniei - Partial",
+      "blocks": 1,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
+      "estimated_restore": "2026-12-21T12:30",
+      "on_time_probability": 0.414,
+      "basis_n": 11148,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Vistiernicul Stavrinos - bl. 55"
     },
     {
       "sector": 6,
