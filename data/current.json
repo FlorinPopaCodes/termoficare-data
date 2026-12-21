@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-21T17:00:08",
+  "scraped_at": "2026-12-21T17:15:07",
   "status": "ok",
   "outages": [
     {
@@ -51,6 +51,18 @@
       "basis_n": 3562,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Rece - Bl 8, SC.A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "9 Pantelimon",
+      "blocks": 9,
+      "service": "Oprire ACC",
+      "cause": "Lucrari Apa-Nova",
+      "estimated_restore": "2026-12-21T23:00",
+      "on_time_probability": 0.45,
+      "basis_n": 20,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Pantelimon - bl.31, 32, 5, 6, 30, 5A, D2, D1,5F"
     },
     {
       "sector": 2,
