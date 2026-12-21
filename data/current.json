@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-21T17:15:07",
+  "scraped_at": "2026-12-21T17:30:07",
   "status": "ok",
   "outages": [
     {
@@ -15,18 +15,6 @@
       "basis_n": 83,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Mihail Ivanovici Glinka - Nr. 1,3,5,7,9,11,15 • Cal Floreasca - Nr. 126,128,130,134,136,138,140,142, • Str Piotr Ilici Ceaikovski - Nr. 2,4,6,8,10,12,14 • Str Barbu Văcărescu - Nr.145,149 ,Banu Antonache 71."
-    },
-    {
-      "sector": 1,
-      "pt_name": "MODUL TERMIC P11",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie racord primar -",
-      "estimated_restore": "2026-12-21T18:30",
-      "on_time_probability": 0.47,
-      "basis_n": 9941,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Făurei - bl. P11"
     },
     {
       "sector": 1,
@@ -144,18 +132,6 @@
       "basis_n": 129,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Tuzla - bl.11, 11A • Str Grigore C. Moisil - bl.9, 10, 8, 6A, 6 • Bld Lacul Tei - bl.5A2, 5, 5A1, 4, 6B"
-    },
-    {
-      "sector": 2,
-      "pt_name": "D18 Mihai Bravu",
-      "blocks": 12,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie în punctul termic pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-21T15:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Matei Voievod - bl. O1, O2, O3, D18, MATEI VOIEVOD • Str Medic Constantin Zlătescu - bl.V5, V4 • Şos Mihai Bravu - bl.D22, V6, D23, D20, D21, D24, D19, D18 SC.C"
     },
     {
       "sector": 2,
@@ -620,9 +596,9 @@
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
       "estimated_restore": "2026-12-21T17:30",
-      "on_time_probability": 0.474,
-      "basis_n": 10489,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Ale Barajul Dunării - bl. 21A, 21B, 21C, M37, M38, M39"
     },
     {
