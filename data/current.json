@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-21T23:30:08",
+  "scraped_at": "2026-12-21T23:45:07",
   "status": "ok",
   "outages": [
     {
@@ -10,10 +10,10 @@
       "blocks": 1,
       "service": "Oprire ACC",
       "cause": "Remediere avarie retea secundara pe circuitul de apa calda de consum, Strada Somesul Rece",
-      "estimated_restore": "2026-12-21T23:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-22T23:30",
+      "on_time_probability": 0.444,
+      "basis_n": 3562,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Rece - Bl 8, SC.A"
     },
     {
@@ -552,6 +552,18 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Şos Pantelimon - bl.41, 46, 47"
+    },
+    {
+      "sector": 3,
+      "pt_name": "SC.3Dudesti",
+      "blocks": 2,
+      "service": "Oprire ACC",
+      "cause": "Lucrari Apa Nova - str. Dristorului.",
+      "estimated_restore": "2026-12-22T05:00",
+      "on_time_probability": 0.354,
+      "basis_n": 3355,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Dristorului - Module bl.63 • Str Complexului - Module bl.62,"
     },
     {
       "sector": 3,
