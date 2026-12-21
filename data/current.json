@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-21T21:45:07",
+  "scraped_at": "2026-12-21T22:00:08",
   "status": "ok",
   "outages": [
     {
@@ -15,18 +15,6 @@
       "basis_n": 38,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Băiculeşti - bl. C13"
-    },
-    {
-      "sector": 1,
-      "pt_name": "2 P-ta Victoriei",
-      "blocks": 4,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie racord primar -",
-      "estimated_restore": "2026-12-21T23:30",
-      "on_time_probability": 0.39,
-      "basis_n": 100,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Şos Nicolae Titulescu - bl. A7, A1 • Str Buzeşti - bl. A5, A6"
     },
     {
       "sector": 1,
@@ -48,6 +36,15 @@
       "cause": "Lipsa parametrii pentru livrare apă caldă de consum si încălzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Tâmpa - bl.1B, 1C, 3C,11 • Str Fântânica - bl.7B, 8 • Str Baicului - bl. 2, 4, 5B, 1A, 5A; 3A • Str Costache Conachi - bl.6C, 5E, 6B, 5C, 6A, 5D, 7A • Ale Cislău - bl.3B, 3D, 3E, 9B, 9C"
+    },
+    {
+      "sector": 2,
+      "pt_name": "P7 Foisor",
+      "blocks": 1,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru livrare apă caldă de consum si încălzire furnizati de CTE SUD",
+      "estimated_restore": null,
+      "zone_raw": "• Şos Mihai Bravu - bl. P7"
     },
     {
       "sector": 2,
@@ -213,15 +210,6 @@
       "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Gherghiţei - bl.94B • Str Fabrica de Gheaţă - bl.84II sc.1+3, 2, 89, 90, 91, 98, 97, 96, 95A, 95B • Şos Colentina - bl.85, 84I, 86, 87, 88,83, 92 sc.1, 2; 93, 94A;"
-    },
-    {
-      "sector": 2,
-      "pt_name": "P7 Foisor",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
-      "estimated_restore": null,
-      "zone_raw": "• Şos Mihai Bravu - bl. P7"
     },
     {
       "sector": 2,
