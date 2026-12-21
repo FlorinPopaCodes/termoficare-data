@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-21T18:45:07",
+  "scraped_at": "2026-12-21T19:30:08",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "MODUL TERMIC C13",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie racord primar",
+      "estimated_restore": "2026-12-22T18:00",
+      "on_time_probability": 0.368,
+      "basis_n": 38,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Băiculeşti - bl. C13"
+    },
     {
       "sector": 1,
       "pt_name": "2 P-ta Victoriei",
@@ -765,6 +777,15 @@
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
       "estimated_restore": null,
       "zone_raw": "• Str Şcoala Ciocanu - Imobil • Bld Burebista - D13, D14"
+    },
+    {
+      "sector": 3,
+      "pt_name": "9C4/2",
+      "blocks": 15,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
+      "estimated_restore": null,
+      "zone_raw": "• Str Odobeşti - bl. T1, V35 • Str Lotrioara - bl. M31A, M31B, 31, V32, V30, V33, V34, V36, V37, V38, V39, V40, V41"
     },
     {
       "sector": 3,
