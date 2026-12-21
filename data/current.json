@@ -1,9 +1,45 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-21T08:30:07",
+  "scraped_at": "2026-12-21T09:15:06",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "MODUL TERMIC P11",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie racord primar -",
+      "estimated_restore": "2026-12-21T18:30",
+      "on_time_probability": 0.47,
+      "basis_n": 9941,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Făurei - bl. P11"
+    },
+    {
+      "sector": 1,
+      "pt_name": "5-1 Mai",
+      "blocks": 21,
+      "service": "Oprire ACC",
+      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de apa calda de consum",
+      "estimated_restore": "2026-12-21T12:00",
+      "on_time_probability": 0.3,
+      "basis_n": 20,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Paharnicului - imob.Nr.2, 4, 3 • Int Anda Călugăreanu - imob.Nr. 1 • Str Clucerului - bl. 49, imob. Nr. 21C, 27, 23A • Bld Ion Mihalache - bl. 52, 41, 45, 44A1, 44A2, 44B, 41, imob Nr.66 • Str Serdarului - bl. 46A, 46B, 47, 48 • Str Radu Boiangiu - bl.42"
+    },
+    {
+      "sector": 1,
+      "pt_name": "2 P-ta Victoriei",
+      "blocks": 4,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie racord primar -",
+      "estimated_restore": "2026-12-21T23:30",
+      "on_time_probability": 0.39,
+      "basis_n": 100,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Nicolae Titulescu - bl. A7, A1 • Str Buzeşti - bl. A5, A6"
+    },
     {
       "sector": 1,
       "pt_name": "Ct Baneasa agronomi - Partial",
@@ -15,6 +51,18 @@
       "basis_n": 3562,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Rece - Bl 8, SC.A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "D18 Mihai Bravu",
+      "blocks": 12,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie în punctul termic pe circuitul de apă caldă de consum",
+      "estimated_restore": "2026-12-21T15:30",
+      "on_time_probability": 0.5,
+      "basis_n": 88,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Matei Voievod - bl. O1, O2, O3, D18, MATEI VOIEVOD • Str Medic Constantin Zlătescu - bl.V5, V4 • Şos Mihai Bravu - bl.D22, V6, D23, D20, D21, D24, D19, D18 SC.C"
     },
     {
       "sector": 2,
@@ -1035,6 +1083,18 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Popa Lazăr - bl. Aversa • Şos Pantelimon - bl. P2, 5D, 5C, 5A, 5B, • Bld Ferdinand I - bl. E1- E4, G1- G3, imob.Nr.125"
+    },
+    {
+      "sector": 3,
+      "pt_name": "5 C3/2 - Partial",
+      "blocks": 6,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
+      "estimated_restore": "2026-12-21T14:00",
+      "on_time_probability": 0.474,
+      "basis_n": 10489,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Ale Barajul Dunării - bl. 21A, 21B, 21C, M37, M38, M39"
     },
     {
       "sector": 3,
@@ -2757,6 +2817,18 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
+    },
+    {
+      "sector": 6,
+      "pt_name": "4/7 - Partial",
+      "blocks": 1,
+      "service": "Oprire ACC",
+      "cause": "Înlocuire buclã contorizare",
+      "estimated_restore": "2026-12-21T13:30",
+      "on_time_probability": 0.332,
+      "basis_n": 1804,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Drumul Taberei - bl. R6"
     },
     {
       "sector": 6,
