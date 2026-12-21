@@ -1,21 +1,9 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-21T18:15:13",
+  "scraped_at": "2026-12-21T18:30:08",
   "status": "ok",
   "outages": [
-    {
-      "sector": 1,
-      "pt_name": "CT Floreasca - Partial",
-      "blocks": 25,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie retea secundara pe circuitul termic pentru incalzire/Centrala Termica Floreasca.",
-      "estimated_restore": "2026-12-21T23:30",
-      "on_time_probability": 0.458,
-      "basis_n": 83,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Mihail Ivanovici Glinka - Nr. 1,3,5,7,9,11,15 • Cal Floreasca - Nr. 126,128,130,134,136,138,140,142, • Str Piotr Ilici Ceaikovski - Nr. 2,4,6,8,10,12,14 • Str Barbu Văcărescu - Nr.145,149 ,Banu Antonache 71."
-    },
     {
       "sector": 1,
       "pt_name": "2 P-ta Victoriei",
@@ -701,9 +689,9 @@
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
       "estimated_restore": "2026-12-21T18:30",
-      "on_time_probability": 0.342,
-      "basis_n": 38,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Mizil - G24 • Str Valea Buzăului - bl G24bis, G26bis • Str Gura Vadului - bl G21-22, G23, G25, G26, G27"
     },
     {
