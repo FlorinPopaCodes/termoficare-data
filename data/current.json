@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-21T11:15:06",
+  "scraped_at": "2026-12-21T11:45:07",
   "status": "ok",
   "outages": [
     {
@@ -27,18 +27,6 @@
       "basis_n": 9941,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Făurei - bl. P11"
-    },
-    {
-      "sector": 1,
-      "pt_name": "5-1 Mai",
-      "blocks": 21,
-      "service": "Oprire ACC",
-      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de apa calda de consum",
-      "estimated_restore": "2026-12-21T12:00",
-      "on_time_probability": 0.3,
-      "basis_n": 20,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Paharnicului - imob.Nr.2, 4, 3 • Int Anda Călugăreanu - imob.Nr. 1 • Str Clucerului - bl. 49, imob. Nr. 21C, 27, 23A • Bld Ion Mihalache - bl. 52, 41, 45, 44A1, 44A2, 44B, 41, imob Nr.66 • Str Serdarului - bl. 46A, 46B, 47, 48 • Str Radu Boiangiu - bl.42"
     },
     {
       "sector": 1,
@@ -630,18 +618,6 @@
       "basis_n": 10489,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Barajul Dunării - bl. 21A, 21B, 21C, M37, M38, M39"
-    },
-    {
-      "sector": 3,
-      "pt_name": "6 Mărășești - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Avarie conducta apa calda de comsum bl.M22.",
-      "estimated_restore": "2026-12-21T15:30",
-      "on_time_probability": 0.474,
-      "basis_n": 10489,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Mircea Vodă - bl. M22"
     },
     {
       "sector": 3,
