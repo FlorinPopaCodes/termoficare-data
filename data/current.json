@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-21T13:45:07",
+  "scraped_at": "2026-12-21T14:00:08",
   "status": "ok",
   "outages": [
     {
@@ -617,19 +617,10 @@
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
       "estimated_restore": "2026-12-21T14:00",
-      "on_time_probability": 0.474,
-      "basis_n": 10489,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Ale Barajul Dunării - bl. 21A, 21B, 21C, M37, M38, M39"
-    },
-    {
-      "sector": 3,
-      "pt_name": "Clinica Sfanta Lucia",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Spl Unirii - 313A"
     },
     {
       "sector": 3,
@@ -714,24 +705,6 @@
     },
     {
       "sector": 3,
-      "pt_name": "O.P.",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Spl Unirii - 443"
-    },
-    {
-      "sector": 3,
-      "pt_name": "C.C.",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Spl Unirii - 453"
-    },
-    {
-      "sector": 3,
       "pt_name": "12Tomis",
       "blocks": 26,
       "service": "Deficienta INC",
@@ -786,15 +759,6 @@
     },
     {
       "sector": 3,
-      "pt_name": "Ministerul de Finante",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Bld Mircea Vodă - 44"
-    },
-    {
-      "sector": 3,
       "pt_name": "11 Laborator",
       "blocks": 10,
       "service": "Deficienta INC",
@@ -831,15 +795,6 @@
     },
     {
       "sector": 3,
-      "pt_name": "BL U114 (UM 02544/B1)",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Bld Mircea Vodă - 3-5"
-    },
-    {
-      "sector": 3,
       "pt_name": "1 Laborator",
       "blocks": 31,
       "service": "Deficienta INC",
@@ -849,48 +804,12 @@
     },
     {
       "sector": 3,
-      "pt_name": "P. M.",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Spl Unirii - 443"
-    },
-    {
-      "sector": 3,
       "pt_name": "3 Călăraşi",
       "blocks": 13,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
       "estimated_restore": null,
       "zone_raw": "• Cal Călăraşi - . 44, 38, 39, 45, 46, 56, 57, 55, 53, 53BIS, 42, 54 • Str Orzari - 47"
-    },
-    {
-      "sector": 3,
-      "pt_name": "Colegiul Tehnic Mihai Bravu",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Şos Mihai Bravu - 428"
-    },
-    {
-      "sector": 3,
-      "pt_name": "C.A.",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Spl Unirii -"
-    },
-    {
-      "sector": 3,
-      "pt_name": "BCR Unirea",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Bld Unirii - 43-45"
     },
     {
       "sector": 3,
@@ -939,24 +858,6 @@
     },
     {
       "sector": 3,
-      "pt_name": "Biblioteca Nationala",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Bld Unirii - 22"
-    },
-    {
-      "sector": 3,
-      "pt_name": "H.B-E.",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Spl Unirii -"
-    },
-    {
-      "sector": 3,
       "pt_name": "S6",
       "blocks": 10,
       "service": "Deficienta INC",
@@ -966,30 +867,12 @@
     },
     {
       "sector": 3,
-      "pt_name": "Tribunalul Bucuresti",
-      "blocks": 1,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Bld Unirii - 37"
-    },
-    {
-      "sector": 3,
       "pt_name": "4 Dudești",
       "blocks": 2,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
       "estimated_restore": null,
       "zone_raw": "• Str Brăiliţa - bl. D9B, D9A"
-    },
-    {
-      "sector": 3,
-      "pt_name": "P.D.",
-      "blocks": 2,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Spl Unirii -"
     },
     {
       "sector": 3,
@@ -1418,9 +1301,9 @@
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - str. Drumul Taberei",
       "estimated_restore": "2026-12-21T14:00",
-      "on_time_probability": 0.414,
-      "basis_n": 11148,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Drumul Taberei - bl. T1, T2, OD3"
     },
     {
