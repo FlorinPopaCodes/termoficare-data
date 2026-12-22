@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-22T06:15:08",
+  "scraped_at": "2026-12-22T06:30:11",
   "status": "ok",
   "outages": [
     {
@@ -159,15 +159,6 @@
       "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Sinaia - bl. 16 sc. A-B • Str Pâncota - bl.14, 16 sc. 3-4-5; 15"
-    },
-    {
-      "sector": 2,
-      "pt_name": "4 Mosilor",
-      "blocks": 18,
-      "service": "Deficienta INC",
-      "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
-      "estimated_restore": null,
-      "zone_raw": "• Str Ardeleni - bl. 39A • Cal Moşilor - bl. 47, 47Bis, 49-49A, 51Bis, 53, 55, 45, 45A, 43, 41, 39, 37, 33-35, imob.Nr.257 • Str Făinari - bl.51 sc.C; 51 sc.B • Str Rovine - bl. 51B, 57A. 51 sc.A"
     },
     {
       "sector": 2,
