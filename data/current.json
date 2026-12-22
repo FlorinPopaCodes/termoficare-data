@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-22T09:15:14",
+  "scraped_at": "2026-12-22T09:30:09",
   "status": "ok",
   "outages": [
     {
@@ -483,21 +483,24 @@
     },
     {
       "sector": 2,
-      "pt_name": "Ilarie Chendi",
-      "blocks": 9,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
-      "estimated_restore": null,
-      "zone_raw": "• Str Medic Constantin Zlătescu - • Şos Mihai Bravu - bl.D25, D26 sc.A, D27 sc.A, B, D28, D27B • Str Ilarie Chendi - imob.Nr.44 • Ale Lunguleţu - bl.V1, V2, D14, V3 sc.B"
-    },
-    {
-      "sector": 2,
       "pt_name": "13 Pantelimon",
       "blocks": 3,
       "service": "Deficienta INC",
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Şos Pantelimon - bl.41, 46, 47"
+    },
+    {
+      "sector": 3,
+      "pt_name": "2 Placare-T - Partial",
+      "blocks": 2,
+      "service": "Oprire INC",
+      "cause": "Inlocuire conducta DN 150 ,pe circuitul de incalzire - str.Gura Vadului",
+      "estimated_restore": "2026-12-23T20:30",
+      "on_time_probability": 0.292,
+      "basis_n": 1702,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Gura Vadului - bl. G25, G27"
     },
     {
       "sector": 3,
@@ -701,6 +704,42 @@
       "zone_raw": "• Str Lucreţiu Pătrăşcanu - Module bl.G3, Y1 • Int Bădeni - Module bl.Y7, Y7bis"
     },
     {
+      "sector": 4,
+      "pt_name": "1 Stoian Militaru",
+      "blocks": 6,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie în punctul termic pe circuitul primar",
+      "estimated_restore": "2026-12-22T12:00",
+      "on_time_probability": 0.418,
+      "basis_n": 67,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Padeşu - bl. 1 • Str Pictor Ştefan Dimitrescu - bl. 2, 19 • Str Şura Mare - bl. 1A, 1B • Str Cornetului - bl. 20"
+    },
+    {
+      "sector": 5,
+      "pt_name": "2 Ferentari - Partial",
+      "blocks": 4,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
+      "estimated_restore": "2026-12-22T15:00",
+      "on_time_probability": 0.39,
+      "basis_n": 59,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Cal Ferentari - bl. 75, 75A • Cal Rahovei - bl. 72, 72A"
+    },
+    {
+      "sector": 5,
+      "pt_name": "9 Margeanului",
+      "blocks": 36,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
+      "estimated_restore": "2026-12-22T20:30",
+      "on_time_probability": 0.562,
+      "basis_n": 73,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Sold. Ene Modoran - bl. M162, M169, M174, M179, M185, M191 • Str Dumbrava Nouă - bl. M109, M109A, M165 • Str Bârnova - bl. M110, M 111A, M111B, M111C, M113B, M113C, M163, M164, M187 • Str Bârca - bl. M103, M105, M106, M107, M107A, M108, M160, M161, M179A, M186, M104 • Str Focşani - bl. M181, M182, M188 • Str Mărgeanului - bl. M100, M101, M102 • Str Iancu Jianu - bl. M180"
+    },
+    {
       "sector": 5,
       "pt_name": "Tribunal",
       "blocks": 7,
@@ -708,6 +747,54 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
+    },
+    {
+      "sector": 6,
+      "pt_name": "B Giulești",
+      "blocks": 14,
+      "service": "Deficienta INC",
+      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit incalzire. Cal. Giulesti",
+      "estimated_restore": "2026-12-22T13:30",
+      "on_time_probability": 0.25,
+      "basis_n": 20,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Cal Giuleşti - bl. A, B20, B, B19, D2, E2, B21, D1, B3, C, B2, B1 • Str Plaviei - Imobil Str. Plaviei nr. 5"
+    },
+    {
+      "sector": 6,
+      "pt_name": "1 Uverturii",
+      "blocks": 20,
+      "service": "Deficienta INC",
+      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit incalzire. str. Ariesul Mare",
+      "estimated_restore": "2026-12-22T14:30",
+      "on_time_probability": 0.207,
+      "basis_n": 29,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Arinii Dornei - bl. M28, I8, I4, I7, I3, I9, M27, M29, I6, M30 • Str Arieşul Mare - bl. A32, I11, I12, I10, I5, A31, A33, A34 • Ale Politehnicii - bl. I1, I2"
+    },
+    {
+      "sector": 6,
+      "pt_name": "SC 4/3 -MODULE TERMICE - Partial",
+      "blocks": 1,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie camin BL. C4",
+      "estimated_restore": "2026-12-22T13:00",
+      "on_time_probability": 0.156,
+      "basis_n": 45,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Crinul de Pădure - bl. G5"
+    },
+    {
+      "sector": 6,
+      "pt_name": "1/1 - Partial",
+      "blocks": 8,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie camin BL. C4",
+      "estimated_restore": "2026-12-22T13:00",
+      "on_time_probability": 0.13,
+      "basis_n": 23,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Drumul Taberei - bl. C2,T8 • Ale Poiana Sibiului - bl. C4, C5 • Str Sibiu - bl. E1, E2, E3, T9"
     },
     {
       "sector": 6,
