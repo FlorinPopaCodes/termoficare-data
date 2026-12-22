@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-22T19:45:07",
+  "scraped_at": "2026-12-22T20:45:07",
   "status": "ok",
   "outages": [
     {
@@ -15,6 +15,18 @@
       "basis_n": 1084,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Rece - Bl 8, SC.A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "D18 Mihai Bravu",
+      "blocks": 12,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-22T23:30",
+      "on_time_probability": 0.401,
+      "basis_n": 242,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Matei Voievod - bl. O1, O2, O3, D18, MATEI VOIEVOD • Str Medic Constantin Zlătescu - bl.V5, V4 • Şos Mihai Bravu - bl.D22, V6, D23, D20, D21, D24, D19, D18 SC.C"
     },
     {
       "sector": 2,
@@ -339,6 +351,15 @@
     },
     {
       "sector": 2,
+      "pt_name": "33 Muncii",
+      "blocks": 3,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
+      "estimated_restore": null,
+      "zone_raw": "• Bld Basarabia - bl.31, 32, 33"
+    },
+    {
+      "sector": 2,
       "pt_name": "2 Voiniceni",
       "blocks": 26,
       "service": "Deficienta INC",
@@ -363,6 +384,15 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Amiral Ioan Murgescu - bl.401 • Şos Pantelimon - bl.404-405, 400, 402A, 403A, 402, 403 • Str Baicului - bl.401A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "1 Socului",
+      "blocks": 14,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
+      "estimated_restore": null,
+      "zone_raw": "• Ale Mozaicului - bl.B1, B2, B3 sc.A+B,C; B5, B4, B7, B8, B9 sc.A,B,C • Bld Chişinău - bl. B6 sc.A,B,C; A7, A7 bis, A8 • Str Cernăuţi - bl. A9 • Str Dimitrie Hârlescu - bl. A6"
     },
     {
       "sector": 2,
@@ -410,9 +440,9 @@
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
       "estimated_restore": "2026-12-22T20:30",
-      "on_time_probability": 0.25,
-      "basis_n": 36,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Cal Vitan - bl. 2, 3, 9, 10, 7C, 2A, 1, 1A, 1B • Str Lugojana - bl. 12, 11 • Str Dristorului - bl. 6 • Ale Râmnicu Sărat - bl. 2B, 7B,7A,15 • Str Râmnicu Vâlcea - bl. 15, 15B, 15A • Str Baia Mare - bl. 4, 8, 7A1,12A 5, 7, 12B"
     },
     {
@@ -510,15 +540,15 @@
     },
     {
       "sector": 5,
-      "pt_name": "9 Margeanului",
-      "blocks": 36,
+      "pt_name": "9 Margeanului - Partial",
+      "blocks": 4,
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-22T20:30",
-      "on_time_probability": 0.562,
-      "basis_n": 73,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Sold. Ene Modoran - bl. M162, M169, M174, M179, M185, M191 • Str Dumbrava Nouă - bl. M109, M109A, M165 • Str Bârnova - bl. M110, M 111A, M111B, M111C, M113B, M113C, M163, M164, M187 • Str Bârca - bl. M103, M105, M106, M107, M107A, M108, M160, M161, M179A, M186, M104 • Str Focşani - bl. M181, M182, M188 • Str Mărgeanului - bl. M100, M101, M102 • Str Iancu Jianu - bl. M180"
+      "estimated_restore": "2026-12-23T15:30",
+      "on_time_probability": 0.503,
+      "basis_n": 6692,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Sold. Ene Modoran - bl. M179 • Str Bârca - bl. M179A, M186 • Str Focşani - bl. M188"
     },
     {
       "sector": 5,
@@ -559,7 +589,7 @@
       "blocks": 10,
       "service": "Oprire ACC/INC",
       "cause": "Depistare și remediere avarie rețea primară",
-      "estimated_restore": "2026-12-22T23:30",
+      "estimated_restore": "2026-12-23T23:30",
       "on_time_probability": 0.441,
       "basis_n": 34,
       "basis_bucket": "pt_cause_slip",
@@ -571,7 +601,7 @@
       "blocks": 6,
       "service": "Oprire ACC/INC",
       "cause": "Depistare și remediere avarie rețea primară",
-      "estimated_restore": "2026-12-22T23:30",
+      "estimated_restore": "2026-12-23T23:30",
       "on_time_probability": 0.433,
       "basis_n": 30,
       "basis_bucket": "pt_cause_slip",
@@ -583,7 +613,7 @@
       "blocks": 19,
       "service": "Oprire ACC/INC",
       "cause": "Depistare și remediere avarie rețea primară",
-      "estimated_restore": "2026-12-22T23:30",
+      "estimated_restore": "2026-12-23T23:30",
       "on_time_probability": 0.357,
       "basis_n": 28,
       "basis_bucket": "pt_cause_slip",
@@ -595,7 +625,7 @@
       "blocks": 28,
       "service": "Oprire ACC/INC",
       "cause": "Depistare și remediere avarie rețea primară",
-      "estimated_restore": "2026-12-22T23:30",
+      "estimated_restore": "2026-12-23T23:30",
       "on_time_probability": 0.393,
       "basis_n": 28,
       "basis_bucket": "pt_cause_slip",
@@ -607,7 +637,7 @@
       "blocks": 18,
       "service": "Oprire ACC/INC",
       "cause": "Depistare și remediere avarie rețea primară",
-      "estimated_restore": "2026-12-22T23:30",
+      "estimated_restore": "2026-12-23T23:30",
       "on_time_probability": 0.452,
       "basis_n": 31,
       "basis_bucket": "pt_cause_slip",
