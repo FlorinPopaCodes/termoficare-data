@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-22T18:15:08",
+  "scraped_at": "2026-12-22T18:45:08",
   "status": "ok",
   "outages": [
     {
@@ -240,12 +240,12 @@
     },
     {
       "sector": 2,
-      "pt_name": "Judetului",
-      "blocks": 6,
+      "pt_name": "Opanez",
+      "blocks": 22,
       "service": "Deficienta ACC/INC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
       "estimated_restore": null,
-      "zone_raw": "• Str Judeţului - bl.18, 19, 20, 17, 20 NOU • Bld Lacul Tei - bl.19NOU"
+      "zone_raw": "• Str Vidin - bl. L5, 51, 50 • Str Opanez - L1, 70 72, C1, 71, 73, 75, 77, 74, 79BIS • Str Aromei - bl. L4; L3 • Str Zambilelor - bl. L2; C2,,16 63, 61; imobil"
     },
     {
       "sector": 2,
