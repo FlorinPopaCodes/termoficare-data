@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-22T20:45:07",
+  "scraped_at": "2026-12-22T21:30:07",
   "status": "ok",
   "outages": [
     {
@@ -174,30 +174,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "ICB",
-      "blocks": 2,
-      "service": "Oprire ACC/INC",
-      "cause": "Izolare Tronson CFT3-CFT1 Pentru Depistare SI Remediare Avarii",
-      "estimated_restore": "2026-12-23T23:00",
-      "on_time_probability": 0.182,
-      "basis_n": 44,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Lacul Tei -"
-    },
-    {
-      "sector": 2,
-      "pt_name": "5 Lacul Tei",
-      "blocks": 12,
-      "service": "Oprire ACC/INC",
-      "cause": "Izolare Tronson CFT3-CFT1 Pentru Depistare SI Remediare Avarii",
-      "estimated_restore": "2026-12-23T23:00",
-      "on_time_probability": 0.403,
-      "basis_n": 129,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Tuzla - bl.11, 11A • Str Grigore C. Moisil - bl.9, 10, 8, 6A, 6 • Bld Lacul Tei - bl.5A2, 5, 5A1, 4, 6B"
-    },
-    {
-      "sector": 2,
       "pt_name": "ALMO",
       "blocks": 5,
       "service": "Deficienta INC",
@@ -246,16 +222,25 @@
       "pt_name": "1 Colentina",
       "blocks": 7,
       "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Maşina de Pâine - bl.2, T111, 1 • Str Vaporul lui Assan - bl.4 • Str Irimicului - bl.1, 2, 3"
+    },
+    {
+      "sector": 2,
+      "pt_name": "ICB",
+      "blocks": 2,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
+      "estimated_restore": null,
+      "zone_raw": "• Bld Lacul Tei -"
     },
     {
       "sector": 2,
       "pt_name": "Opanez",
       "blocks": 22,
       "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Vidin - bl. L5, 51, 50 • Str Opanez - L1, 70 72, C1, 71, 73, 75, 77, 74, 79BIS • Str Aromei - bl. L4; L3 • Str Zambilelor - bl. L2; C2,,16 63, 61; imobil"
     },
@@ -264,7 +249,7 @@
       "pt_name": "P10 Foisor",
       "blocks": 1,
       "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Oborul Nou - P10"
     },
@@ -273,16 +258,25 @@
       "pt_name": "29 Stefan cel Mare",
       "blocks": 4,
       "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Şos Ştefan cel Mare - bl.29, 29A-B, 27, 28"
+    },
+    {
+      "sector": 2,
+      "pt_name": "5 Lacul Tei",
+      "blocks": 12,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
+      "estimated_restore": null,
+      "zone_raw": "• Str Tuzla - bl.11, 11A • Str Grigore C. Moisil - bl.9, 10, 8, 6A, 6 • Bld Lacul Tei - bl.5A2, 5, 5A1, 4, 6B"
     },
     {
       "sector": 2,
       "pt_name": "1 Cheile Zanoagei",
       "blocks": 19,
       "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Cristea Mateescu - bl.T4A, T6A, T4B • Str Petre Antonescu - bl.T3A, T3B, T3C • Str Grigore Ionescu - bl.T8A, T7A , T7B, T7C, T6B • Str Brebu - bl.T9B, T9A, T10, T11, T5 • Str Oteşani - bl.T1, T2, T8B"
     },
@@ -291,7 +285,7 @@
       "pt_name": "P7 Foisor",
       "blocks": 1,
       "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Şos Mihai Bravu - bl. P7"
     },
@@ -300,7 +294,7 @@
       "pt_name": "Ramuri Tei",
       "blocks": 13,
       "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Vidin - bl.59, 58 Bis, 54, 57, 58, 55, 53, 56 • Str Gheorghe Ţiţeica - bl.54Bis, 52Bis, 56BIS • Str Zambilelor - bl.62; TEI"
     },
@@ -309,7 +303,7 @@
       "pt_name": "2 Cheile Zanoagei",
       "blocks": 23,
       "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Alexandru cel Bun - bl.T21A, T19A, T16; T18, T17A, T21B, T17B, T19B; T20, T22 ; • Str Cristea Mateescu - bl.T15C,T15A,T15B • Str Grigore Ionescu - bl.T26, T14, T13, T28, T27 , T25 • Str Oteşani - bl.T23A, T24A, T24, T23B"
     },
@@ -318,7 +312,7 @@
       "pt_name": "3 Cheile Zanoagei",
       "blocks": 8,
       "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Berechet - bl.T31A • Str Inginerilor Tei - bl.T31B, T30C, T30B, T30A • Bld Ghica Tei - bl.T32, T33, • Str Oteşani - Camin C7 (Bl.T29)"
     },
@@ -327,7 +321,7 @@
       "pt_name": "13 Lacul Tei",
       "blocks": 11,
       "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Grigore C. Moisil - bl. 13B, 7B, 7 • Bld Lacul Tei - bl. 14, 15A, 18, 16, 17, 13A, imob. nr.89-91, 77 • Str Opanez - bl.15B"
     },
@@ -336,7 +330,7 @@
       "pt_name": "4 Cheile Zanoagei",
       "blocks": 26,
       "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Alexandru cel Bun - BL.T61; T50 sc.1 • Str Deleni - bl.T69, T65, T63; T66, T74, T64 • Str Grigore Ionescu - bl.T71, T75, T72, T59, T60, T73 • Str Maica Domnului - bl.T56, T57, T58, T54, T55, T52, T53, T51, T50 sc.2 • Str Oteşani - bl.T70, T68, T67, T62"
     },
@@ -345,7 +339,7 @@
       "pt_name": "Luncsoara",
       "blocks": 13,
       "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Deda - bl.48B • Şos Ştefan cel Mare - bl. 46, 45 ,44, 43 • Str Viitorului - bl.49 • Str Luncşoara - bl.48A, 52, 54 • Str Făinari - bl.50 , 51, 53, 55"
     },
@@ -439,10 +433,10 @@
       "blocks": 22,
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-22T20:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-22T23:00",
+      "on_time_probability": 0.25,
+      "basis_n": 36,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Vitan - bl. 2, 3, 9, 10, 7C, 2A, 1, 1A, 1B • Str Lugojana - bl. 12, 11 • Str Dristorului - bl. 6 • Ale Râmnicu Sărat - bl. 2B, 7B,7A,15 • Str Râmnicu Vâlcea - bl. 15, 15B, 15A • Str Baia Mare - bl. 4, 8, 7A1,12A 5, 7, 12B"
     },
     {
