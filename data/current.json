@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-22T13:00:09",
+  "scraped_at": "2026-12-22T13:30:08",
   "status": "ok",
   "outages": [
     {
@@ -27,6 +27,102 @@
       "basis_n": 1084,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Rece - Bl 8, SC.A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "33 Muncii",
+      "blocks": 3,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-22T23:30",
+      "on_time_probability": 0.495,
+      "basis_n": 91,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Basarabia - bl.31, 32, 33"
+    },
+    {
+      "sector": 2,
+      "pt_name": "18 Pantelimon",
+      "blocks": 10,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-22T23:30",
+      "on_time_probability": 0.239,
+      "basis_n": 142,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Fântânica - bl.204, 203, imob.Nr.14A • Şos Pantelimon - bl.206, 205sc.A,B, 400B, 400A, 400C • Ale Cislău - bl.10, 9A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "P16 Mihai Bravu",
+      "blocks": 8,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-22T23:30",
+      "on_time_probability": 0.369,
+      "basis_n": 160,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Mihai Bravu - bl.P16-P16A, P16Bis • Bld Ferdinand I - bl.P32, P31, P33, P17 • Str Avrig - bl.P33A • Str Ziduri Între Vii - imob.Nr.11"
+    },
+    {
+      "sector": 2,
+      "pt_name": "E2 Vatra Luminoasa",
+      "blocks": 10,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-22T23:30",
+      "on_time_probability": 0.3,
+      "basis_n": 80,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Vatra Luminoasă - bl. 1 • Str Lt. Victor Manu - bl. C1, C2, E1 • Str Ciurea - bl. Y2, A1, A2, A3, Y1, E2"
+    },
+    {
+      "sector": 2,
+      "pt_name": "19 Pantelimon",
+      "blocks": 18,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-22T23:30",
+      "on_time_probability": 0.467,
+      "basis_n": 30,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Slt. Gheorghe Stănescu - bl.219, 213, 212 • Str Slt. Dima Cristescu - bl.216, 215, 218, 217, 222, 221, 220, 214 • Şos Iancului - bl.104, 105A • Şos Pantelimon - bl.211, 209A, 210, 209, 210A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "3 Vaselor",
+      "blocks": 18,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-22T23:30",
+      "on_time_probability": 0.453,
+      "basis_n": 159,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Mihai Bravu - bl.P3, P30A, 4, 4Bis, P14, P12, P15Bis, P15, P13 • Str Pictor Oscar Obedeanu - imob.Nr.18 • Ale Avrig - bl.P4, P5, P6, P18Bis, P30, P18, P19Bis, P19"
+    },
+    {
+      "sector": 2,
+      "pt_name": "23 Baicului",
+      "blocks": 23,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-22T23:30",
+      "on_time_probability": 0.314,
+      "basis_n": 185,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Tâmpa - bl.1B, 1C, 3C,11 • Str Fântânica - bl.7B, 8 • Str Baicului - bl. 2, 4, 5B, 1A, 5A; 3A • Str Costache Conachi - bl.6C, 5E, 6B, 5C, 6A, 5D, 7A • Ale Cislău - bl.3B, 3D, 3E, 9B, 9C"
+    },
+    {
+      "sector": 2,
+      "pt_name": "1 Republicii",
+      "blocks": 17,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-22T23:30",
+      "on_time_probability": 0.388,
+      "basis_n": 147,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Mihai Bravu - bl.D17, D16, D3, D4, D1, D2, D5 • Int Sg. Ion Tancu - imob. Nr.6, 8, 1, 5, 3, 4, 8 • Int Serg. Ion Panţâru - imob.Nr.10, 3, 8"
     },
     {
       "sector": 2,
@@ -525,6 +621,18 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Şos Pantelimon - bl.41, 46, 47"
+    },
+    {
+      "sector": 3,
+      "pt_name": "9 Vitan - Partial",
+      "blocks": 3,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum (Bl.V35)",
+      "estimated_restore": "2026-12-22T15:00",
+      "on_time_probability": 0.474,
+      "basis_n": 10496,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Vlaicu Vodă - bl. V34C, • Cal Vitan - bl. V34A, V35"
     },
     {
       "sector": 3,
