@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-22T10:15:08",
+  "scraped_at": "2026-12-22T10:30:08",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "13-1 Mai",
+      "blocks": 16,
+      "service": "Oprire ACC",
+      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de apa calda de consum",
+      "estimated_restore": "2026-12-22T14:00",
+      "on_time_probability": 0.52,
+      "basis_n": 25,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Constantin Stere - imob.Nr.56, 52, • Bld Ion Mihalache - bl. 13, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21 • Str Rucăr - imob. Nr.31, 31A, 40"
+    },
     {
       "sector": 1,
       "pt_name": "MODUL TERMIC C13",
@@ -27,6 +39,18 @@
       "basis_n": 1084,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Rece - Bl 8, SC.A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "1 Fundeni - Partial",
+      "blocks": 1,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
+      "estimated_restore": "2026-12-22T14:00",
+      "on_time_probability": 0.492,
+      "basis_n": 11933,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Răscoala 1907 - bl.15"
     },
     {
       "sector": 2,
