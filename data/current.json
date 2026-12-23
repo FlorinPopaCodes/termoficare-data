@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-23T09:30:06",
+  "scraped_at": "2026-12-23T10:15:07",
   "status": "ok",
   "outages": [
     {
@@ -162,6 +162,30 @@
     },
     {
       "sector": 2,
+      "pt_name": "17-18 Petricani",
+      "blocks": 15,
+      "service": "Oprire ACC/INC",
+      "cause": "Deblindare si reintregire retea termica primara",
+      "estimated_restore": "2026-12-23T22:30",
+      "on_time_probability": 0.32,
+      "basis_n": 306,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Doamna Ghica - bl.1, 2, 3 ,4 • Str Lăptari Tei - bl.26,25 • Bld Lacul Tei - bl.17-18 • Str Teiul Doamnei - bl.M14,15, 16, 24, 23, 22, 21, 20 • Int Teiul Doamnei - bl. 19"
+    },
+    {
+      "sector": 2,
+      "pt_name": "24 Delfinului",
+      "blocks": 23,
+      "service": "Oprire ACC/INC",
+      "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la punctul termic",
+      "estimated_restore": "2026-12-23T12:00",
+      "on_time_probability": 0.631,
+      "basis_n": 84,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Delfinului - bl.D30, D21, D16, D20, D18, D19, D11, D17 • Ale Dobrina - bl. D10, D12 • Str Ciocârliei - bl.D25, D27, D26, D28, D13, D29, D15, D8, D14, D9, D24 • Şos Fundeni - bl.D22, D23"
+    },
+    {
+      "sector": 2,
       "pt_name": "10 Pantelimon",
       "blocks": 15,
       "service": "Oprire ACC/INC",
@@ -213,6 +237,15 @@
       "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Nada Florilor - bl.14, 13, 5 • Str Petre Antonescu - bl.11, 12, 23, 24, 26, 25 • Str Braşoveni - bl.15, 17, 19, 16, 18, 20, 7, 4, 3 • Str Lăptari Tei - bl. 6 • Str Teiul Doamnei - bl.8, 9, 10, 21, 22, 1, 2"
+    },
+    {
+      "sector": 2,
+      "pt_name": "3 Petricani",
+      "blocks": 12,
+      "service": "Deficienta INC",
+      "cause": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
+      "estimated_restore": null,
+      "zone_raw": "• Str Doamna Ghica - bl.2, 3, 3A SC.A • Str Ion Berindei - bl.1 SC.A,B,C; 1 SC.D • Str Luntrei - bl.7, 8A, 8B, 10 • Str Lăptari Tei - bl..4; 3A SC.B • Str Ripiceni - bl.11, 12, 6, 9, 5"
     },
     {
       "sector": 2,
@@ -460,7 +493,7 @@
       "blocks": 1,
       "service": "Oprire ACC/INC",
       "cause": "Izolare Tronson racord MAPN (02456 BAICENI), inlocuire conducta Dn150 mm",
-      "estimated_restore": "2026-12-23T15:00",
+      "estimated_restore": "2026-12-24T15:00",
       "on_time_probability": 0.395,
       "basis_n": 585,
       "basis_bucket": "sector_cause_slip",
@@ -472,7 +505,7 @@
       "blocks": 11,
       "service": "Oprire ACC/INC",
       "cause": "Izolare Tronson racord MAPN (02456 BAICENI), inlocuire conducta Dn150 mm",
-      "estimated_restore": "2026-12-23T15:00",
+      "estimated_restore": "2026-12-24T15:00",
       "on_time_probability": 0.332,
       "basis_n": 1805,
       "basis_bucket": "sector_cause_slip",
