@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-23T15:15:07",
+  "scraped_at": "2026-12-23T15:30:06",
   "status": "ok",
   "outages": [
     {
@@ -51,18 +51,6 @@
       "basis_n": 306,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Doamna Ghica - bl.1, 2, 3 ,4 • Str Lăptari Tei - bl.26,25 • Bld Lacul Tei - bl.17-18 • Str Teiul Doamnei - bl.M14,15, 16, 24, 23, 22, 21, 20 • Int Teiul Doamnei - bl. 19"
-    },
-    {
-      "sector": 2,
-      "pt_name": "Sala de Sport UTCB",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Izolare Tronson CFT3-CFT1 Pentru Depistare SI Remediare Avarii.",
-      "estimated_restore": "2026-12-23T23:00",
-      "on_time_probability": 0.308,
-      "basis_n": 39,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Lacul Tei -"
     },
     {
       "sector": 2,
@@ -243,18 +231,6 @@
       "basis_n": 65,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Secuilor - bl. 21, 22 • Ale Donea Diana Alexandra - bl.19, 32, V18, 19B • Str Rezonanţei - bl. 15+16 • Bld Constantin Brâncoveanu - bl. 29, 30 • Ale Cricovul Dulce - bl. 15, 16, 17, 18, 17-18, N16, N17, N18, N19, N21, Policlinica • Ale Adrian Dan Urucu - bl. 20, 31, N17, Gradinița nr.227"
-    },
-    {
-      "sector": 5,
-      "pt_name": "9 Margeanului - Partial",
-      "blocks": 4,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-23T15:30",
-      "on_time_probability": 0.503,
-      "basis_n": 6696,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Sold. Ene Modoran - bl. M179 • Str Bârca - bl. M179A, M186 • Str Focşani - bl. M188"
     },
     {
       "sector": 5,
