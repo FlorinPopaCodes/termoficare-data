@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-23T17:00:11",
+  "scraped_at": "2026-12-23T17:30:13",
   "status": "ok",
   "outages": [
     {
@@ -10,10 +10,10 @@
       "blocks": 1,
       "service": "Deficienta ACC/INC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-23T17:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-23T21:00",
+      "on_time_probability": 0.243,
+      "basis_n": 74,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Floreasca - bl.1F"
     },
     {
@@ -22,10 +22,10 @@
       "blocks": 25,
       "service": "Deficienta ACC/INC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-23T17:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-23T21:00",
+      "on_time_probability": 0.357,
+      "basis_n": 56,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str N. Constantinescu - bl. 15A, 14, 14A, 16, 16A, 13, 15, imob.Nr.60 • Str Lt. D. Darian - Nr.27 • Str George Călinescu - bl. 17, 17A, 19A, 20B, 20A • Str Gen. Andrei Popovici - bl. 8, 7, 8A, 7A, imob.Nr.65, 41 • Str Constantin D. Aricescu - bl. 21, 20 • Str Ştefan Protopopescu - bl. 3, 4, 2"
     },
     {
@@ -34,10 +34,10 @@
       "blocks": 11,
       "service": "Deficienta ACC/INC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-23T17:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-23T21:00",
+      "on_time_probability": 0.24,
+      "basis_n": 50,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str N. Constantinescu - bl. 9, 11, 11A • Str Lt. D. Darian - bl. 11B, 23 • Str Lt. Radu Beller - bl. 20, 22 • Str Gen. Andrei Popovici - bl. 6, 1+1B • Str Ştefan Protopopescu - bl. 24 • Str Puţul lui Zamfir - bl. 20A"
     },
     {
@@ -228,18 +228,6 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
-    },
-    {
-      "sector": 6,
-      "pt_name": "3 Uverturii - Partial",
-      "blocks": 3,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie în punctul termic pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-23T17:30",
-      "on_time_probability": 0.414,
-      "basis_n": 11157,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Fabricii - bl. 15C • Bld Iuliu Maniu - bl. 15A, 15B"
     },
     {
       "sector": 6,
