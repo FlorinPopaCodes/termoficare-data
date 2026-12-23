@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-23T11:15:08",
+  "scraped_at": "2026-12-23T11:30:09",
   "status": "ok",
   "outages": [
     {
@@ -348,6 +348,18 @@
       "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Deda - bl.48B • Şos Ştefan cel Mare - bl. 46, 45 ,44, 43 • Str Viitorului - bl.49 • Str Luncşoara - bl.48A, 52, 54 • Str Făinari - bl.50 , 51, 53, 55"
+    },
+    {
+      "sector": 3,
+      "pt_name": "3X",
+      "blocks": 3,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie circuit primar",
+      "estimated_restore": "2026-12-23T23:30",
+      "on_time_probability": 0.574,
+      "basis_n": 68,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Sold. Niculae T. Sebe - bl.W2, L42 • Bld Nicolae Grigorescu - bl.W1"
     },
     {
       "sector": 3,
