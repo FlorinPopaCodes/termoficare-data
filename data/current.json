@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-23T11:45:07",
+  "scraped_at": "2026-12-23T12:00:08",
   "status": "ok",
   "outages": [
     {
@@ -131,9 +131,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la punctul termic",
       "estimated_restore": "2026-12-23T12:00",
-      "on_time_probability": 0.482,
-      "basis_n": 83,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Ştirbei Vodă - bl. 21A, 24A, 20B, 23A, 26A, 20C, 22A, 22B, 24B, 24C, 25C, 25D, 26B, 10F2, 10G, 26C, 23B • Str Berzei - bl. 25A, 25B • Cal Plevnei - bl. 10B, 10C, 10D, 10D2, 10E, 10F1"
     },
     {
@@ -179,22 +179,10 @@
       "service": "Oprire ACC/INC",
       "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la punctul termic",
       "estimated_restore": "2026-12-23T12:00",
-      "on_time_probability": 0.631,
-      "basis_n": 84,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Delfinului - bl.D30, D21, D16, D20, D18, D19, D11, D17 • Ale Dobrina - bl. D10, D12 • Str Ciocârliei - bl.D25, D27, D26, D28, D13, D29, D15, D8, D14, D9, D24 • Şos Fundeni - bl.D22, D23"
-    },
-    {
-      "sector": 2,
-      "pt_name": "10 Pantelimon",
-      "blocks": 15,
-      "service": "Oprire ACC/INC",
-      "cause": "Probe mecanice in vederea depistarii pierderilor",
-      "estimated_restore": "2026-12-23T12:30",
-      "on_time_probability": 0.356,
-      "basis_n": 751,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Alexandru Ipsilanti - bl.29Bis, 29E • Str Logofătul Dan - bl.22 • Str Bodeşti - bl.29A, 29B • Şos Pantelimon - bl.3, 4 • Str Armaşul Marcu - bl. 23, 24, 28, 27, 29, 25, 26 • Str Cluceru Sandu - bl.29C"
     },
     {
       "sector": 2,
