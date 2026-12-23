@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-23T12:00:08",
+  "scraped_at": "2026-12-23T12:30:08",
   "status": "ok",
   "outages": [
     {
@@ -123,18 +123,6 @@
       "basis_n": 50,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str N. Constantinescu - bl. 9, 11, 11A • Str Lt. D. Darian - bl. 11B, 23 • Str Lt. Radu Beller - bl. 20, 22 • Str Gen. Andrei Popovici - bl. 6, 1+1B • Str Ştefan Protopopescu - bl. 24 • Str Puţul lui Zamfir - bl. 20A"
-    },
-    {
-      "sector": 1,
-      "pt_name": "Ştirbei Vodă",
-      "blocks": 25,
-      "service": "Oprire ACC/INC",
-      "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la punctul termic",
-      "estimated_restore": "2026-12-23T12:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Ştirbei Vodă - bl. 21A, 24A, 20B, 23A, 26A, 20C, 22A, 22B, 24B, 24C, 25C, 25D, 26B, 10F2, 10G, 26C, 23B • Str Berzei - bl. 25A, 25B • Cal Plevnei - bl. 10B, 10C, 10D, 10D2, 10E, 10F1"
     },
     {
       "sector": 1,
