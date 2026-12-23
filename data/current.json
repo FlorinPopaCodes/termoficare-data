@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-23T09:15:09",
+  "scraped_at": "2026-12-23T09:30:06",
   "status": "ok",
   "outages": [
     {
@@ -159,6 +159,18 @@
       "basis_n": 1072,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Rece - Bl 8, SC.A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "10 Pantelimon",
+      "blocks": 15,
+      "service": "Oprire ACC/INC",
+      "cause": "Probe mecanice in vederea depistarii pierderilor",
+      "estimated_restore": "2026-12-23T12:30",
+      "on_time_probability": 0.356,
+      "basis_n": 751,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Alexandru Ipsilanti - bl.29Bis, 29E • Str Logofătul Dan - bl.22 • Str Bodeşti - bl.29A, 29B • Şos Pantelimon - bl.3, 4 • Str Armaşul Marcu - bl. 23, 24, 28, 27, 29, 25, 26 • Str Cluceru Sandu - bl.29C"
     },
     {
       "sector": 2,
