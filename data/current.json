@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-23T14:15:08",
+  "scraped_at": "2026-12-23T14:30:07",
   "status": "ok",
   "outages": [
     {
@@ -123,18 +123,6 @@
       "basis_n": 50,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str N. Constantinescu - bl. 9, 11, 11A • Str Lt. D. Darian - bl. 11B, 23 • Str Lt. Radu Beller - bl. 20, 22 • Str Gen. Andrei Popovici - bl. 6, 1+1B • Str Ştefan Protopopescu - bl. 24 • Str Puţul lui Zamfir - bl. 20A"
-    },
-    {
-      "sector": 1,
-      "pt_name": "Ct Baneasa agronomi - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie retea secundara pe circuitul de apa calda de consum, Strada Somesul Rece",
-      "estimated_restore": "2026-12-23T23:30",
-      "on_time_probability": 0.288,
-      "basis_n": 1072,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Someşul Rece - Bl 8, SC.A"
     },
     {
       "sector": 2,
@@ -294,6 +282,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "Galvani Tei",
+      "blocks": 9,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-23T23:30",
+      "on_time_probability": 0.469,
+      "basis_n": 98,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Johannes K. Kepler - bl.K/4/1; 2 • Bld Lacul Tei - bl.7, 8, 5, 6 • Str Păstorului - bl.4, 3, 4Bis"
+    },
+    {
+      "sector": 2,
       "pt_name": "Ziduri Mosi",
       "blocks": 7,
       "service": "Deficienta ACC/INC",
@@ -392,9 +392,9 @@
       "service": "Oprire ACC",
       "cause": "Remediat avarie la bucla de contorizare",
       "estimated_restore": "2026-12-23T14:30",
-      "on_time_probability": 0.184,
-      "basis_n": 38,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Constantin Titel Petrescu - bl. C38"
     },
     {
