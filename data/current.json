@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-23T18:15:10",
+  "scraped_at": "2026-12-23T18:30:08",
   "status": "ok",
   "outages": [
     {
@@ -54,18 +54,6 @@
     },
     {
       "sector": 1,
-      "pt_name": "1 Ilie Pintilie",
-      "blocks": 9,
-      "service": "Deficienta INC",
-      "cause": "Manevre de echilibrare hidraulică a rețelei primare",
-      "estimated_restore": "2026-12-23T23:30",
-      "on_time_probability": 0.55,
-      "basis_n": 20,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Mexic - bl. 1, I3 • Str Londra - bl. 4 • Str Louis Blanc - bl.I 1 • Str Argentina - bl. I2 • Bld Ilie Pintilie - • Bld Iancu de Hunedoara - bl. 2, 3, I1"
-    },
-    {
-      "sector": 1,
       "pt_name": "Floreasca",
       "blocks": 1,
       "service": "Deficienta ACC/INC",
@@ -75,6 +63,18 @@
       "basis_n": 74,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Floreasca - bl.1F"
+    },
+    {
+      "sector": 1,
+      "pt_name": "1 Ilie Pintilie",
+      "blocks": 9,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-23T21:00",
+      "on_time_probability": 0.483,
+      "basis_n": 29,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Mexic - bl. 1, I3 • Str Londra - bl. 4 • Str Louis Blanc - bl.I 1 • Str Argentina - bl. I2 • Bld Ilie Pintilie - • Bld Iancu de Hunedoara - bl. 2, 3, I1"
     },
     {
       "sector": 1,
