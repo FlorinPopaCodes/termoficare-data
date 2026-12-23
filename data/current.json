@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-23T23:30:08",
+  "scraped_at": "2026-12-24T00:00:06",
   "status": "ok",
   "outages": [
     {
@@ -10,10 +10,10 @@
       "blocks": 3,
       "service": "Deficienta INC",
       "cause": "Manevre de echilibrare hidraulică a rețelei primare",
-      "estimated_restore": "2026-12-23T23:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-24T09:00",
+      "on_time_probability": 0.273,
+      "basis_n": 22,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Griviţei - bl. 150 • Str Alexandru Depărăţeanu - imob.Nr.4, 6"
     },
     {
@@ -22,10 +22,10 @@
       "blocks": 4,
       "service": "Deficienta INC",
       "cause": "Manevre de echilibrare hidraulică a rețelei primare",
-      "estimated_restore": "2026-12-23T23:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-24T09:00",
+      "on_time_probability": 0.276,
+      "basis_n": 1720,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Şos Nicolae Titulescu - bl. A7, A1 • Str Buzeşti - bl. A5, A6"
     },
     {
@@ -34,10 +34,10 @@
       "blocks": 4,
       "service": "Deficienta INC",
       "cause": "Manevre de echilibrare hidraulică a rețelei primare",
-      "estimated_restore": "2026-12-23T23:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-24T09:00",
+      "on_time_probability": 0.276,
+      "basis_n": 1720,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Grigore Alexandrescu - bl. H1 • Bld Iancu de Hunedoara - bl. H5, H6, H4"
     },
     {
@@ -46,10 +46,10 @@
       "blocks": 9,
       "service": "Deficienta INC",
       "cause": "Manevre de echilibrare hidraulică a rețelei primare",
-      "estimated_restore": "2026-12-23T23:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-24T09:00",
+      "on_time_probability": 0.55,
+      "basis_n": 20,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Mexic - bl. 1, I3 • Str Londra - bl. 4 • Str Louis Blanc - bl.I 1 • Str Argentina - bl. I2 • Bld Ilie Pintilie - • Bld Iancu de Hunedoara - bl. 2, 3, I1"
     },
     {
@@ -58,10 +58,10 @@
       "blocks": 5,
       "service": "Deficienta INC",
       "cause": "Manevre de echilibrare hidraulică a rețelei primare",
-      "estimated_restore": "2026-12-23T23:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-24T09:00",
+      "on_time_probability": 0.276,
+      "basis_n": 1720,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Cal Victoriei - bl. D4, D1, D5, D6 • Str Grigore Alexandrescu - bl. D7"
     },
     {
