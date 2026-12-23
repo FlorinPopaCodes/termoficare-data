@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-24T00:00:06",
+  "scraped_at": "2026-12-24T00:15:07",
   "status": "ok",
   "outages": [
     {
@@ -228,42 +228,6 @@
       "cause": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
-    },
-    {
-      "sector": 6,
-      "pt_name": "11 Liniei",
-      "blocks": 10,
-      "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a încălzirii in urma remedierii avariei pe reteaua primara.",
-      "estimated_restore": "2026-12-24T08:00",
-      "on_time_probability": 0.305,
-      "basis_n": 1464,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Moineşti - bl. 16, 20 • Str Mohorului - bl. 17 • Str Moineşti - bl. 14, 15, 18 • Str Vistiernicul Stavrinos - bl. 135A • Str Valea Lungă - bl. 19, 21, 22"
-    },
-    {
-      "sector": 6,
-      "pt_name": "MILITARI - 9 Placare",
-      "blocks": 19,
-      "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a încălzirii in urma remedierii avariei pe reteaua primara.",
-      "estimated_restore": "2026-12-24T08:00",
-      "on_time_probability": 0.305,
-      "basis_n": 1464,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Mohorului - bl. 137, 138, 139, 141, 143, 145A • Int Crainicului - bl. Z7, Z8, Z9, Z10, Z11, Z12, Z13, Z14 • Str Cărăbuşului - bl. 145 • Str Valea Lungă - bl. 139A, 140, 142, 144"
-    },
-    {
-      "sector": 6,
-      "pt_name": "MILITARI - 2 Placare",
-      "blocks": 18,
-      "service": "Deficienta INC",
-      "cause": "Funcționare deficitară a încălzirii in urma remedierii avariei pe reteaua primara.",
-      "estimated_restore": "2026-12-24T08:00",
-      "on_time_probability": 0.305,
-      "basis_n": 1464,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Bld Iuliu Maniu - bl. 4 • Str Vistiernicul Stavrinos - bl. 1, 2, 3 • Str Iedului - Grădinița Prichindel • Str Hanul Ancuţei - bl. 146, 147, 147A, 148, Școala Gimnazială Ion Dumitriu • Str Valea Lungă - bl. 148A, Z1, Z2, Z3, Z4, Z5, Z6"
     },
     {
       "sector": 6,
