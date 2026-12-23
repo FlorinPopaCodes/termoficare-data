@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-23T11:00:07",
+  "scraped_at": "2026-12-23T11:15:08",
   "status": "ok",
   "outages": [
     {
@@ -159,6 +159,18 @@
       "basis_n": 1072,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Rece - Bl 8, SC.A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Mecanica Fina",
+      "blocks": 9,
+      "service": "Oprire ACC",
+      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
+      "estimated_restore": "2026-12-23T14:30",
+      "on_time_probability": 0.505,
+      "basis_n": 99,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Popa Lazăr - bl. Aversa • Şos Pantelimon - bl. P2, 5D, 5C, 5A, 5B, • Bld Ferdinand I - bl. E1- E4, G1- G3, imob.Nr.125"
     },
     {
       "sector": 2,
@@ -336,6 +348,18 @@
       "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Deda - bl.48B • Şos Ştefan cel Mare - bl. 46, 45 ,44, 43 • Str Viitorului - bl.49 • Str Luncşoara - bl.48A, 52, 54 • Str Făinari - bl.50 , 51, 53, 55"
+    },
+    {
+      "sector": 3,
+      "pt_name": "15 C5/2",
+      "blocks": 27,
+      "service": "Oprire ACC",
+      "cause": "Lucrari in punctul termic",
+      "estimated_restore": "2026-12-23T14:00",
+      "on_time_probability": 0.353,
+      "basis_n": 3361,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Sold. Ghiţă Şerban - bl. X11, X12, X17 • Str Sold. Stelian N. Mihale - bl. 1, 2, 3, G1, X8, X10, X16, PM92, PM93, PM94, PM95, PM96 • Str Miniş - bl. X7, PM91 • Str Plt. Petre D. Ionescu - bl. 6, X13, X14, X15, X18, X19, X20 • Str Plt. Radu Gheorghe - bl. 16 • Str Pătulului - bl. 4, 5"
     },
     {
       "sector": 3,
