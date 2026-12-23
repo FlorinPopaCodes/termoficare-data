@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-24T00:30:07",
+  "scraped_at": "2026-12-24T01:45:08",
   "status": "ok",
   "outages": [
     {
@@ -195,30 +195,6 @@
       "basis_n": 98,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Johannes K. Kepler - bl.K/4/1; 2 • Bld Lacul Tei - bl.7, 8, 5, 6 • Str Păstorului - bl.4, 3, 4Bis"
-    },
-    {
-      "sector": 6,
-      "pt_name": "UM 02574 (02456) (MApN)",
-      "blocks": 1,
-      "service": "Oprire ACC/INC",
-      "cause": "Izolare Tronson racord MAPN (02456 BAICENI), inlocuire conducta Dn150 mm",
-      "estimated_restore": "2026-12-24T15:00",
-      "on_time_probability": 0.395,
-      "basis_n": 585,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Drm Taberei - Instituție"
-    },
-    {
-      "sector": 6,
-      "pt_name": "Razoare",
-      "blocks": 11,
-      "service": "Oprire ACC/INC",
-      "cause": "Izolare Tronson racord MAPN (02456 BAICENI), inlocuire conducta Dn150 mm",
-      "estimated_restore": "2026-12-24T15:00",
-      "on_time_probability": 0.332,
-      "basis_n": 1805,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Int Lt. Gheorghe Caranda - bl. L • Int Drumul Taberei - bl. G4, K • Str Drumul Taberei - bl. I • Bld Timişoara - bl. B2, B3, B4, B5, H4 • Bld G-ral Vasile Milea - bl. B1"
     }
   ]
 }
