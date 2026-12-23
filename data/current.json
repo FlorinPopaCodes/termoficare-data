@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-23T13:30:14",
+  "scraped_at": "2026-12-23T13:45:08",
   "status": "ok",
   "outages": [
     {
@@ -135,6 +135,18 @@
       "basis_n": 1072,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Someşul Rece - Bl 8, SC.A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "D5 Mihai Bravu - Partial",
+      "blocks": 2,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
+      "estimated_restore": "2026-12-23T15:30",
+      "on_time_probability": 0.492,
+      "basis_n": 11936,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Şos Mihai Bravu - BL.D5 • Str Vitejiei - BL. 1"
     },
     {
       "sector": 2,
@@ -327,18 +339,6 @@
       "basis_n": 33,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Prof. Dr. Nicolau S. Stefan - bl. S1 • Str Baba Novac - bl. S2, S3"
-    },
-    {
-      "sector": 3,
-      "pt_name": "2 Placare-T - Partial",
-      "blocks": 2,
-      "service": "Oprire ACC/INC",
-      "cause": "Inlocuire conducta DN 150 ,pe circuitul de incalzire si remediere avarie CD acc - str.Gura Vadului",
-      "estimated_restore": "2026-12-23T20:30",
-      "on_time_probability": 0.431,
-      "basis_n": 1474,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Gura Vadului - bl. G25, G27"
     },
     {
       "sector": 4,
