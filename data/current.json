@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-23T18:00:09",
+  "scraped_at": "2026-12-23T18:15:10",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "3 P-Ţa Victoriei",
+      "blocks": 5,
+      "service": "Deficienta ACC",
+      "cause": "Manevre de echilibrare hidraulică a rețelei primare",
+      "estimated_restore": "2026-12-23T23:30",
+      "on_time_probability": 0.276,
+      "basis_n": 1720,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Cal Victoriei - bl. D4, D1, D5, D6 • Str Grigore Alexandrescu - bl. D7"
+    },
     {
       "sector": 1,
       "pt_name": "150 Grivita",
