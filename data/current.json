@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-23T15:30:06",
+  "scraped_at": "2026-12-23T16:45:08",
   "status": "ok",
   "outages": [
     {
@@ -200,24 +200,24 @@
       "sector": 4,
       "pt_name": "5 Metalurgiei",
       "blocks": 7,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie circuit primar - Al. Somesul Mare Nr. 3",
       "estimated_restore": "2026-12-23T16:00",
-      "on_time_probability": 0.258,
-      "basis_n": 66,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Bld Alexandru Obregia - bl. R7, II/32, II/34, II/33, R8, R9, R15"
     },
     {
       "sector": 4,
       "pt_name": "2 Zona II",
       "blocks": 19,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie circuit primar - Al. Somesul Mare Nr. 3",
       "estimated_restore": "2026-12-23T16:00",
-      "on_time_probability": 0.231,
-      "basis_n": 91,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Ale Someşul Mare - bl. A22, A23, E5, F7, F10 • Ale Stupilor - bl. A21, E7, E8, E9, E10, EF22, F8, F9, F11 • Bld Alexandru Obregia - bl. R10, R11 • Str Turnu Măgurele - bl. C1A, R12, Grădinița Nr.149 • Ale Covasna - bl. F6"
     },
     {
