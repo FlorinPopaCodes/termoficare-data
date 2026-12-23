@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-23T12:30:08",
+  "scraped_at": "2026-12-23T13:30:14",
   "status": "ok",
   "outages": [
     {
@@ -138,18 +138,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "Mecanica Fina",
-      "blocks": 9,
-      "service": "Oprire ACC",
-      "cause": "Avarie Apa Nova - lipsa apă rece la punctul termic",
-      "estimated_restore": "2026-12-23T14:30",
-      "on_time_probability": 0.505,
-      "basis_n": 99,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Popa Lazăr - bl. Aversa • Şos Pantelimon - bl. P2, 5D, 5C, 5A, 5B, • Bld Ferdinand I - bl. E1- E4, G1- G3, imob.Nr.125"
-    },
-    {
-      "sector": 2,
       "pt_name": "17-18 Petricani",
       "blocks": 15,
       "service": "Oprire ACC/INC",
@@ -159,18 +147,6 @@
       "basis_n": 306,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Doamna Ghica - bl.1, 2, 3 ,4 • Str Lăptari Tei - bl.26,25 • Bld Lacul Tei - bl.17-18 • Str Teiul Doamnei - bl.M14,15, 16, 24, 23, 22, 21, 20 • Int Teiul Doamnei - bl. 19"
-    },
-    {
-      "sector": 2,
-      "pt_name": "24 Delfinului",
-      "blocks": 23,
-      "service": "Oprire ACC/INC",
-      "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la punctul termic",
-      "estimated_restore": "2026-12-23T12:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Str Delfinului - bl.D30, D21, D16, D20, D18, D19, D11, D17 • Ale Dobrina - bl. D10, D12 • Str Ciocârliei - bl.D25, D27, D26, D28, D13, D29, D15, D8, D14, D9, D24 • Şos Fundeni - bl.D22, D23"
     },
     {
       "sector": 2,
@@ -219,54 +195,6 @@
       "basis_n": 182,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Vidin - bl. L5, 51, 50 • Str Opanez - L1, 70 72, C1, 71, 73, 75, 77, 74, 79BIS • Str Aromei - bl. L4; L3 • Str Zambilelor - bl. L2; C2,,16 63, 61; imobil"
-    },
-    {
-      "sector": 2,
-      "pt_name": "5 Lacul Tei",
-      "blocks": 12,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-23T23:30",
-      "on_time_probability": 0.319,
-      "basis_n": 226,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Tuzla - bl.11, 11A • Str Grigore C. Moisil - bl.9, 10, 8, 6A, 6 • Bld Lacul Tei - bl.5A2, 5, 5A1, 4, 6B"
-    },
-    {
-      "sector": 2,
-      "pt_name": "1 Teiul Doamnei",
-      "blocks": 27,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-23T23:30",
-      "on_time_probability": 0.429,
-      "basis_n": 161,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Nada Florilor - bl.14, 13, 5 • Str Petre Antonescu - bl.11, 12, 23, 24, 26, 25 • Str Braşoveni - bl.15, 17, 19, 16, 18, 20, 7, 4, 3 • Str Lăptari Tei - bl. 6 • Str Teiul Doamnei - bl.8, 9, 10, 21, 22, 1, 2"
-    },
-    {
-      "sector": 2,
-      "pt_name": "6 Mosilor",
-      "blocks": 8,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-23T23:30",
-      "on_time_probability": 0.364,
-      "basis_n": 88,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Cercului - bl.5-7 • Cal Moşilor - bl. 9, 3, 1Bis, 1 ( nr. 145 ), 11, 11B, 15; 1 ( nr. 189)"
-    },
-    {
-      "sector": 2,
-      "pt_name": "3 Petricani",
-      "blocks": 12,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire",
-      "estimated_restore": "2026-12-23T23:30",
-      "on_time_probability": 0.307,
-      "basis_n": 244,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Doamna Ghica - bl.2, 3, 3A SC.A • Str Ion Berindei - bl.1 SC.A,B,C; 1 SC.D • Str Luntrei - bl.7, 8A, 8B, 10 • Str Lăptari Tei - bl..4; 3A SC.B • Str Ripiceni - bl.11, 12, 6, 9, 5"
     },
     {
       "sector": 2,
@@ -330,18 +258,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "13 Lacul Tei",
-      "blocks": 11,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-23T23:30",
-      "on_time_probability": 0.347,
-      "basis_n": 101,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Grigore C. Moisil - bl. 13B, 7B, 7 • Bld Lacul Tei - bl. 14, 15A, 18, 16, 17, 13A, imob. nr.89-91, 77 • Str Opanez - bl.15B"
-    },
-    {
-      "sector": 2,
       "pt_name": "2 Teiul Doamnei",
       "blocks": 18,
       "service": "Deficienta ACC/INC",
@@ -377,6 +293,18 @@
       "zone_raw": "• Str Deda - bl.48B • Şos Ştefan cel Mare - bl. 46, 45 ,44, 43 • Str Viitorului - bl.49 • Str Luncşoara - bl.48A, 52, 54 • Str Făinari - bl.50 , 51, 53, 55"
     },
     {
+      "sector": 2,
+      "pt_name": "Ziduri Mosi",
+      "blocks": 7,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-23T23:30",
+      "on_time_probability": 0.434,
+      "basis_n": 226,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Câmpul Moşilor - bl. 2; 1 • Şos Colentina - bl. 4A; 3; 4; 5 • Str Ziduri Moşi - bl. 6"
+    },
+    {
       "sector": 3,
       "pt_name": "3X",
       "blocks": 3,
@@ -387,18 +315,6 @@
       "basis_n": 68,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Sold. Niculae T. Sebe - bl.W2, L42 • Bld Nicolae Grigorescu - bl.W1"
-    },
-    {
-      "sector": 3,
-      "pt_name": "15 C5/2",
-      "blocks": 27,
-      "service": "Oprire ACC",
-      "cause": "Lucrari in punctul termic",
-      "estimated_restore": "2026-12-23T14:00",
-      "on_time_probability": 0.353,
-      "basis_n": 3361,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Sold. Ghiţă Şerban - bl. X11, X12, X17 • Str Sold. Stelian N. Mihale - bl. 1, 2, 3, G1, X8, X10, X16, PM92, PM93, PM94, PM95, PM96 • Str Miniş - bl. X7, PM91 • Str Plt. Petre D. Ionescu - bl. 6, X13, X14, X15, X18, X19, X20 • Str Plt. Radu Gheorghe - bl. 16 • Str Pătulului - bl. 4, 5"
     },
     {
       "sector": 3,
@@ -426,6 +342,30 @@
     },
     {
       "sector": 4,
+      "pt_name": "5 Metalurgiei",
+      "blocks": 7,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-23T16:00",
+      "on_time_probability": 0.258,
+      "basis_n": 66,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Alexandru Obregia - bl. R7, II/32, II/34, II/33, R8, R9, R15"
+    },
+    {
+      "sector": 4,
+      "pt_name": "2 Zona II",
+      "blocks": 19,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-23T16:00",
+      "on_time_probability": 0.231,
+      "basis_n": 91,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Someşul Mare - bl. A22, A23, E5, F7, F10 • Ale Stupilor - bl. A21, E7, E8, E9, E10, EF22, F8, F9, F11 • Bld Alexandru Obregia - bl. R10, R11 • Str Turnu Măgurele - bl. C1A, R12, Grădinița Nr.149 • Ale Covasna - bl. F6"
+    },
+    {
+      "sector": 4,
       "pt_name": "3 Nitu Vasile",
       "blocks": 23,
       "service": "Oprire ACC/INC",
@@ -435,42 +375,6 @@
       "basis_n": 65,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Secuilor - bl. 21, 22 • Ale Donea Diana Alexandra - bl.19, 32, V18, 19B • Str Rezonanţei - bl. 15+16 • Bld Constantin Brâncoveanu - bl. 29, 30 • Ale Cricovul Dulce - bl. 15, 16, 17, 18, 17-18, N16, N17, N18, N19, N21, Policlinica • Ale Adrian Dan Urucu - bl. 20, 31, N17, Gradinița nr.227"
-    },
-    {
-      "sector": 4,
-      "pt_name": "5 Metalurgiei",
-      "blocks": 7,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar",
-      "estimated_restore": "2026-12-23T21:00",
-      "on_time_probability": 0.516,
-      "basis_n": 31,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Alexandru Obregia - bl. R7, II/32, II/34, II/33, R8, R9, R15"
-    },
-    {
-      "sector": 4,
-      "pt_name": "1 Zona II",
-      "blocks": 21,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar",
-      "estimated_restore": "2026-12-23T21:00",
-      "on_time_probability": 0.462,
-      "basis_n": 26,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Someşul Mic - bl. E3, F4 • Bld Alexandru Obregia - bl. R1, R2, R4, R5, R6, R14 • Str Covasna - bl. A1, A2, A3, A4, A5, E2, E4, F1,F2, F3, F5 • Ale Covasna - bl. E1, F1"
-    },
-    {
-      "sector": 4,
-      "pt_name": "2 Zona II",
-      "blocks": 19,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie circuit primar",
-      "estimated_restore": "2026-12-23T21:00",
-      "on_time_probability": 0.679,
-      "basis_n": 28,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Someşul Mare - bl. A22, A23, E5, F7, F10 • Ale Stupilor - bl. A21, E7, E8, E9, E10, EF22, F8, F9, F11 • Bld Alexandru Obregia - bl. R10, R11 • Str Turnu Măgurele - bl. C1A, R12, Grădinița Nr.149 • Ale Covasna - bl. F6"
     },
     {
       "sector": 4,
@@ -528,30 +432,6 @@
       "basis_n": 11157,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Fabricii - bl. 15C • Bld Iuliu Maniu - bl. 15A, 15B"
-    },
-    {
-      "sector": 6,
-      "pt_name": "13 Liniei",
-      "blocks": 8,
-      "service": "Oprire ACC",
-      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de apa calda de consum",
-      "estimated_restore": "2026-12-23T13:30",
-      "on_time_probability": 0.458,
-      "basis_n": 24,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Lujerului - bl. 1A • Ale Agigea - bl. 102A • Str Basmului - bl. 103 • Drm Timonierului - bl. 104, 104A • Str Cupolei - bl. 2A, 2B, 102"
-    },
-    {
-      "sector": 6,
-      "pt_name": "7 Lavandei",
-      "blocks": 14,
-      "service": "Oprire ACC",
-      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de apa calda de consum",
-      "estimated_restore": "2026-12-23T13:30",
-      "on_time_probability": 0.44,
-      "basis_n": 25,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Lavandei - bl. P28 • Str Dobreni - bl. P22, P23 • Int Pitulicii - bl. P24, P25, P26, P27 • Str Dezrobirii - bl. P17, P19 • Bld Uverturii - bl. P16, P21 • Str Cernişoara - bl. P18, P20, O13"
     },
     {
       "sector": 6,
