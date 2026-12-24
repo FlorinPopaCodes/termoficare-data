@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-24T17:15:07",
+  "scraped_at": "2026-12-24T17:30:08",
   "status": "ok",
   "outages": [
     {
@@ -63,18 +63,6 @@
       "basis_n": 92,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Bld Chişinău - bl.M15, M13, M14.sc.1,2, M23 • Str Cernăuţi - bl.M12, M11Bis • Bld Basarabia - bl.M22, M21 • Str Pescăruşului - .bl.M16, M11, M20"
-    },
-    {
-      "sector": 2,
-      "pt_name": "3 Vaselor",
-      "blocks": 18,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsă parametri pentru livrare apă caldă de consum și încălzire furnizați de către CTE SUD",
-      "estimated_restore": "2026-12-24T23:30",
-      "on_time_probability": 0.447,
-      "basis_n": 161,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Şos Mihai Bravu - bl.P3, P30A, 4, 4Bis, P14, P12, P15Bis, P15, P13 • Str Pictor Oscar Obedeanu - imob.Nr.18 • Ale Avrig - bl.P4, P5, P6, P18Bis, P30, P18, P19Bis, P19"
     },
     {
       "sector": 2,
@@ -411,6 +399,18 @@
       "basis_n": 148,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Alexandru cel Bun - BL.T61; T50 sc.1 • Str Deleni - bl.T69, T65, T63; T66, T74, T64 • Str Grigore Ionescu - bl.T71, T75, T72, T59, T60, T73 • Str Maica Domnului - bl.T56, T57, T58, T54, T55, T52, T53, T51, T50 sc.2 • Str Oteşani - bl.T70, T68, T67, T62"
+    },
+    {
+      "sector": 3,
+      "pt_name": "1 Călăraşi",
+      "blocks": 8,
+      "service": "Oprire ACC",
+      "cause": "Avarie apa calda de consum bl.71 sc.3, Calea Calarasi.",
+      "estimated_restore": "2026-12-24T19:00",
+      "on_time_probability": 0.424,
+      "basis_n": 66,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Cal Călăraşi - Cal. Călăraşi bl. 50, 70, 68, 65, 49, 71, 67, 66,"
     },
     {
       "sector": 3,
@@ -1446,18 +1446,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "1 Vacaresti",
-      "blocks": 15,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare incalzire furnizati de CTE SUD.",
-      "estimated_restore": "2026-12-24T23:30",
-      "on_time_probability": 0.405,
-      "basis_n": 37,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Stamate Costache - 3C, 3E • Str Pridvorului - bl. 1A, 4, 5, 6 • Cal Văcăreşti - bl. 1B, 1C, 1D, 1E, 2A, 2B, 2C, 3A, 3B"
-    },
-    {
-      "sector": 4,
       "pt_name": "Norilor",
       "blocks": 4,
       "service": "Deficienta INC",
@@ -1467,42 +1455,6 @@
       "basis_n": 75,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Maria Tănase - bl. 28, 29 • Bld Gheorghe Şincai - bl. 30, 30A"
-    },
-    {
-      "sector": 4,
-      "pt_name": "B 3 Cauzasi",
-      "blocks": 7,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare incalzire furnizati de CTE SUD.",
-      "estimated_restore": "2026-12-24T23:30",
-      "on_time_probability": 0.278,
-      "basis_n": 36,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Pţa Unirii - bl. B3, B4, B5 ,B6, B7 • Str Radu Vodă - bl. B8 • Bld Dimitrie Cantemir - bl. B2"
-    },
-    {
-      "sector": 4,
-      "pt_name": "4 Tineretului",
-      "blocks": 23,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare incalzire furnizati de CTE SUD.",
-      "estimated_restore": "2026-12-24T23:30",
-      "on_time_probability": 0.286,
-      "basis_n": 42,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Tineretului - bl. 53, 54, 57, 58, 64, 65, 66 • Str Baladei - bl. 55, 56, 59, 60, 61, 61A, 73 • Cal Văcăreşti - bl. 62, 63, 67, 68, 71, 72A, 72B • Str Cărămidarii de Jos - bl. 74A, 74B"
-    },
-    {
-      "sector": 4,
-      "pt_name": "2 Vacaresti",
-      "blocks": 21,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare incalzire furnizati de CTE SUD.",
-      "estimated_restore": "2026-12-24T23:30",
-      "on_time_probability": 0.333,
-      "basis_n": 33,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Stamate Costache - bl. 8A, 8C • Str Pridvorului - bl. 11, 12, 13, 14, 18, 19, 20 • Cal Văcăreşti - bl. 8D, 8E, 9A, 9B, 9C, 10A, 10B, 10C, 10D, 15, 16, 17"
     },
     {
       "sector": 4,
