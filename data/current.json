@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-24T11:15:05",
+  "scraped_at": "2026-12-24T11:30:07",
   "status": "ok",
   "outages": [
     {
@@ -114,6 +114,78 @@
     },
     {
       "sector": 2,
+      "pt_name": "20 Pantelimon",
+      "blocks": 8,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-24T23:00",
+      "on_time_probability": 0.455,
+      "basis_n": 55,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Amiral Ioan Murgescu - bl.401 • Şos Pantelimon - bl.404-405, 400, 402A, 403A, 402, 403 • Str Baicului - bl.401A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "1 Socului",
+      "blocks": 14,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-24T23:00",
+      "on_time_probability": 0.306,
+      "basis_n": 108,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Mozaicului - bl.B1, B2, B3 sc.A+B,C; B5, B4, B7, B8, B9 sc.A,B,C • Bld Chişinău - bl. B6 sc.A,B,C; A7, A7 bis, A8 • Str Cernăuţi - bl. A9 • Str Dimitrie Hârlescu - bl. A6"
+    },
+    {
+      "sector": 2,
+      "pt_name": "19 Pantelimon",
+      "blocks": 18,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-24T23:00",
+      "on_time_probability": 0.53,
+      "basis_n": 66,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Slt. Gheorghe Stănescu - bl.219, 213, 212 • Str Slt. Dima Cristescu - bl.216, 215, 218, 217, 222, 221, 220, 214 • Şos Iancului - bl.104, 105A • Şos Pantelimon - bl.211, 209A, 210, 209, 210A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "4 Socului",
+      "blocks": 11,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-24T23:00",
+      "on_time_probability": 0.37,
+      "basis_n": 92,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Chişinău - bl.M15, M13, M14.sc.1,2, M23 • Str Cernăuţi - bl.M12, M11Bis • Bld Basarabia - bl.M22, M21 • Str Pescăruşului - .bl.M16, M11, M20"
+    },
+    {
+      "sector": 2,
+      "pt_name": "5 Socului",
+      "blocks": 8,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-24T23:00",
+      "on_time_probability": 0.424,
+      "basis_n": 118,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Chişinău - bl.A1, A5, A5Bis, A3Bis, A4, A2, A3 • Str Dimitrie Hârlescu - bl.A5A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "D11 Mihai Bravu",
+      "blocks": 5,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-24T23:00",
+      "on_time_probability": 0.341,
+      "basis_n": 91,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Mihai Bravu - bl.E1, D11, D10, imob.Nr.121A • Str Vatra Luminoasă - BL. D7"
+    },
+    {
+      "sector": 2,
       "pt_name": "3 Petricani",
       "blocks": 12,
       "service": "Deficienta INC",
@@ -147,18 +219,6 @@
       "basis_n": 75,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Vidin - bl.59, 58 Bis, 54, 57, 58, 55, 53, 56 • Str Gheorghe Ţiţeica - bl.54Bis, 52Bis, 56BIS • Str Zambilelor - bl.62; TEI"
-    },
-    {
-      "sector": 2,
-      "pt_name": "2 Cheile Zanoagei",
-      "blocks": 23,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-24T16:00",
-      "on_time_probability": 0.27,
-      "basis_n": 115,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Alexandru cel Bun - bl.T21A, T19A, T16; T18, T17A, T21B, T17B, T19B; T20, T22 ; • Str Cristea Mateescu - bl.T15C,T15A,T15B • Str Grigore Ionescu - bl.T26, T14, T13, T28, T27 , T25 • Str Oteşani - bl.T23A, T24A, T24, T23B"
     },
     {
       "sector": 2,
@@ -198,15 +258,15 @@
     },
     {
       "sector": 2,
-      "pt_name": "2 Teiul Doamnei",
-      "blocks": 18,
+      "pt_name": "2 Cheile Zanoagei",
+      "blocks": 23,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-24T16:00",
-      "on_time_probability": 0.438,
-      "basis_n": 96,
+      "on_time_probability": 0.27,
+      "basis_n": 115,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Alexandru cel Bun - bl.35, 42 • Str Cristea Mateescu - bl.35, 34 • Str Petre Antonescu - bl.28; 29 • Str Grigore Ionescu - bl. 43; 44 • Bld Ghica Tei - bl.41,40 • Str Teiul Doamnei - bl.33,32,31,39,38,37,36,27 • Str Sânzieni - bl.30"
+      "zone_raw": "• Str Alexandru cel Bun - bl.T21A, T19A, T16; T18, T17A, T21B, T17B, T19B; T20, T22 ; • Str Cristea Mateescu - bl.T15C,T15A,T15B • Str Grigore Ionescu - bl.T26, T14, T13, T28, T27 , T25 • Str Oteşani - bl.T23A, T24A, T24, T23B"
     },
     {
       "sector": 2,
@@ -231,18 +291,6 @@
       "basis_n": 71,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Bld Unirii - bl. E4, E4A • Str Traian - bl. E5, E6"
-    },
-    {
-      "sector": 3,
-      "pt_name": "4 Theodor Speranţia",
-      "blocks": 32,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie bl. A21/ str. Dristorului.",
-      "estimated_restore": "2026-12-24T12:30",
-      "on_time_probability": 0.432,
-      "basis_n": 88,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Voroneţ - bl. A15+A15bis, A22, D8, D7, D6, D5A, D4, D5, D2, D3, D1 • Str Meşterul Manole - bl. D17, D10, D9, D11, D15 • Str Negoiu - bl. D18, D16, D14, D12 • Str Ion Păunescu-Paltin - bl. D13 • Str Dristorului - bl. A21, B14, A23, B13, A20, B7, B14, B20 • Int Arenei - bl. B2, B3"
     },
     {
       "sector": 3,
