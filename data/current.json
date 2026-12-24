@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-24T11:00:07",
+  "scraped_at": "2026-12-24T11:15:05",
   "status": "ok",
   "outages": [
     {
@@ -219,6 +219,18 @@
       "basis_n": 148,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Alexandru cel Bun - BL.T61; T50 sc.1 • Str Deleni - bl.T69, T65, T63; T66, T74, T64 • Str Grigore Ionescu - bl.T71, T75, T72, T59, T60, T73 • Str Maica Domnului - bl.T56, T57, T58, T54, T55, T52, T53, T51, T50 sc.2 • Str Oteşani - bl.T70, T68, T67, T62"
+    },
+    {
+      "sector": 3,
+      "pt_name": "E6",
+      "blocks": 4,
+      "service": "Oprire ACC",
+      "cause": "Avarie plasa PT.",
+      "estimated_restore": "2026-12-24T12:30",
+      "on_time_probability": 0.535,
+      "basis_n": 71,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Unirii - bl. E4, E4A • Str Traian - bl. E5, E6"
     },
     {
       "sector": 3,
