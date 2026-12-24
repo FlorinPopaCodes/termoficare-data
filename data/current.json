@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-24T13:45:07",
+  "scraped_at": "2026-12-24T14:15:08",
   "status": "ok",
   "outages": [
     {
@@ -174,6 +174,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "24 Delfinului",
+      "blocks": 23,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-24T23:30",
+      "on_time_probability": 0.34,
+      "basis_n": 156,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Delfinului - bl.D30, D21, D16, D20, D18, D19, D11, D17 • Ale Dobrina - bl. D10, D12 • Str Ciocârliei - bl.D25, D27, D26, D28, D13, D29, D15, D8, D14, D9, D24 • Şos Fundeni - bl.D22, D23"
+    },
+    {
+      "sector": 2,
       "pt_name": "2 Voiniceni",
       "blocks": 26,
       "service": "Deficienta INC",
@@ -282,6 +294,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "9 Pantelimon",
+      "blocks": 9,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-24T23:30",
+      "on_time_probability": 0.337,
+      "basis_n": 101,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Pantelimon - bl.31, 32, 5, 6, 30, 5A, D2, D1,5F"
+    },
+    {
+      "sector": 2,
       "pt_name": "5 Socului",
       "blocks": 8,
       "service": "Deficienta INC",
@@ -291,6 +315,18 @@
       "basis_n": 118,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Bld Chişinău - bl.A1, A5, A5Bis, A3Bis, A4, A2, A3 • Str Dimitrie Hârlescu - bl.A5A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "1 Hatisului",
+      "blocks": 17,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+      "estimated_restore": "2026-12-24T23:30",
+      "on_time_probability": 0.353,
+      "basis_n": 51,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Dobroeşti - bl. H16, H17, H15, H3, H2, H1 • Str Hăţişului - bl. H8, H4, H7, H11, H13, H14, H12, H10, H5, H6, H9"
     },
     {
       "sector": 2,
@@ -1371,6 +1407,42 @@
       "basis_n": 73,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Int Părului - bl. 59, 59bis • Str Complexului - bl. 60, 61 • Str Alexandru Papiu Ilarian - bl. 42, 43"
+    },
+    {
+      "sector": 4,
+      "pt_name": "3 Tineretului",
+      "blocks": 18,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare incalzire furnizati de CTE SUD.",
+      "estimated_restore": "2026-12-24T23:30",
+      "on_time_probability": 0.337,
+      "basis_n": 89,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Tineretului - bl. 52 • Bld Pionierilor - bl. 51 • Str Piscului - bl. 49, 50, 77, 78, 79, 80, 81 • Str V. V. Stanciu - bl. 69A • Cal Văcăreşti - bl. 69B, 70B, 83, 84 • Str Cărămidarii de Jos - bl. 48, 75, 76"
+    },
+    {
+      "sector": 4,
+      "pt_name": "4 Tineretului",
+      "blocks": 23,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare incalzire furnizati de CTE SUD.",
+      "estimated_restore": "2026-12-24T23:30",
+      "on_time_probability": 0.286,
+      "basis_n": 42,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Tineretului - bl. 53, 54, 57, 58, 64, 65, 66 • Str Baladei - bl. 55, 56, 59, 60, 61, 61A, 73 • Cal Văcăreşti - bl. 62, 63, 67, 68, 71, 72A, 72B • Str Cărămidarii de Jos - bl. 74A, 74B"
+    },
+    {
+      "sector": 4,
+      "pt_name": "2 Lanariei",
+      "blocks": 15,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare incalzire furnizati de CTE SUD.",
+      "estimated_restore": "2026-12-24T23:30",
+      "on_time_probability": 0.394,
+      "basis_n": 66,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Maria Tănase - bl. 13 • Bld Gheorghe Şincai - bl. 11, 12 • Str Viorele - bl. 15, 17, 18, 20A, 20B, 22, 37, Scoala nr. 97 • Cal Văcăreşti - bl. 23, 24 • Ale Borcea - bl. 14, 16"
     },
     {
       "sector": 5,
