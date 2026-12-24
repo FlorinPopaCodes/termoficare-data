@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-24T10:15:08",
+  "scraped_at": "2026-12-24T10:30:05",
   "status": "ok",
   "outages": [
     {
@@ -138,6 +138,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "Ramuri Tei",
+      "blocks": 13,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-24T16:00",
+      "on_time_probability": 0.253,
+      "basis_n": 75,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Vidin - bl.59, 58 Bis, 54, 57, 58, 55, 53, 56 • Str Gheorghe Ţiţeica - bl.54Bis, 52Bis, 56BIS • Str Zambilelor - bl.62; TEI"
+    },
+    {
+      "sector": 2,
       "pt_name": "2 Cheile Zanoagei",
       "blocks": 23,
       "service": "Deficienta ACC/INC",
@@ -174,6 +186,18 @@
     },
     {
       "sector": 2,
+      "pt_name": "1 Cheile Zanoagei",
+      "blocks": 19,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-24T16:00",
+      "on_time_probability": 0.226,
+      "basis_n": 159,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Cristea Mateescu - bl.T4A, T6A, T4B • Str Petre Antonescu - bl.T3A, T3B, T3C • Str Grigore Ionescu - bl.T8A, T7A , T7B, T7C, T6B • Str Brebu - bl.T9B, T9A, T10, T11, T5 • Str Oteşani - bl.T1, T2, T8B"
+    },
+    {
+      "sector": 2,
       "pt_name": "2 Teiul Doamnei",
       "blocks": 18,
       "service": "Deficienta INC",
@@ -197,16 +221,88 @@
       "zone_raw": "• Str Alexandru cel Bun - BL.T61; T50 sc.1 • Str Deleni - bl.T69, T65, T63; T66, T74, T64 • Str Grigore Ionescu - bl.T71, T75, T72, T59, T60, T73 • Str Maica Domnului - bl.T56, T57, T58, T54, T55, T52, T53, T51, T50 sc.2 • Str Oteşani - bl.T70, T68, T67, T62"
     },
     {
-      "sector": 2,
-      "pt_name": "Ramuri Tei",
-      "blocks": 13,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-24T16:00",
-      "on_time_probability": 0.253,
-      "basis_n": 75,
+      "sector": 3,
+      "pt_name": "4 Theodor Speranţia",
+      "blocks": 32,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie bl. A21/ str. Dristorului.",
+      "estimated_restore": "2026-12-24T12:30",
+      "on_time_probability": 0.432,
+      "basis_n": 88,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Vidin - bl.59, 58 Bis, 54, 57, 58, 55, 53, 56 • Str Gheorghe Ţiţeica - bl.54Bis, 52Bis, 56BIS • Str Zambilelor - bl.62; TEI"
+      "zone_raw": "• Str Voroneţ - bl. A15+A15bis, A22, D8, D7, D6, D5A, D4, D5, D2, D3, D1 • Str Meşterul Manole - bl. D17, D10, D9, D11, D15 • Str Negoiu - bl. D18, D16, D14, D12 • Str Ion Păunescu-Paltin - bl. D13 • Str Dristorului - bl. A21, B14, A23, B13, A20, B7, B14, B20 • Int Arenei - bl. B2, B3"
+    },
+    {
+      "sector": 3,
+      "pt_name": "U1",
+      "blocks": 4,
+      "service": "Deficienta INC",
+      "cause": "Parametrii insuficienti livrati de CTE SUD",
+      "estimated_restore": "2026-12-24T23:30",
+      "on_time_probability": 0.25,
+      "basis_n": 36,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Baba Novac - bl. R1, T1, T2, U1"
+    },
+    {
+      "sector": 3,
+      "pt_name": "1XA",
+      "blocks": 1,
+      "service": "Deficienta INC",
+      "cause": "Parametrii insuficienti livrati de CTE SUD",
+      "estimated_restore": "2026-12-24T23:30",
+      "on_time_probability": 0.262,
+      "basis_n": 42,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Câmpia Libertăţii - bl.52"
+    },
+    {
+      "sector": 3,
+      "pt_name": "1Muncii",
+      "blocks": 28,
+      "service": "Deficienta INC",
+      "cause": "Parametrii insuficienti livrati de CTE SUD",
+      "estimated_restore": "2026-12-24T23:30",
+      "on_time_probability": 0.278,
+      "basis_n": 54,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Sold. Niculae T. Sebe - bl. L11, L12, L32, L35, L36, L37, L40, L40A • Str Sold. Petre M. Tină - bl. L9B, L13, L30, L31, L33, L34, L38, L39, L41 • Str Murgeni - bl. L9A, L27, L28, L29 • Bld Basarabia - bl. L7, L8, L9, L13A, L13B, L13C, L13D"
+    },
+    {
+      "sector": 3,
+      "pt_name": "S1-S3",
+      "blocks": 3,
+      "service": "Deficienta INC",
+      "cause": "Parametrii insuficienti livrati de CTE SUD",
+      "estimated_restore": "2026-12-24T23:30",
+      "on_time_probability": 0.103,
+      "basis_n": 39,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Prof. Dr. Nicolau S. Stefan - bl. S1 • Str Baba Novac - bl. S2, S3"
+    },
+    {
+      "sector": 3,
+      "pt_name": "6X",
+      "blocks": 15,
+      "service": "Deficienta INC",
+      "cause": "Parametrii insuficienti livrati de CTE SUD",
+      "estimated_restore": "2026-12-24T23:30",
+      "on_time_probability": 0.233,
+      "basis_n": 43,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Pleşeşti - bl. Z7, Z8, Z12 • Ale Barajul Bistriţei - bl. Z5, Z6, Z13, Y7, Y8, M23 • Bld 1 Decembrie 1918 - bl. Z4, 6, 7, 8, 9 • Str Băbeni - Z1"
+    },
+    {
+      "sector": 3,
+      "pt_name": "16 C5/2",
+      "blocks": 25,
+      "service": "Deficienta INC",
+      "cause": "Parametrii insuficienti livrati de CTE SUD",
+      "estimated_restore": "2026-12-24T23:30",
+      "on_time_probability": 0.154,
+      "basis_n": 26,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Perişoru - bl. H34, H35, H36 • Ale Giurgeni - bl.F6, F7, F8, F9, F10, F11, F12, F13, F14 • Str Gura Ialomiţei - bl. PC8, PC9, PC10, PC11,H33,H32 PC12, H28, H29, H30, H31 • Str Feteşti - bl. V13, H27"
     },
     {
       "sector": 3,
