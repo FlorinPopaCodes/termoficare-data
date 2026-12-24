@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-24T18:30:07",
+  "scraped_at": "2026-12-24T18:45:08",
   "status": "ok",
   "outages": [
     {
@@ -514,7 +514,7 @@
       "blocks": 8,
       "service": "Oprire ACC",
       "cause": "Avarie apa calda de consum bl.71 sc.3, Calea Calarasi.",
-      "estimated_restore": "2026-12-24T19:00",
+      "estimated_restore": "2026-12-24T20:00",
       "on_time_probability": 0.424,
       "basis_n": 66,
       "basis_bucket": "pt_cause_slip",
