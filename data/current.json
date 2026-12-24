@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-24T16:15:09",
+  "scraped_at": "2026-12-24T16:45:08",
   "status": "ok",
   "outages": [
     {
@@ -39,6 +39,18 @@
       "basis_n": 147,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Dobrina - bl. 49B, 49C; 49D1; 49C1 • Bld Chişinău - bl. 48A; 49 • Şos Pantelimon - bl.45, 48, 54 • Str Renului - bl. 49D"
+    },
+    {
+      "sector": 2,
+      "pt_name": "19 Pantelimon",
+      "blocks": 18,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsă parametri pentru livrare apă caldă de consum și încălzire furnizați de către CTE SUD",
+      "estimated_restore": "2026-12-24T23:30",
+      "on_time_probability": 0.53,
+      "basis_n": 66,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Slt. Gheorghe Stănescu - bl.219, 213, 212 • Str Slt. Dima Cristescu - bl.216, 215, 218, 217, 222, 221, 220, 214 • Şos Iancului - bl.104, 105A • Şos Pantelimon - bl.211, 209A, 210, 209, 210A"
     },
     {
       "sector": 2,
@@ -279,6 +291,18 @@
       "basis_n": 126,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Sinaia - bl. 16 sc. A-B • Str Pâncota - bl.14, 16 sc. 3-4-5; 15"
+    },
+    {
+      "sector": 2,
+      "pt_name": "ICB",
+      "blocks": 2,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-24T23:30",
+      "on_time_probability": 0.257,
+      "basis_n": 101,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Lacul Tei -"
     },
     {
       "sector": 2,
