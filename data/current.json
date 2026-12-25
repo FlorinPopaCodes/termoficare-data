@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-25T16:30:07",
+  "scraped_at": "2026-12-25T16:45:08",
   "status": "ok",
   "outages": [
     {
@@ -219,6 +219,18 @@
       "basis_n": 47,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Câmpul Moşilor - bl. 2; 1 • Şos Colentina - bl. 4A; 3; 4; 5 • Str Ziduri Moşi - bl. 6"
+    },
+    {
+      "sector": 3,
+      "pt_name": "Dristor Insulă",
+      "blocks": 18,
+      "service": "Oprire INC",
+      "cause": "Depistare si remediere avarie pe circuitul secundar de incalzire",
+      "estimated_restore": "2026-12-25T18:00",
+      "on_time_probability": 0.578,
+      "basis_n": 45,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Mihai Bravu - 12, 12A, 15, 15A, 18, 18A, 14A+B • Str Dristorului - 15B, 10, 10A, 11, 12B, 16ABC, 17,13, 13C • Bld Camil Ressu - 13A"
     },
     {
       "sector": 3,
