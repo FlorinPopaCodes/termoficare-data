@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-25T23:45:06",
+  "scraped_at": "2026-12-26T00:15:08",
   "status": "ok",
   "outages": [
     {
@@ -211,10 +211,10 @@
       "blocks": 1,
       "service": "Deficienta ACC/INC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-25T23:30",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
+      "estimated_restore": "2026-12-26T23:30",
+      "on_time_probability": 0.317,
+      "basis_n": 14154,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Apusului - bl. 50"
     }
   ]
