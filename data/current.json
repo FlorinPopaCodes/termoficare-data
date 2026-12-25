@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-25T11:45:07",
+  "scraped_at": "2026-12-25T12:15:08",
   "status": "ok",
   "outages": [
+    {
+      "sector": 2,
+      "pt_name": "3 Vaselor",
+      "blocks": 18,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apa calda de consum si incalzire furnizati de CTE SUD.",
+      "estimated_restore": "2026-12-25T23:30",
+      "on_time_probability": 0.457,
+      "basis_n": 164,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Mihai Bravu - bl.P3, P30A, 4, 4Bis, P14, P12, P15Bis, P15, P13 • Str Pictor Oscar Obedeanu - imob.Nr.18 • Ale Avrig - bl.P4, P5, P6, P18Bis, P30, P18, P19Bis, P19"
+    },
     {
       "sector": 2,
       "pt_name": "2 Voiniceni",
