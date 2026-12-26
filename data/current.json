@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-26T20:45:08",
+  "scraped_at": "2026-12-26T21:45:10",
   "status": "ok",
   "outages": [
     {
@@ -21,15 +21,6 @@
       "cause": "Lipsa parametri pentru livrare incalzire furnizati de CTE SUD.",
       "estimated_restore": null,
       "zone_raw": "• Str Slt. Gheorghe Stănescu - bl.219, 213, 212 • Str Slt. Dima Cristescu - bl.216, 215, 218, 217, 222, 221, 220, 214 • Şos Iancului - bl.104, 105A • Şos Pantelimon - bl.211, 209A, 210, 209, 210A"
-    },
-    {
-      "sector": 2,
-      "pt_name": "23 Baicului",
-      "blocks": 23,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare incalzire furnizati de CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Str Tâmpa - bl.1B, 1C, 3C,11 • Str Fântânica - bl.7B, 8 • Str Baicului - bl. 2, 4, 5B, 1A, 5A; 3A • Str Costache Conachi - bl.6C, 5E, 6B, 5C, 6A, 5D, 7A • Ale Cislău - bl.3B, 3D, 3E, 9B, 9C"
     },
     {
       "sector": 2,
