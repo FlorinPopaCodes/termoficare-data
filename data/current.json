@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-27T20:15:08",
+  "scraped_at": "2026-12-27T20:30:08",
   "status": "ok",
   "outages": [
     {
@@ -10,7 +10,10 @@
       "blocks": 8,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD",
-      "estimated_restore": null,
+      "estimated_restore": "2026-12-27T23:30",
+      "on_time_probability": 0.346,
+      "basis_n": 104,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Amiral Ioan Murgescu - bl.401 • Şos Pantelimon - bl.404-405, 400, 402A, 403A, 402, 403 • Str Baicului - bl.401A"
     },
     {
@@ -19,7 +22,10 @@
       "blocks": 10,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD",
-      "estimated_restore": null,
+      "estimated_restore": "2026-12-27T23:30",
+      "on_time_probability": 0.293,
+      "basis_n": 82,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Vatra Luminoasă - bl. 1 • Str Lt. Victor Manu - bl. C1, C2, E1 • Str Ciurea - bl. Y2, A1, A2, A3, Y1, E2"
     },
     {
@@ -28,7 +34,10 @@
       "blocks": 18,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD",
-      "estimated_restore": null,
+      "estimated_restore": "2026-12-27T23:30",
+      "on_time_probability": 0.315,
+      "basis_n": 130,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Slt. Gheorghe Stănescu - bl.219, 213, 212 • Str Slt. Dima Cristescu - bl.216, 215, 218, 217, 222, 221, 220, 214 • Şos Iancului - bl.104, 105A • Şos Pantelimon - bl.211, 209A, 210, 209, 210A"
     },
     {
@@ -37,7 +46,10 @@
       "blocks": 23,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD",
-      "estimated_restore": null,
+      "estimated_restore": "2026-12-27T23:30",
+      "on_time_probability": 0.323,
+      "basis_n": 189,
+      "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Tâmpa - bl.1B, 1C, 3C,11 • Str Fântânica - bl.7B, 8 • Str Baicului - bl. 2, 4, 5B, 1A, 5A; 3A • Str Costache Conachi - bl.6C, 5E, 6B, 5C, 6A, 5D, 7A • Ale Cislău - bl.3B, 3D, 3E, 9B, 9C"
     },
     {
