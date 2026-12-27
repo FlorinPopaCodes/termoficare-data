@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-27T22:45:07",
+  "scraped_at": "2026-12-27T23:15:08",
   "status": "ok",
   "outages": [
     {
@@ -199,7 +199,7 @@
       "blocks": 1,
       "service": "Deficienta ACC/INC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-27T23:30",
+      "estimated_restore": "2026-12-28T23:30",
       "on_time_probability": 0.352,
       "basis_n": 2173,
       "basis_bucket": "sector_cause_slip",
