@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-27T21:15:08",
+  "scraped_at": "2026-12-27T21:45:08",
   "status": "ok",
   "outages": [
     {
@@ -66,18 +66,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "Opanez",
-      "blocks": 22,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-27T23:30",
-      "on_time_probability": 0.242,
-      "basis_n": 128,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Vidin - bl. L5, 51, 50 • Str Opanez - L1, 70 72, C1, 71, 73, 75, 77, 74, 79BIS • Str Aromei - bl. L4; L3 • Str Zambilelor - bl. L2; C2,,16 63, 61; imobil"
-    },
-    {
-      "sector": 2,
       "pt_name": "2 Cheile Zanoagei",
       "blocks": 23,
       "service": "Deficienta ACC/INC",
@@ -90,18 +78,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "Galvani Tei",
-      "blocks": 9,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-27T23:30",
-      "on_time_probability": 0.389,
-      "basis_n": 203,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Johannes K. Kepler - bl.K/4/1; 2 • Bld Lacul Tei - bl.7, 8, 5, 6 • Str Păstorului - bl.4, 3, 4Bis"
-    },
-    {
-      "sector": 2,
       "pt_name": "6 Doamna Ghica",
       "blocks": 8,
       "service": "Deficienta INC",
@@ -111,6 +87,18 @@
       "basis_n": 166,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Doamna Ghica - bl.1, 2, 3, 3Bis, 4, 5, 6, 7"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Opanez",
+      "blocks": 22,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-27T23:30",
+      "on_time_probability": 0.242,
+      "basis_n": 128,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Vidin - bl. L5, 51, 50 • Str Opanez - L1, 70 72, C1, 71, 73, 75, 77, 74, 79BIS • Str Aromei - bl. L4; L3 • Str Zambilelor - bl. L2; C2,,16 63, 61; imobil"
     },
     {
       "sector": 2,
@@ -207,6 +195,18 @@
       "basis_n": 145,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Maşina de Pâine - bl.OD23 • Str Ion Berindei - bl.S22, OD19, OD47 • Str Oteşani - bl.OD53A, OD52-54 • Str Teiul Doamnei - bl. 10 • Şos Colentina - bl.R49, OD42, R15, OD43, R48"
+    },
+    {
+      "sector": 2,
+      "pt_name": "Galvani Tei",
+      "blocks": 9,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-27T23:30",
+      "on_time_probability": 0.389,
+      "basis_n": 203,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Johannes K. Kepler - bl.K/4/1; 2 • Bld Lacul Tei - bl.7, 8, 5, 6 • Str Păstorului - bl.4, 3, 4Bis"
     },
     {
       "sector": 2,
