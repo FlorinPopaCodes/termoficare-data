@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-28T15:15:01",
+  "scraped_at": "2026-12-28T15:17:01",
   "status": "ok",
   "outages": [
     {
@@ -247,7 +247,7 @@
       "blocks": 6,
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie în punctul termic pe circuitul primar",
-      "estimated_restore": "2026-12-28T15:30",
+      "estimated_restore": "2026-12-28T17:30",
       "on_time_probability": 0.613,
       "basis_n": 80,
       "basis_bucket": "pt_cause_slip",
