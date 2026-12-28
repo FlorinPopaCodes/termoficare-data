@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-28T13:47:01",
+  "scraped_at": "2026-12-28T14:00:02",
   "status": "ok",
   "outages": [
     {
@@ -24,6 +24,15 @@
       "cause": "Lipsă parametri pentru livrare apa calda de consum si încălzire furnizaţi de către CTE Sud",
       "estimated_restore": null,
       "zone_raw": "• Şos Mihai Bravu - bl.P3, P30A, 4, 4Bis, P14, P12, P15Bis, P15, P13 • Str Pictor Oscar Obedeanu - imob.Nr.18 • Ale Avrig - bl.P4, P5, P6, P18Bis, P30, P18, P19Bis, P19"
+    },
+    {
+      "sector": 2,
+      "pt_name": "8 Doamna Ghica",
+      "blocks": 3,
+      "service": "Deficienta INC",
+      "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
+      "estimated_restore": null,
+      "zone_raw": "• Str Pâncota - bl.11 Nord, 12 Nord,13 Nord"
     },
     {
       "sector": 2,
@@ -183,18 +192,6 @@
       "basis_n": 178,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Alexandru cel Bun - BL.T61; T50 sc.1 • Str Deleni - bl.T69, T65, T63; T66, T74, T64 • Str Grigore Ionescu - bl.T71, T75, T72, T59, T60, T73 • Str Maica Domnului - bl.T56, T57, T58, T54, T55, T52, T53, T51, T50 sc.2 • Str Oteşani - bl.T70, T68, T67, T62"
-    },
-    {
-      "sector": 3,
-      "pt_name": "19 Foișor",
-      "blocks": 10,
-      "service": "Oprire ACC",
-      "cause": "Curatat schimbatoare apa calda de consum.",
-      "estimated_restore": "2026-12-28T15:30",
-      "on_time_probability": 0.292,
-      "basis_n": 1703,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Brânduşelor - bl. G4, G4A, H1, H16 • Str Banu Udrea - bl. G5, G6, H5, J2, J1, H6"
     },
     {
       "sector": 3,
@@ -380,9 +377,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie în modulul termic pe circuitul primar",
       "estimated_restore": "2026-12-28T14:00",
-      "on_time_probability": 0.167,
-      "basis_n": 24,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Romancierilor - bl.C4"
     },
     {
