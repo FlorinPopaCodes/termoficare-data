@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-28T13:00:08",
+  "scraped_at": "2026-12-28T13:26:08",
   "status": "ok",
   "outages": [
     {
@@ -17,16 +17,13 @@
       "zone_raw": "• Cal Victoriei - bl. D4, D1, D5, D6 • Str Grigore Alexandrescu - bl. D7"
     },
     {
-      "sector": 1,
-      "pt_name": "Ct Amzei",
-      "blocks": 3,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie la centrala termica",
-      "estimated_restore": "2026-12-28T14:00",
-      "on_time_probability": 0.37,
-      "basis_n": 27,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Piaţa Amzei - Bl 10-22 • Str D. I. Mendeleev - Bl 7-15"
+      "sector": 2,
+      "pt_name": "3 Petricani",
+      "blocks": 12,
+      "service": "Deficienta INC",
+      "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
+      "estimated_restore": null,
+      "zone_raw": "• Str Doamna Ghica - bl.2, 3, 3A SC.A • Str Ion Berindei - bl.1 SC.A,B,C; 1 SC.D • Str Luntrei - bl.7, 8A, 8B, 10 • Str Lăptari Tei - bl..4; 3A SC.B • Str Ripiceni - bl.11, 12, 6, 9, 5"
     },
     {
       "sector": 2,
@@ -162,7 +159,7 @@
       "cause": "Lipsa parametri pentru livrare încălzire",
       "estimated_restore": "2026-12-28T23:30",
       "on_time_probability": 0.336,
-      "basis_n": 4828,
+      "basis_n": 4829,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Ion Alexe - imob.Nr.1, 2, 3, 4, 7 • Str Maşina de Pâine - bl.OD32A, OD32B, OD55, OD36, OD59A, R31 • Şos Ştefan cel Mare - bl.34Bis • Str Baniţei - bl.OD59B+C • Şos Colentina - R27, OD40, 34, 33A, 33B, 33C, OD56"
     },
@@ -198,7 +195,7 @@
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum Bj.Dunarii",
       "estimated_restore": "2026-12-28T15:00",
       "on_time_probability": 0.474,
-      "basis_n": 10518,
+      "basis_n": 10519,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Barajul Rovinari - bl.M7A, M7C • Ale Barajul Dunării - bl.M8, M8A"
     },
@@ -386,9 +383,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Izolare tronson CT10-C3, in vederea remedierii avariei Camin Racord PT 1/7'",
       "estimated_restore": "2026-12-29T23:00",
-      "on_time_probability": 0.3,
-      "basis_n": 40,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.373,
+      "basis_n": 3787,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Peştera Scărişoara - bl.MIIB8/3 • Str Paşcani - bl.TD34, TD33, TD32 • Ale Paşcani - bl. TD36, TD49, TD35 • Str Drumul Taberei - bl.TD14, A10, A9, A8, A7, TD15, TD16, TD11, TD12, TD13 • Str Topolovăţ - bl. TD17, TD18, TD19, TD20, TD21, TD22 • Str Târgu Neamţ - bl.D9, MIIB8/4, B37, D4, B36, D3,MIIB8/6, MIIB8/5, TD23, TD24, TD25, TD26"
     },
     {
@@ -398,9 +395,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Izolare tronson CT10-C3, in vederea remedierii avariei Camin Racord PT 1/7'",
       "estimated_restore": "2026-12-29T23:00",
-      "on_time_probability": 0.421,
-      "basis_n": 38,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.373,
+      "basis_n": 3787,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Parva - bl.A21, A20, D12 • Str Drumul Taberei - bl.C7, 519, 521 • Ale Băiuţ - bl.D13, A19, D14, M32, M31,M30 • Str Valea Argeşului - M25, M26, M28,M24, M27, 522, 523 Bis, 523, M21, M22, M23"
     },
     {
@@ -410,9 +407,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Izolare tronson CT10-C3, in vederea remedierii avariei Camin Racord PT 1/7'",
       "estimated_restore": "2026-12-29T23:00",
-      "on_time_probability": 0.425,
-      "basis_n": 40,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.373,
+      "basis_n": 3787,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Arutela - bl. M16, D1 • Str Drumul Taberei - bl.M13, M15, M17, M18, M19, C2 • Ale Potaisa - bl.M14, A17, A18 • Ale Valea Bujorului - bl. D9, D10 • Str Valea Argeşului - bl. M12, D11 • Str Râul Doamnei - bl.C3,C4, M20 • Ale Callatis - Bl.D8, D2, A16, A15, A15 Bis"
     },
     {
@@ -422,9 +419,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Izolare tronson CT10-C3, in vederea remedierii avariei Camin Racord PT 1/7'",
       "estimated_restore": "2026-12-29T23:00",
-      "on_time_probability": 0.394,
-      "basis_n": 33,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.373,
+      "basis_n": 3787,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Istru - bl. P2, A13, A14D, P3,P4, A3 • Ale Potaisa - bl.P1, M4 • Prl Ghencea - bl.M2; M3, C5, M5, C6 • Str Râul Doamnei - bl.M1 • Ale Râmnicel - bl.M6 • Ale Sandava - bl.A2 • Ale Callatis - bl. A14A, A14B, A14C, A14"
     },
     {
@@ -434,9 +431,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Izolare tronson CT10-C3, in vederea remedierii avariei Camin Racord PT 1/7'",
       "estimated_restore": "2026-12-29T23:00",
-      "on_time_probability": 0.447,
-      "basis_n": 38,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.373,
+      "basis_n": 3787,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Istru - bl D7 • Str Valea Argeşului - bl A6, C1, A8, A7 • Prl Ghencea - M7, D4 • Ale Callatis - bl. A12, A9, A11, A10 • Ale Valea Salciei - bl D5, M8, D6 • Str Valea Oltului - bl.M9, M10, A4, A5"
     },
     {
@@ -446,9 +443,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Izolare tronson CT10-C3, in vederea remedierii avariei Camin Racord PT 1/7'",
       "estimated_restore": "2026-12-29T23:00",
-      "on_time_probability": 0.394,
-      "basis_n": 33,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.373,
+      "basis_n": 3787,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Peştera Scărişoara - bl. 701A, B16B • Str Paşcani - • Str Drumul Taberei - bl.TS7,TS8, TS10, TS9, 701B, R1, R2, R3 • Str Târgu Neamţ - bl. B16A, MIIB8/2, A15, A16, A17, A18, TS30, TS31, TD 27, TD 28, TD29, MIIB8/1, 715A, 715B • Str Segarcea - bl.A11, A14, A12, A13, B13, B14"
     },
     {
@@ -458,9 +455,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Izolare tronson CT10-C3, in vederea remedierii avariei Camin Racord PT 1/7'",
       "estimated_restore": "2026-12-29T23:00",
-      "on_time_probability": 0.375,
-      "basis_n": 40,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.373,
+      "basis_n": 3787,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Drumul Taberei - bl OD1,OD2,TD18 • Ale Vlăsiei - bl. M1, M2, M3 • Str Râul Doamnei - bl.TD5, TS4, TS3, TS2, TS1 • Str Valea lui Mihai - bl TD7, TD6"
     },
     {
@@ -470,8 +467,8 @@
       "service": "Oprire ACC/INC",
       "cause": "Izolare tronson CT10-C3, in vederea remedierii avariei Camin Racord PT 1/7'",
       "estimated_restore": "2026-12-29T23:00",
-      "on_time_probability": 0.286,
-      "basis_n": 56,
+      "on_time_probability": 0.619,
+      "basis_n": 21,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Paşcani - bl.728A • Str Drumul Taberei - bl. TD1, TD3, TD5, TD42, TD43, TD44, TS37, TS38, TS39, TS40, TS41 • Ale Topoloveni - bl.A1, TD4, TD6, B11,TD2 • Str Cetatea Histria - bl A2, A3, A4, D1, D2, MIIB8/14,MIIB8/15, MIIB8/16 • Str Delineşti - bl.729A"
     },
@@ -482,9 +479,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Izolare tronson CT10-C3, in vederea remedierii avariei Camin Racord PT 1/7'",
       "estimated_restore": "2026-12-29T23:00",
-      "on_time_probability": 0.302,
-      "basis_n": 43,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0.373,
+      "basis_n": 3787,
+      "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Drumul Taberei - bl.714, 713, 715 • Str Braşov - bl.716, 717, 718, 719 • Str Valea Călugărească - bl. 1, 2, 3, 4, 5,7, 8, 720 • Str Chilia Veche - bl.710, B11 • Str Valea Roşie - bl.60, 61,62"
     },
     {
