@@ -28,6 +28,7 @@ const encoder = new TextEncoder();
 
 interface Commit {
   sha: string;
+  path?: string;
   instant: number;
 }
 
@@ -45,10 +46,35 @@ async function git(args: string[]): Promise<string> {
 // first -- the same enumeration decision #7 locked, with the committer instant attached.
 async function enumerateCommits(ref: string): Promise<Commit[]> {
   const text = await git(["log", "--reverse", "--format=%H %ct", ref, "--", SNAPSHOT_PATH]);
-  return text.trim().split("\n").filter((l) => l !== "").map((line) => {
+  const legacy = text.trim().split("\n").filter((l) => l !== "").map((line) => {
     const [sha, instant] = line.split(" ");
     return { sha, instant: Number(instant) };
   });
+
+  // From the December recovery onward each change has its own capture time, even
+  // if multiple snapshots were published together or arrived out of order.
+  const tree = await git(["ls-tree", "-r", "--name-only", ref, "--", "data/captures"]);
+  if (!tree.trim()) return legacy;
+  const pages = tree.trim().split("\n").map((path) => {
+    const match = /^data\/captures\/(\d{4}-\d{2})\/(\d{10})\.html$/.exec(path);
+    if (!match) throw new Error("Unexpected capture path: " + path);
+    const instant = Number(match[2]);
+    if (bucharestTimestamp(new Date(instant * 1000)).slice(0, 7) !== match[1]) {
+      throw new Error("Capture in wrong month: " + path);
+    }
+    return { sha: ref, path, instant };
+  });
+  const first = pages[0].instant;
+  const latest = pages[pages.length - 1];
+  const ids = await git(["rev-parse", ref + ":" + latest.path, ref + ":" + SNAPSHOT_PATH]);
+  if (new Set(ids.trim().split("\n")).size !== 1) {
+    throw new Error("Latest capture differs from live HTML");
+  }
+  const history = legacy.filter((entry) => entry.instant < first);
+  if (history.at(-1)?.sha !== "8ecc96002810ab5e800ac344bcc80467fb6ef8f1") {
+    throw new Error("Missing history at December 2026 archive boundary");
+  }
+  return [...history, ...pages];
 }
 
 // Reads `git cat-file --batch` framing: a header line, then exactly `size` bytes, then LF.
@@ -104,8 +130,8 @@ async function* snapshots(
 
   const requests = (async () => {
     const writer = child.stdin.getWriter();
-    for (const { sha } of commits) {
-      await writer.write(encoder.encode(`${sha}:${SNAPSHOT_PATH}\n`));
+    for (const { sha, path } of commits) {
+      await writer.write(encoder.encode(`${sha}:${path ?? SNAPSHOT_PATH}\n`));
     }
     await writer.close();
   })();
@@ -153,7 +179,7 @@ async function main() {
   console.error(`Enumerating snapshot commits on ${ref}...`);
   const commits = await enumerateCommits(ref);
   if (commits.length === 0) throw new Error(`no commits touch ${SNAPSHOT_PATH} on ${ref}`);
-  console.error(`${commits.length} commits to parse.`);
+  console.error(`${commits.length} captures to parse.`);
 
   const captured = new Map<string, SnapshotArtifacts>();
   const started = performance.now();
