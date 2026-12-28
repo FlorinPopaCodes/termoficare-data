@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-29T01:02:01",
+  "scraped_at": "2026-12-29T01:45:01",
   "status": "ok",
   "outages": [
     {
@@ -276,6 +276,18 @@
       "basis_n": 233,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Câmpul Moşilor - bl. 2; 1 • Şos Colentina - bl. 4A; 3; 4; 5 • Str Ziduri Moşi - bl. 6"
+    },
+    {
+      "sector": 4,
+      "pt_name": "Izvorul Cosbuc",
+      "blocks": 9,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire",
+      "estimated_restore": "2026-12-29T12:00",
+      "on_time_probability": 0.482,
+      "basis_n": 112,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Regina Maria - bl. 119 • Bld Libertăţii - bl. 113, 114, 115, 116, 117, 118, A1, A2"
     },
     {
       "sector": 5,
