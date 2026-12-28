@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-28T13:25:15",
+  "scraped_at": "2026-12-28T13:47:01",
   "status": "ok",
   "outages": [
     {
@@ -15,6 +15,15 @@
       "basis_n": 91,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Victoriei - bl. D4, D1, D5, D6 • Str Grigore Alexandrescu - bl. D7"
+    },
+    {
+      "sector": 2,
+      "pt_name": "3 Vaselor",
+      "blocks": 18,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsă parametri pentru livrare apa calda de consum si încălzire furnizaţi de către CTE Sud",
+      "estimated_restore": null,
+      "zone_raw": "• Şos Mihai Bravu - bl.P3, P30A, 4, 4Bis, P14, P12, P15Bis, P15, P13 • Str Pictor Oscar Obedeanu - imob.Nr.18 • Ale Avrig - bl.P4, P5, P6, P18Bis, P30, P18, P19Bis, P19"
     },
     {
       "sector": 2,
@@ -359,9 +368,9 @@
       "service": "Oprire ACC",
       "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
       "estimated_restore": "2026-12-28T13:30",
-      "on_time_probability": 0.423,
-      "basis_n": 26,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Partiturii - bl. 62"
     },
     {
