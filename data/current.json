@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-28T22:15:02",
+  "scraped_at": "2026-12-28T22:45:02",
   "status": "ok",
   "outages": [
     {
@@ -15,6 +15,42 @@
       "basis_n": 33,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Cal Victoriei - bl. D4, D1, D5, D6 • Str Grigore Alexandrescu - bl. D7"
+    },
+    {
+      "sector": 2,
+      "pt_name": "ICB",
+      "blocks": 2,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire in urma punerii in functiune",
+      "estimated_restore": "2026-12-29T10:00",
+      "on_time_probability": 0.235,
+      "basis_n": 115,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Lacul Tei -"
+    },
+    {
+      "sector": 2,
+      "pt_name": "5 Lacul Tei",
+      "blocks": 12,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire in urma punerii in functiune",
+      "estimated_restore": "2026-12-29T10:00",
+      "on_time_probability": 0.32,
+      "basis_n": 228,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Tuzla - bl.11, 11A • Str Grigore C. Moisil - bl.9, 10, 8, 6A, 6 • Bld Lacul Tei - bl.5A2, 5, 5A1, 4, 6B"
+    },
+    {
+      "sector": 2,
+      "pt_name": "17-18 Petricani",
+      "blocks": 15,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire in urma punerii in functiune",
+      "estimated_restore": "2026-12-29T10:00",
+      "on_time_probability": 0.261,
+      "basis_n": 111,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Doamna Ghica - bl.1, 2, 3 ,4 • Str Lăptari Tei - bl.26,25 • Bld Lacul Tei - bl.17-18 • Str Teiul Doamnei - bl.M14,15, 16, 24, 23, 22, 21, 20 • Int Teiul Doamnei - bl. 19"
     },
     {
       "sector": 2,
@@ -526,7 +562,7 @@
       "blocks": 1,
       "service": "Deficienta ACC/INC",
       "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-28T23:30",
+      "estimated_restore": "2026-12-29T23:30",
       "on_time_probability": 0.183,
       "basis_n": 3927,
       "basis_bucket": "sector_cause_slip",
