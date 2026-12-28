@@ -9,10 +9,21 @@
 // development clone can never discard work or push it along with the scrape.
 
 const MAX_ATTEMPTS = 5;
+const name = "Termoficare scraper";
+const email = "termoficare-scraper@users.noreply.github.com";
 
 async function git(...args: string[]): Promise<{ ok: boolean; out: string }> {
-  const output = await new Deno.Command("git", { args, stdout: "piped", stderr: "piped" })
-    .output();
+  const output = await new Deno.Command("git", {
+    args,
+    stdout: "piped",
+    stderr: "piped",
+    env: {
+      GIT_AUTHOR_NAME: name,
+      GIT_AUTHOR_EMAIL: email,
+      GIT_COMMITTER_NAME: name,
+      GIT_COMMITTER_EMAIL: email,
+    },
+  }).output();
   const decode = (b: Uint8Array) => new TextDecoder().decode(b);
   return { ok: output.success, out: decode(output.stdout) + decode(output.stderr) };
 }
