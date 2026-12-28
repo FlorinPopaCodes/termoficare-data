@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-28T14:30:01",
+  "scraped_at": "2026-12-28T15:15:01",
   "status": "ok",
   "outages": [
     {
@@ -240,18 +240,6 @@
       "basis_n": 233,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Câmpul Moşilor - bl. 2; 1 • Şos Colentina - bl. 4A; 3; 4; 5 • Str Ziduri Moşi - bl. 6"
-    },
-    {
-      "sector": 3,
-      "pt_name": "7C3/2 - Partial",
-      "blocks": 4,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum Bj.Dunarii",
-      "estimated_restore": "2026-12-28T15:00",
-      "on_time_probability": 0.474,
-      "basis_n": 10519,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Barajul Rovinari - bl.M7A, M7C • Ale Barajul Dunării - bl.M8, M8A"
     },
     {
       "sector": 5,
