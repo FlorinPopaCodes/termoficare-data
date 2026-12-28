@@ -15,7 +15,7 @@
 import { postprocess } from "../postprocess.ts";
 import { SOURCE_URL } from "../src/current_json.ts";
 import { HEARTBEAT_PREFIX } from "../src/health.ts";
-import { SNAPSHOT_PATH } from "../src/snapshot.ts";
+
 import { publish } from "./publish.ts";
 
 const FETCH_TIMEOUT_MS = 60_000;
@@ -25,16 +25,32 @@ if (!/^[A-Za-z0-9_]+$/.test(name)) {
   throw new Error("Set SCRAPER_NAME to this scraper's name (letters, digits, underscores).");
 }
 
-// A non-2xx status is a failed fetch: no snapshot, no heartbeat. CMTEB's own error pages
-// arrive as 200 and are recorded as "error" rows by postprocess.
-const fetchedAt = new Date().toISOString();
-const response = await fetch(SOURCE_URL, { signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) });
-if (!response.ok) throw new Error(`${SOURCE_URL} returned ${response.status}`);
-const html = await response.text();
-
+// Each file stays on disk until the entire batch has reached main and its heartbeat was accepted.
+const queue = Deno.args[0] ?? "../pending-" + name;
+await Deno.mkdir(queue, { recursive: true });
+if (!Deno.args.length) {
+  const epoch = Math.floor(Date.now() / 1000);
+  const response = await fetch(SOURCE_URL, { signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) });
+  if (!response.ok) throw new Error("CMTEB HTTP " + response.status);
+  const html = await response.text();
+  if (!html.trim()) throw new Error("Empty CMTEB response");
+  const file = queue + "/" + epoch + ".html";
+  await Deno.writeTextFile(file + ".tmp", html);
+  await Deno.rename(file + ".tmp", file);
+}
+const pending: string[] = [];
+for await (const f of Deno.readDir(queue)) {
+  if (f.isFile && /^\d{10}\.html$/.test(f.name)) pending.push(f.name);
+}
+pending.sort();
+if (!pending.length) throw new Error("No queued captures");
+const fetchedAt = new Date(Number(pending.at(-1)!.slice(0, 10)) * 1000).toISOString();
 const pushed = await publish(`Scrape: latest data (${fetchedAt})`, async () => {
-  await Deno.writeTextFile(SNAPSHOT_PATH, html);
-  await postprocess();
+  for (const file of pending) {
+    const html = await Deno.readTextFile(queue + "/" + file);
+    if (!html.trim()) throw new Error("Empty capture " + file);
+    await postprocess(Number(file.slice(0, 10)), html);
+  }
 });
 console.log(pushed ? "Published." : "Nothing changed.");
 
@@ -44,3 +60,5 @@ const gh = await new Deno.Command("gh", {
 }).output();
 if (!gh.success) throw new Error(`gh variable set ${variable} failed`);
 console.log(`${variable}=${fetchedAt}`);
+
+for (const file of pending) await Deno.remove(queue + "/" + file);

@@ -11,6 +11,7 @@ import {
   planIssueActions,
   recoveryComment,
   type ScrapeLogRow,
+  scraperWarnings,
 } from "./health.ts";
 
 const MINUTE = 60 * 1000;
@@ -22,7 +23,7 @@ const NOW = Date.parse("2026-07-17T12:00:00Z");
 function buildFacts(overrides: Partial<HealthFacts> = {}): HealthFacts {
   return {
     now: NOW,
-    lastHeartbeatAt: NOW - HOUR,
+    lastHeartbeatAt: NOW - 10 * MINUTE,
     scrapeLog: [{ ts: NOW - HOUR, status: "ok" }],
     lastHtmlChangeAt: NOW - HOUR,
     lastDeriveSuccessAt: NOW - HOUR,
@@ -33,18 +34,18 @@ function buildFacts(overrides: Partial<HealthFacts> = {}): HealthFacts {
 
 // -- pipeline-down --------------------------------------------------------
 
-Deno.test("pipeline-down: 3h59m since the newest heartbeat is inactive", () => {
-  const facts = buildFacts({ lastHeartbeatAt: NOW - (3 * HOUR + 59 * MINUTE) });
+Deno.test("pipeline-down: 44m since the newest heartbeat is inactive", () => {
+  const facts = buildFacts({ lastHeartbeatAt: NOW - 44 * MINUTE });
   assertEquals(evaluate(facts).includes("pipeline-down"), false);
 });
 
-Deno.test("pipeline-down: exactly 4h since the newest heartbeat is inactive (strict >)", () => {
-  const facts = buildFacts({ lastHeartbeatAt: NOW - 4 * HOUR });
-  assertEquals(evaluate(facts).includes("pipeline-down"), false);
+Deno.test("pipeline-down: exactly 45m since the newest heartbeat is active", () => {
+  const facts = buildFacts({ lastHeartbeatAt: NOW - 45 * MINUTE });
+  assertEquals(evaluate(facts).includes("pipeline-down"), true);
 });
 
-Deno.test("pipeline-down: 4h01m since the newest heartbeat is active", () => {
-  const facts = buildFacts({ lastHeartbeatAt: NOW - (4 * HOUR + MINUTE) });
+Deno.test("pipeline-down: 46m since the newest heartbeat is active", () => {
+  const facts = buildFacts({ lastHeartbeatAt: NOW - 46 * MINUTE });
   assertEquals(evaluate(facts).includes("pipeline-down"), true);
 });
 
@@ -351,7 +352,7 @@ Deno.test("issueBody for pipeline-down cites the newest heartbeat, hours-ago, an
   const body = issueBody("pipeline-down", facts);
   assertEquals(body.includes("Newest scraper heartbeat at 2026-07-17T07:30Z"), true);
   assertEquals(body.includes("4.5h ago"), true);
-  assertEquals(body.includes("threshold 4h"), true);
+  assertEquals(body.includes("threshold 45 min"), true);
   assertEquals(
     body.includes(
       "Opened automatically by the health workflow; it will comment and close this issue when the condition clears.",
@@ -395,4 +396,23 @@ Deno.test("issueBody for derived-stale names the triggering clause", () => {
     }),
   );
   assertEquals(staleBody.includes("48h"), true);
+});
+
+Deno.test("Alert on a stalled collector even when a peer is healthy", () => {
+  const vars = {
+    SCRAPER_HEARTBEAT_PI5: new Date(NOW).toISOString(),
+    SCRAPER_STATUS_PI5: JSON.stringify({ capture: NOW / 1000, oldest: 0, failures: 1 }),
+    SCRAPER_STATUS_CHEESECAKE: JSON.stringify({
+      capture: NOW / 1000 - 1800,
+      oldest: NOW / 1000 - 1800,
+      failures: 2,
+    }),
+  };
+  const warnings = scraperWarnings(vars, NOW);
+  assertEquals(warnings.length, 4);
+  assertEquals(warnings.every((w) => w.startsWith("CHEESECAKE")), true);
+  assertEquals(
+    evaluate(buildFacts({ lastHeartbeatAt: newestHeartbeat(vars), scraperWarnings: warnings })),
+    ["scraper-degraded"],
+  );
 });

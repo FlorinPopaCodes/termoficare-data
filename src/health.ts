@@ -1,5 +1,5 @@
 // Maps cadence facts to active alert conditions per decision #9. Liveness comes from
-// workflow-run history rather than the scrape log, because the log is change-gated:
+// per-machine reports rather than the scrape log, because the log is change-gated:
 // postprocess only writes a row when the fetched HTML differs, so a quiet page and a dead
 // scraper both look like silence in data/snapshots/*.csv. Silence-based rules
 // (source-down, frozen-page) are therefore suppressed while the pipeline itself looks
@@ -12,6 +12,7 @@
 import { type ScrapeStatus } from "./parser.ts";
 
 export type ConditionId =
+  | "scraper-degraded"
   | "pipeline-down"
   | "parser-broken"
   | "source-down"
@@ -22,6 +23,7 @@ export type ConditionId =
 export const CONDITIONS: ConditionId[] = [
   "pipeline-down",
   "parser-broken",
+  "scraper-degraded",
   "source-down",
   "frozen-page",
   "derived-stale",
@@ -35,6 +37,7 @@ export interface ScrapeLogRow {
 // All timestamps epoch ms UTC; null = no such event exists.
 export interface HealthFacts {
   now: number;
+  scraperWarnings?: string[];
   lastHeartbeatAt: number | null; // newest successful fetch across all scrapers
   scrapeLog: ScrapeLogRow[]; // trailing rows, oldest -> newest (~2 months)
   lastHtmlChangeAt: number | null; // last commit touching data/termoficare.html
@@ -46,11 +49,7 @@ export interface HealthFacts {
 
 const HOUR_MS = 60 * 60 * 1000;
 
-// Scrapers fetch on a punctual 15-min timer (ADR 0004), so 4h is ~16 missed fetches: never
-// a single hiccup. Detection latency is dominated by the health workflow's own GitHub schedule,
-// which is throttled to a median gap of 76 min (see
-// docs/research/2026-07-17-external-scheduler-for-15min-cron.md).
-export const PIPELINE_DOWN_HOURS = 4;
+export const PIPELINE_DOWN_MINUTES = 45;
 export const SOURCE_DOWN_HOURS = 12;
 export const FROZEN_PAGE_HOURS = 72;
 export const DERIVED_STALE_HOURS = 48;
@@ -68,10 +67,37 @@ export function newestHeartbeat(vars: Record<string, string>): number | null {
   return times.length > 0 ? Math.max(...times) : null;
 }
 
+// Only collectors that register a status are monitored individually. Old laptop
+// heartbeats can still establish pipeline liveness without paging for an idle laptop.
+export function scraperWarnings(vars: Record<string, string>, now: number): string[] {
+  const warnings: string[] = [];
+  for (const [key, value] of Object.entries(vars)) {
+    if (!key.startsWith("SCRAPER_STATUS_")) continue;
+    const node = key.slice("SCRAPER_STATUS_".length);
+    const report = (problem: string) => warnings.push(node + " — " + problem);
+    try {
+      const { capture, oldest, failures } = JSON.parse(value);
+      if (!Number.isFinite(capture) || !Number.isInteger(failures) || !Number.isFinite(oldest)) {
+        throw Error();
+      }
+      if (now - capture * 1000 >= 30 * 60_000) report("no raw capture for 30 minutes");
+      if (oldest && now - oldest * 1000 >= 30 * 60_000) report("pending captures for 30 minutes");
+      if (failures >= 2) report(failures + " consecutive publishing failures");
+      const beat = Date.parse(vars[HEARTBEAT_PREFIX + node]);
+      if (!Number.isFinite(beat) || now - beat >= PIPELINE_DOWN_MINUTES * 60_000) {
+        report("missing or stale publishing heartbeat (45 minutes)");
+      }
+    } catch {
+      report("invalid collector status");
+    }
+  }
+  return warnings.sort();
+}
+
 // Detects what the postprocess structurally cannot: no scraper fetching at all.
 function isPipelineDown(facts: HealthFacts): boolean {
   if (facts.lastHeartbeatAt === null) return true;
-  return facts.now - facts.lastHeartbeatAt > PIPELINE_DOWN_HOURS * HOUR_MS;
+  return facts.now - facts.lastHeartbeatAt >= PIPELINE_DOWN_MINUTES * 60_000;
 }
 
 // Positive evidence, not silence-based -- reported even while the pipeline looks down.
@@ -124,6 +150,7 @@ export function evaluate(facts: HealthFacts): ConditionId[] {
   const active: ConditionId[] = [];
   if (isPipelineDown(facts)) active.push("pipeline-down");
   if (isParserBroken(facts)) active.push("parser-broken");
+  if (facts.scraperWarnings?.length) active.push("scraper-degraded");
   if (isSourceDown(facts)) active.push("source-down");
   if (isFrozenPage(facts)) active.push("frozen-page");
   if (isDerivedStale(facts)) active.push("derived-stale");
@@ -190,12 +217,16 @@ const CLOSING_LINE = "Opened automatically by the health workflow; it will comme
 
 function issueParagraph(c: ConditionId, facts: HealthFacts): string {
   switch (c) {
+    case "scraper-degraded":
+      return (facts.scraperWarnings ?? []).join("\n\n");
     case "pipeline-down": {
       if (facts.lastHeartbeatAt === null) {
-        return `No scraper heartbeat has ever been recorded; threshold ${PIPELINE_DOWN_HOURS}h.`;
+        return `No scraper heartbeat has ever been recorded; threshold ${PIPELINE_DOWN_MINUTES} min.`;
       }
       return `Newest scraper heartbeat at ${iso(facts.lastHeartbeatAt)}, ` +
-        `${hoursAgo(facts.now, facts.lastHeartbeatAt)}h ago, threshold ${PIPELINE_DOWN_HOURS}h.`;
+        `${
+          hoursAgo(facts.now, facts.lastHeartbeatAt)
+        }h ago, threshold ${PIPELINE_DOWN_MINUTES} min.`;
     }
     case "parser-broken": {
       const last = facts.scrapeLog[facts.scrapeLog.length - 1];

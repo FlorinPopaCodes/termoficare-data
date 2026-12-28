@@ -23,6 +23,7 @@ import {
   planIssueActions,
   recoveryComment,
   type ScrapeLogRow,
+  scraperWarnings,
 } from "../src/health.ts";
 import { bucharestToInstant } from "../src/clock.ts";
 import { parseRows, SNAPSHOTS_DIR } from "../src/csv.ts";
@@ -122,6 +123,7 @@ async function collectFacts(): Promise<HealthFacts> {
   return {
     now: Date.now(),
     lastHeartbeatAt: newestHeartbeat(repoVars),
+    scraperWarnings: scraperWarnings(repoVars, Date.now()),
     scrapeLog: log,
     lastHtmlChangeAt,
     lastDeriveSuccessAt: lastDerive,
