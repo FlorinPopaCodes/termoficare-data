@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-28T12:30:08",
+  "scraped_at": "2026-12-28T12:45:09",
   "status": "ok",
   "outages": [
     {
@@ -192,18 +192,6 @@
       "basis_n": 10518,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Barajul Rovinari - bl.M7A, M7C • Ale Barajul Dunării - bl.M8, M8A"
-    },
-    {
-      "sector": 3,
-      "pt_name": "16 C5/2 - Partial",
-      "blocks": 14,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum - Str. Fetesti",
-      "estimated_restore": "2026-12-28T15:00",
-      "on_time_probability": 0.524,
-      "basis_n": 42,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Ale Perişoru - bl. H34, H35, H36 • Str Gura Ialomiţei - bl. PC8, PC9, PC10, PC11,H33,H32 PC12, H28, H29, H30, H31 • Str Feteşti - bl. V13"
     },
     {
       "sector": 5,
