@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-29T09:15:02",
+  "scraped_at": "2026-12-29T09:30:01",
   "status": "ok",
   "outages": [
+    {
+      "sector": 2,
+      "pt_name": "10 Pantelimon",
+      "blocks": 15,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
+      "estimated_restore": "2026-12-29T18:00",
+      "on_time_probability": 0.585,
+      "basis_n": 65,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Alexandru Ipsilanti - bl.29Bis, 29E • Str Logofătul Dan - bl.22 • Str Bodeşti - bl.29A, 29B • Şos Pantelimon - bl.3, 4 • Str Armaşul Marcu - bl. 23, 24, 28, 27, 29, 25, 26 • Str Cluceru Sandu - bl.29C"
+    },
     {
       "sector": 2,
       "pt_name": "ICB",
@@ -240,6 +252,18 @@
     },
     {
       "sector": 3,
+      "pt_name": "2 Placare-T - Partial",
+      "blocks": 9,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
+      "estimated_restore": "2026-12-29T15:30",
+      "on_time_probability": 0.35,
+      "basis_n": 40,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Mizil - G11, G18, G19 • Str Valea Buzăului - bl.G12, G13,G24bis, G26bis • Str Plt. maj. Pazon Marin - bl. G14 • Str Gura Vadului - bl. G20"
+    },
+    {
+      "sector": 3,
       "pt_name": "Dristor Insulă - Partial",
       "blocks": 8,
       "service": "Oprire INC",
@@ -249,6 +273,18 @@
       "basis_n": 21,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Şos Mihai Bravu - 12, 15, 15A, 18, 18A, 14A+B • Str Dristorului - 15B, 16ABC"
+    },
+    {
+      "sector": 4,
+      "pt_name": "6 Zona I - Partial",
+      "blocks": 7,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - str. Aliorului bl. A10",
+      "estimated_restore": "2026-12-29T15:30",
+      "on_time_probability": 0.464,
+      "basis_n": 6173,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Aliorului - bl. A6, A7, A8, A9, A10 • Ale Ciceu - bl. A13, I66"
     },
     {
       "sector": 5,
