@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-29T10:30:01",
+  "scraped_at": "2026-12-29T11:00:01",
   "status": "ok",
   "outages": [
     {
@@ -276,15 +276,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "33 Muncii",
-      "blocks": 3,
-      "service": "Deficienta INC",
-      "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
-      "estimated_restore": null,
-      "zone_raw": "• Bld Basarabia - bl.31, 32, 33"
-    },
-    {
-      "sector": 2,
       "pt_name": "6 Pantelimon",
       "blocks": 10,
       "service": "Deficienta INC",
@@ -345,6 +336,15 @@
       "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
       "estimated_restore": null,
       "zone_raw": "• Str Slt. Gheorghe Stănescu - bl.219, 213, 212 • Str Slt. Dima Cristescu - bl.216, 215, 218, 217, 222, 221, 220, 214 • Şos Iancului - bl.104, 105A • Şos Pantelimon - bl.211, 209A, 210, 209, 210A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "4 Socului",
+      "blocks": 11,
+      "service": "Deficienta INC",
+      "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
+      "estimated_restore": null,
+      "zone_raw": "• Bld Chişinău - bl.M15, M13, M14.sc.1,2, M23 • Str Cernăuţi - bl.M12, M11Bis • Bld Basarabia - bl.M22, M21 • Str Pescăruşului - .bl.M16, M11, M20"
     },
     {
       "sector": 2,
