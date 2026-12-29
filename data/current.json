@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-30T00:30:01",
+  "scraped_at": "2026-12-30T00:45:02",
   "status": "ok",
   "outages": [
     {
@@ -732,15 +732,6 @@
     },
     {
       "sector": 3,
-      "pt_name": "J2 Unirii",
-      "blocks": 7,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Bld Unirii - bl. J1, J3B, J4, J2, J3A • Str Lucian Blaga - bl. J5 • Pţa Alba Iulia - bl. I6, I7"
-    },
-    {
-      "sector": 3,
       "pt_name": "2 Cornul Caprei",
       "blocks": 3,
       "service": "Deficienta INC",
@@ -774,15 +765,6 @@
       "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD.",
       "estimated_restore": null,
       "zone_raw": "• Str Ştefan Octavian Iosif - bl. M51, M54 • Str Panait Cerna - bl. M53, M52 • Str Nerva Traian - bl. M37, M36, M39, M55, M38 • Bld Octavian Goga - bl. M42, M61 • Str Alexandru Vlahuţă - bl. M49, M50"
-    },
-    {
-      "sector": 3,
-      "pt_name": "3 Șulea",
-      "blocks": 11,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Int Odobeşti - bl. M7A, M7B, V7, V7A, V8, V9, V10, V12, V13, Z1A, Z2,V11"
     },
     {
       "sector": 3,
@@ -858,30 +840,12 @@
     },
     {
       "sector": 3,
-      "pt_name": "S6",
-      "blocks": 10,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Bld Decebal - bl. S11, S9, S10, S7, S4, H3, S6, S5, S7, S8"
-    },
-    {
-      "sector": 3,
       "pt_name": "E6",
       "blocks": 4,
       "service": "Deficienta INC",
       "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD.",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. E4, E4A • Str Traian - bl. E5, E6"
-    },
-    {
-      "sector": 3,
-      "pt_name": "3 Papiu Ilarian",
-      "blocks": 6,
-      "service": "Deficienta INC",
-      "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD.",
-      "estimated_restore": null,
-      "zone_raw": "• Int Părului - bl. 59, 59bis • Str Complexului - bl. 60, 61 • Str Alexandru Papiu Ilarian - bl. 42, 43"
     },
     {
       "sector": 5,
