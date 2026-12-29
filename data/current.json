@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-29T16:45:01",
+  "scraped_at": "2026-12-29T17:00:01",
   "status": "ok",
   "outages": [
     {
@@ -1041,6 +1041,18 @@
       "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
+    },
+    {
+      "sector": 6,
+      "pt_name": "Bloc 50",
+      "blocks": 1,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-29T23:30",
+      "on_time_probability": 0.183,
+      "basis_n": 3927,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Apusului - bl. 50"
     },
     {
       "sector": 6,
