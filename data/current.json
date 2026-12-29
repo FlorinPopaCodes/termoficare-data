@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-29T11:30:01",
+  "scraped_at": "2026-12-29T12:30:01",
   "status": "ok",
   "outages": [
     {
@@ -186,6 +186,33 @@
     },
     {
       "sector": 2,
+      "pt_name": "8 Doamna Ghica",
+      "blocks": 3,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsă parametri pentru livrare apa calda de consum si încălzire furnizaţi de către CTE Sud",
+      "estimated_restore": null,
+      "zone_raw": "• Str Pâncota - bl.11 Nord, 12 Nord,13 Nord"
+    },
+    {
+      "sector": 2,
+      "pt_name": "3 Petricani",
+      "blocks": 12,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsă parametri pentru livrare apa calda de consum si încălzire furnizaţi de către CTE Sud",
+      "estimated_restore": null,
+      "zone_raw": "• Str Doamna Ghica - bl.2, 3, 3A SC.A • Str Ion Berindei - bl.1 SC.A,B,C; 1 SC.D • Str Luntrei - bl.7, 8A, 8B, 10 • Str Lăptari Tei - bl..4; 3A SC.B • Str Ripiceni - bl.11, 12, 6, 9, 5"
+    },
+    {
+      "sector": 2,
+      "pt_name": "7 Doamna Ghica",
+      "blocks": 3,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsă parametri pentru livrare apa calda de consum si încălzire furnizaţi de către CTE Sud",
+      "estimated_restore": null,
+      "zone_raw": "• Str Sinaia - bl. 16 sc. A-B • Str Pâncota - bl.14, 16 sc. 3-4-5; 15"
+    },
+    {
+      "sector": 2,
       "pt_name": "3 Vaselor",
       "blocks": 18,
       "service": "Deficienta ACC/INC",
@@ -243,21 +270,12 @@
     },
     {
       "sector": 2,
-      "pt_name": "8 Doamna Ghica",
-      "blocks": 3,
+      "pt_name": "Nada Florilor",
+      "blocks": 7,
       "service": "Deficienta INC",
-      "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
+      "cause": "Lipsă parametrii pentru livrare încălzire furnizaţi de către CTE Sud.",
       "estimated_restore": null,
-      "zone_raw": "• Str Pâncota - bl.11 Nord, 12 Nord,13 Nord"
-    },
-    {
-      "sector": 2,
-      "pt_name": "3 Petricani",
-      "blocks": 12,
-      "service": "Deficienta INC",
-      "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
-      "estimated_restore": null,
-      "zone_raw": "• Str Doamna Ghica - bl.2, 3, 3A SC.A • Str Ion Berindei - bl.1 SC.A,B,C; 1 SC.D • Str Luntrei - bl.7, 8A, 8B, 10 • Str Lăptari Tei - bl..4; 3A SC.B • Str Ripiceni - bl.11, 12, 6, 9, 5"
+      "zone_raw": "• Str Nada Florilor - bl.6, 6 Carpaţi, 2, 1 • Str Braşoveni - bl.5 • Str Ripiceni - bl.4, 3"
     },
     {
       "sector": 2,
@@ -678,18 +696,6 @@
     },
     {
       "sector": 4,
-      "pt_name": "1 Serban Voda",
-      "blocks": 4,
-      "service": "Oprire ACC",
-      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de apa calda de consum",
-      "estimated_restore": "2026-12-29T12:30",
-      "on_time_probability": 0.261,
-      "basis_n": 23,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Simion - Imobil nr. 42 • Str G-ral Candiano Popescu - bl. 2 • Cal Şerban Vodă - bl. 1, 2, 2B"
-    },
-    {
-      "sector": 4,
       "pt_name": "8 Brancoveanu - Partial",
       "blocks": 2,
       "service": "Oprire INC",
@@ -804,18 +810,6 @@
       "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
-    },
-    {
-      "sector": 6,
-      "pt_name": "3/7'",
-      "blocks": 22,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie în punctul termic pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-29T14:30",
-      "on_time_probability": 0.413,
-      "basis_n": 46,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Valea Călugărească - bl. E1, E3, E2 • Prl Ghencea - bl. A1, A2, R1, R2, D3, TS9, TS10 • Ale Ghencea - bl.A12 • Str Râul Doamnei - bl. TS8 • Str Valea lui Mihai - bl. A3, A4, D1, D2,TD14, TD13, TD12, TD11"
     },
     {
       "sector": 6,
