@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-29T09:30:01",
+  "scraped_at": "2026-12-29T09:45:01",
   "status": "ok",
   "outages": [
     {
@@ -273,6 +273,18 @@
       "basis_n": 21,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Şos Mihai Bravu - 12, 15, 15A, 18, 18A, 14A+B • Str Dristorului - 15B, 16ABC"
+    },
+    {
+      "sector": 4,
+      "pt_name": "8 Brancoveanu - Partial",
+      "blocks": 2,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
+      "estimated_restore": "2026-12-29T14:00",
+      "on_time_probability": 0.464,
+      "basis_n": 6173,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Secuilor - bl. B29 • Str Păduroiu - bl. B30"
     },
     {
       "sector": 4,
