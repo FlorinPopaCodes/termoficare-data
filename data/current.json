@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-29T13:45:02",
+  "scraped_at": "2026-12-29T14:00:02",
   "status": "ok",
   "outages": [
     {
@@ -705,6 +705,18 @@
     },
     {
       "sector": 3,
+      "pt_name": "SC.G2 - Module Termice",
+      "blocks": 6,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD",
+      "estimated_restore": "2026-12-29T23:30",
+      "on_time_probability": 0.312,
+      "basis_n": 6518,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Ale Pleniţa - Module bl.Y8 • Str Lucreţiu Pătrăşcanu - Module bl.G2, Y2 • Int Bârsei - Module bl.M9bis, M12 • Int Bădeni - Module bl.M9"
+    },
+    {
+      "sector": 3,
       "pt_name": "4X",
       "blocks": 16,
       "service": "Deficienta INC",
@@ -714,6 +726,18 @@
       "basis_n": 60,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Liviu Rebreanu - bl. N2, N3, N4 • Ale Barajul Sadului - bl. M4, M4', N5, N12-N13, Z11A • Ale Barajul Lotru - bl. M4A1, N6, N7, N8, N9 , N10 ,N11, • Ale Barajul Dunării - bl. Z10A"
+    },
+    {
+      "sector": 3,
+      "pt_name": "SC.G3 - Module Termice",
+      "blocks": 4,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD",
+      "estimated_restore": "2026-12-29T23:30",
+      "on_time_probability": 0.312,
+      "basis_n": 6518,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Lucreţiu Pătrăşcanu - Module bl.G3, Y1 • Int Bădeni - Module bl.Y7, Y7bis"
     },
     {
       "sector": 3,
@@ -1010,9 +1034,9 @@
       "service": "Oprire INC",
       "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
       "estimated_restore": "2026-12-29T14:00",
-      "on_time_probability": 0.464,
-      "basis_n": 6173,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Secuilor - bl. B29 • Str Păduroiu - bl. B30"
     },
     {
@@ -1275,18 +1299,6 @@
       "basis_n": 3787,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Str Drumul Taberei - bl.714, 713, 715 • Str Braşov - bl.716, 717, 718, 719 • Str Valea Călugărească - bl. 1, 2, 3, 4, 5,7, 8, 720 • Str Chilia Veche - bl.710, B11 • Str Valea Roşie - bl.60, 61,62"
-    },
-    {
-      "sector": 6,
-      "pt_name": "Bloc 50",
-      "blocks": 1,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-29T23:30",
-      "on_time_probability": 0.183,
-      "basis_n": 3927,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Apusului - bl. 50"
     }
   ]
 }
