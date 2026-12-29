@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-29T21:45:01",
+  "scraped_at": "2026-12-29T22:15:02",
   "status": "ok",
   "outages": [
     {
@@ -1056,18 +1056,6 @@
       "basis_n": 74,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Int Părului - bl. 59, 59bis • Str Complexului - bl. 60, 61 • Str Alexandru Papiu Ilarian - bl. 42, 43"
-    },
-    {
-      "sector": 4,
-      "pt_name": "6 Zona I - Partial",
-      "blocks": 8,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - str. Aliorului bl. A10",
-      "estimated_restore": "2026-12-29T22:00",
-      "on_time_probability": 0.464,
-      "basis_n": 6173,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Râul Sadului - bl. PE4 • Str Aliorului - bl. A6, A7, A8, A9, A10 • Ale Ciceu - bl. A13, I66"
     },
     {
       "sector": 5,
