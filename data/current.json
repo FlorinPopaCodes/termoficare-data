@@ -1,9 +1,33 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-30T09:15:02",
+  "scraped_at": "2026-12-30T09:45:02",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "Veronica Micle",
+      "blocks": 16,
+      "service": "Oprire ACC",
+      "cause": "Mentenanță instalație interioară în punctul termic pentru circuit de apa calda de consum",
+      "estimated_restore": "2026-12-30T15:00",
+      "on_time_probability": 0.387,
+      "basis_n": 2445,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Veronica Micle - bl. M5, M6, 1C, imob. nr. 40, 38, 36Bis • Str Dr. Iacob Felix - bl. M4, A1, B1, C2,imob. nr. 53, 12 • Şos Nicolae Titulescu - bl. 12, 11B, 11A • Str Bradului - bl. C2"
+    },
+    {
+      "sector": 2,
+      "pt_name": "4 Stefan cel Mare",
+      "blocks": 22,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie în punctul termic pe circuitul primar",
+      "estimated_restore": "2026-12-30T12:00",
+      "on_time_probability": 0.55,
+      "basis_n": 80,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Ştefan cel Mare - bl.38B, 39, 41; 33A, 35A, 36B, 35B, 36A, 41BC, 37, 38, 33B, 35B2 • Str Viitorului - bl.42A, 42B • Str Viesparilor - bl. 33C, 34 • Str Badea Cârţan - bl.37A , 40, 40Bis, imob.Nr.62, 67"
+    },
     {
       "sector": 2,
       "pt_name": "13 Pantelimon - Partial",
@@ -401,6 +425,30 @@
       "zone_raw": "• Bld Unirii - bl. E4, E4A • Str Traian - bl. E5, E6"
     },
     {
+      "sector": 4,
+      "pt_name": "4 Vifornita",
+      "blocks": 20,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie în punctul termic pe circuitul primar-VANA RETUR PRIMAR",
+      "estimated_restore": "2026-12-30T12:00",
+      "on_time_probability": 0.5,
+      "basis_n": 34,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Ale Straja - bl. 69 • Str Straja - bl. 62, 62Bis, 63 • Str Argeşelu - bl. A4, A7 • Drm Găzarului - bl. A1, A2, A3, 133, 136, 138 • Ale Reşiţa A - bl. A6 • Str Reşiţa - bl. A5 • Str Izvorul Rece - bl. A8 • Ale Dolina - bl. 64, 68, 70, 134, 137"
+    },
+    {
+      "sector": 4,
+      "pt_name": "3 Zona II",
+      "blocks": 19,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie în punctul termic pe circuitul primar- VANA TUR PRIMAR",
+      "estimated_restore": "2026-12-30T12:00",
+      "on_time_probability": 0.571,
+      "basis_n": 35,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Vatra Dornei - Scoala nr.108 • Bld Constantin Brâncoveanu - bl. C4A, C4B, E13, V1A, V3, V4 • Str Dorohoi - bl. EF24, F15 • Str Covasna - bl. E11, E15, E16, F13, F17, F18 • Ale Covasna - bl. E14, EF23, F12, F14, F16"
+    },
+    {
       "sector": 5,
       "pt_name": "Ct Salaj",
       "blocks": 29,
@@ -420,6 +468,30 @@
       "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
+    },
+    {
+      "sector": 6,
+      "pt_name": "MILITARI - 1 Placare - Partial",
+      "blocks": 1,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum",
+      "estimated_restore": "2026-12-30T13:30",
+      "on_time_probability": 0.197,
+      "basis_n": 71,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Iedului - bl. 149B"
+    },
+    {
+      "sector": 6,
+      "pt_name": "MILITARI - 3A Placare - Partial",
+      "blocks": 1,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum (str.Moinesti )",
+      "estimated_restore": "2026-12-30T13:30",
+      "on_time_probability": 0.1,
+      "basis_n": 20,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Moineşti - bl. 130"
     },
     {
       "sector": 6,
