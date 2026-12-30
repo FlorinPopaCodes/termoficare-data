@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-30T12:00:02",
+  "scraped_at": "2026-12-30T12:02:01",
   "status": "ok",
   "outages": [
     {
@@ -219,18 +219,6 @@
       "basis_n": 1705,
       "basis_bucket": "sector_cause_slip",
       "zone_raw": "• Ale Pleniţa - Module bl.Y8 • Str Lucreţiu Pătrăşcanu - Module bl.G2, Y2 • Int Bârsei - Module bl.M9bis, M12 • Int Bădeni - Module bl.M9"
-    },
-    {
-      "sector": 3,
-      "pt_name": "14 Foișor",
-      "blocks": 11,
-      "service": "Oprire ACC",
-      "cause": "Lucrari in punctul termic",
-      "estimated_restore": "2026-12-30T12:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Cal Vitan - bl. V50B, V50A, V51 • Str Alexandru Moruzzi Voievod - bl. V54B, V54A, V56, V57, V54, V55, V57B"
     },
     {
       "sector": 3,
