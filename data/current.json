@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-30T16:30:01",
+  "scraped_at": "2026-12-30T16:45:01",
   "status": "ok",
   "outages": [
     {
@@ -198,6 +198,15 @@
       "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
       "estimated_restore": null,
       "zone_raw": "• Bld Chişinău - bl.A1, A5, A5Bis, A3Bis, A4, A2, A3 • Str Dimitrie Hârlescu - bl.A5A"
+    },
+    {
+      "sector": 2,
+      "pt_name": "23 Baicului",
+      "blocks": 23,
+      "service": "Deficienta INC",
+      "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
+      "estimated_restore": null,
+      "zone_raw": "• Str Tâmpa - bl.1B, 1C, 3C,11 • Str Fântânica - bl.7B, 8 • Str Baicului - bl. 2, 4, 5B, 1A, 5A; 3A • Str Costache Conachi - bl.6C, 5E, 6B, 5C, 6A, 5D, 7A • Ale Cislău - bl.3B, 3D, 3E, 9B, 9C"
     },
     {
       "sector": 2,
