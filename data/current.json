@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-30T15:45:02",
+  "scraped_at": "2026-12-30T16:00:01",
   "status": "ok",
   "outages": [
     {
@@ -378,6 +378,15 @@
       "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD.",
       "estimated_restore": null,
       "zone_raw": "• Str Şcoala Ciocanu - Imobil • Bld Burebista - D13, D14"
+    },
+    {
+      "sector": 3,
+      "pt_name": "9C4/2",
+      "blocks": 15,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD.",
+      "estimated_restore": null,
+      "zone_raw": "• Str Odobeşti - bl. T1, V35 • Str Lotrioara - bl. M31A, M31B, 31, V32, V30, V33, V34, V36, V37, V38, V39, V40, V41"
     },
     {
       "sector": 3,
