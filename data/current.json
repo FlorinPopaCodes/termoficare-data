@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-30T13:15:02",
+  "scraped_at": "2026-12-30T13:45:02",
   "status": "ok",
   "outages": [
     {
@@ -482,16 +482,16 @@
       "zone_raw": "• Bld Unirii - bl. E4, E4A • Str Traian - bl. E5, E6"
     },
     {
-      "sector": 4,
-      "pt_name": "Livada Noua",
-      "blocks": 17,
-      "service": "Oprire ACC/INC",
-      "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la punctul termic -",
-      "estimated_restore": "2026-12-30T16:30",
-      "on_time_probability": 0.474,
-      "basis_n": 38,
+      "sector": 5,
+      "pt_name": "8 Alexandria",
+      "blocks": 11,
+      "service": "Oprire ACC",
+      "cause": "Remediere avarie în punctul termic pe circuitul de apă caldă de consum",
+      "estimated_restore": "2026-12-30T15:30",
+      "on_time_probability": 0.562,
+      "basis_n": 73,
       "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Alunişului - bl. 1 • Şos Giurgiului - bl. 4, 9, 9T, G, N, O • Str Ghimpaţi - bl. 3, 2, 1T, 2T, 3T, 8T • Int Târgu Frumos - bl. 5, 6, 7, 4T"
+      "zone_raw": "• Str Dobrun - bl. M67 • Şos Alexandria - bl. L8, L9, L10, L11, PC8 • Str Mărgeanului - bl. M68, M69, M70, M71"
     },
     {
       "sector": 5,
@@ -513,18 +513,6 @@
       "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
-    },
-    {
-      "sector": 6,
-      "pt_name": "MILITARI - 3A Placare - Partial",
-      "blocks": 1,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de apă caldă de consum (str.Moinesti )",
-      "estimated_restore": "2026-12-30T13:30",
-      "on_time_probability": 0.1,
-      "basis_n": 20,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Moineşti - bl. 130"
     },
     {
       "sector": 6,
