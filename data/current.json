@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-30T11:45:02",
+  "scraped_at": "2026-12-30T12:00:02",
   "status": "ok",
   "outages": [
     {
@@ -227,9 +227,9 @@
       "service": "Oprire ACC",
       "cause": "Lucrari in punctul termic",
       "estimated_restore": "2026-12-30T12:00",
-      "on_time_probability": 0.353,
-      "basis_n": 3362,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Cal Vitan - bl. V50B, V50A, V51 • Str Alexandru Moruzzi Voievod - bl. V54B, V54A, V56, V57, V54, V55, V57B"
     },
     {
@@ -455,9 +455,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie în punctul termic pe circuitul primar-VANA RETUR PRIMAR",
       "estimated_restore": "2026-12-30T12:00",
-      "on_time_probability": 0.5,
-      "basis_n": 34,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Ale Straja - bl. 69 • Str Straja - bl. 62, 62Bis, 63 • Str Argeşelu - bl. A4, A7 • Drm Găzarului - bl. A1, A2, A3, 133, 136, 138 • Ale Reşiţa A - bl. A6 • Str Reşiţa - bl. A5 • Str Izvorul Rece - bl. A8 • Ale Dolina - bl. 64, 68, 70, 134, 137"
     },
     {
@@ -467,9 +467,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Remediere avarie în punctul termic pe circuitul primar- VANA TUR PRIMAR",
       "estimated_restore": "2026-12-30T12:00",
-      "on_time_probability": 0.571,
-      "basis_n": 35,
-      "basis_bucket": "pt_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Vatra Dornei - Scoala nr.108 • Bld Constantin Brâncoveanu - bl. C4A, C4B, E13, V1A, V3, V4 • Str Dorohoi - bl. EF24, F15 • Str Covasna - bl. E11, E15, E16, F13, F17, F18 • Ale Covasna - bl. E14, EF23, F12, F14, F16"
     },
     {
@@ -483,18 +483,6 @@
       "basis_n": 52,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Şos Alexandria - bl L21, L22, L23, L24, PC9"
-    },
-    {
-      "sector": 5,
-      "pt_name": "Ct Salaj",
-      "blocks": 29,
-      "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie in Centrala Termica",
-      "estimated_restore": "2026-12-30T13:00",
-      "on_time_probability": 0.502,
-      "basis_n": 6699,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Bacău - bl. B1, B3, H 1 Garsoniere, H 1 Apartamente, H 2 Garsoniere; H 2 Apartamente, H3, H4, H5, H 9; • Str Chimirului - bl. S4 • Şos Sălaj - bl, Nr. 259 . 2B bl. 4B, Nr. 253 bl. S2, Nr. 251 bl. S3, Nr. 261 bl. 3B, Nr. 263 bl. B2, Nr. 255 bl. 1S, Nr. 257 bl. B4, Nr. 267 bl. 1B; • Str Humuleşti - Bl. S1, S2, S5, H6, H7, H8"
     },
     {
       "sector": 5,
