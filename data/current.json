@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-30T12:02:01",
+  "scraped_at": "2026-12-30T12:15:02",
   "status": "ok",
   "outages": [
     {
@@ -465,7 +465,7 @@
       "pt_name": "2 Alexandria - Partial",
       "blocks": 5,
       "service": "Oprire INC",
-      "cause": "Depistare avarie rețea secundară pe circuitul de încălzire",
+      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
       "estimated_restore": "2026-12-30T14:00",
       "on_time_probability": 0.135,
       "basis_n": 52,
