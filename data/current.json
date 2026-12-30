@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-30T09:47:01",
+  "scraped_at": "2026-12-30T10:15:01",
   "status": "ok",
   "outages": [
     {
@@ -321,6 +321,24 @@
       "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD",
       "estimated_restore": null,
       "zone_raw": "• Str Lucreţiu Pătrăşcanu - Module bl.G3, Y1 • Int Bădeni - Module bl.Y7, Y7bis"
+    },
+    {
+      "sector": 3,
+      "pt_name": "14 Tomis",
+      "blocks": 29,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD.",
+      "estimated_restore": null,
+      "zone_raw": "• Str Moreni - bl. 6G, 6G1 • Ale Lăcrămioarei - bl. 8D, 9B, 9D, 9A, 9, 9C • Str Danubiu - bl. 6D1, 6D, 6C, 6F, 6H, 6C1, 6E • Str Sold. Iosif Ion - bl. 7A, 6A1, 7B, 6C2, 7A1 • Ale Râmnicu Sărat - bl. 7D, 7C, 6B2 • Str Schitului - bl. 6B1, 6F1, 7D2, 7D3, 7D1, 7C1"
+    },
+    {
+      "sector": 3,
+      "pt_name": "J2 Unirii",
+      "blocks": 7,
+      "service": "Deficienta INC",
+      "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD.",
+      "estimated_restore": null,
+      "zone_raw": "• Bld Unirii - bl. J1, J3B, J4, J2, J3A • Str Lucian Blaga - bl. J5 • Pţa Alba Iulia - bl. I6, I7"
     },
     {
       "sector": 3,
