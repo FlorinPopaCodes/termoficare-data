@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-30T12:15:02",
+  "scraped_at": "2026-12-30T12:30:02",
   "status": "ok",
   "outages": [
     {
@@ -165,12 +165,21 @@
     },
     {
       "sector": 2,
-      "pt_name": "3 Vaselor",
-      "blocks": 18,
+      "pt_name": "4 Socului",
+      "blocks": 11,
       "service": "Deficienta INC",
       "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
       "estimated_restore": null,
-      "zone_raw": "• Şos Mihai Bravu - bl.P3, P30A, 4, 4Bis, P14, P12, P15Bis, P15, P13 • Str Pictor Oscar Obedeanu - imob.Nr.18 • Ale Avrig - bl.P4, P5, P6, P18Bis, P30, P18, P19Bis, P19"
+      "zone_raw": "• Bld Chişinău - bl.M15, M13, M14.sc.1,2, M23 • Str Cernăuţi - bl.M12, M11Bis • Bld Basarabia - bl.M22, M21 • Str Pescăruşului - .bl.M16, M11, M20"
+    },
+    {
+      "sector": 2,
+      "pt_name": "5 Socului",
+      "blocks": 8,
+      "service": "Deficienta INC",
+      "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
+      "estimated_restore": null,
+      "zone_raw": "• Bld Chişinău - bl.A1, A5, A5Bis, A3Bis, A4, A2, A3 • Str Dimitrie Hârlescu - bl.A5A"
     },
     {
       "sector": 2,
@@ -438,15 +447,15 @@
     },
     {
       "sector": 4,
-      "pt_name": "4 Vifornita",
-      "blocks": 20,
+      "pt_name": "Livada Noua",
+      "blocks": 17,
       "service": "Oprire ACC/INC",
-      "cause": "Remediere avarie în punctul termic pe circuitul primar-VANA RETUR PRIMAR",
-      "estimated_restore": "2026-12-30T12:00",
-      "on_time_probability": 0,
-      "basis_n": 0,
-      "basis_bucket": "overdue",
-      "zone_raw": "• Ale Straja - bl. 69 • Str Straja - bl. 62, 62Bis, 63 • Str Argeşelu - bl. A4, A7 • Drm Găzarului - bl. A1, A2, A3, 133, 136, 138 • Ale Reşiţa A - bl. A6 • Str Reşiţa - bl. A5 • Str Izvorul Rece - bl. A8 • Ale Dolina - bl. 64, 68, 70, 134, 137"
+      "cause": "Avarie furnizor de energie electrică - lipsă alimentare cu energie electrică la punctul termic -",
+      "estimated_restore": "2026-12-30T16:30",
+      "on_time_probability": 0.474,
+      "basis_n": 38,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Alunişului - bl. 1 • Şos Giurgiului - bl. 4, 9, 9T, G, N, O • Str Ghimpaţi - bl. 3, 2, 1T, 2T, 3T, 8T • Int Târgu Frumos - bl. 5, 6, 7, 4T"
     },
     {
       "sector": 4,
@@ -459,18 +468,6 @@
       "basis_n": 0,
       "basis_bucket": "overdue",
       "zone_raw": "• Str Vatra Dornei - Scoala nr.108 • Bld Constantin Brâncoveanu - bl. C4A, C4B, E13, V1A, V3, V4 • Str Dorohoi - bl. EF24, F15 • Str Covasna - bl. E11, E15, E16, F13, F17, F18 • Ale Covasna - bl. E14, EF23, F12, F14, F16"
-    },
-    {
-      "sector": 5,
-      "pt_name": "2 Alexandria - Partial",
-      "blocks": 5,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire",
-      "estimated_restore": "2026-12-30T14:00",
-      "on_time_probability": 0.135,
-      "basis_n": 52,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Şos Alexandria - bl L21, L22, L23, L24, PC9"
     },
     {
       "sector": 5,
