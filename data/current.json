@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-30T06:15:01",
+  "scraped_at": "2026-12-30T06:30:02",
   "status": "ok",
   "outages": [
     {
@@ -99,15 +99,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "5 Pantelimon",
-      "blocks": 8,
-      "service": "Deficienta INC",
-      "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
-      "estimated_restore": null,
-      "zone_raw": "• Str Herţa - bl. 63; 64A; 64B • Str Pescăruşului - Imobil • Şos Pantelimon - bl.59-60, 55, 53, 55A"
-    },
-    {
-      "sector": 2,
       "pt_name": "6 Pantelimon",
       "blocks": 10,
       "service": "Deficienta INC",
@@ -168,15 +159,6 @@
       "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
       "estimated_restore": null,
       "zone_raw": "• Str Murgeni - bl. O1 • Bld Basarabia - bl. A4, B3, D5, E2, F2, L10, L10A"
-    },
-    {
-      "sector": 2,
-      "pt_name": "Cosmos Vechi",
-      "blocks": 12,
-      "service": "Deficienta INC",
-      "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
-      "estimated_restore": null,
-      "zone_raw": "• Ale Pantelimon - bl.7, B2, 3, 8, 10, 5, 11, 12, 13, B9, 6, O"
     },
     {
       "sector": 2,
@@ -249,15 +231,6 @@
       "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
       "estimated_restore": null,
       "zone_raw": "• Str Tâmpa - bl.1B, 1C, 3C,11 • Str Fântânica - bl.7B, 8 • Str Baicului - bl. 2, 4, 5B, 1A, 5A; 3A • Str Costache Conachi - bl.6C, 5E, 6B, 5C, 6A, 5D, 7A • Ale Cislău - bl.3B, 3D, 3E, 9B, 9C"
-    },
-    {
-      "sector": 2,
-      "pt_name": "15 ABC",
-      "blocks": 2,
-      "service": "Deficienta INC",
-      "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
-      "estimated_restore": null,
-      "zone_raw": "• Şos Vergului - bl.15D • Şos Pantelimon - bl.15ABC"
     },
     {
       "sector": 2,
