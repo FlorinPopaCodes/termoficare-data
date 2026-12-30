@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-30T10:15:01",
+  "scraped_at": "2026-12-30T10:30:01",
   "status": "ok",
   "outages": [
+    {
+      "sector": 1,
+      "pt_name": "Ct Rosetti",
+      "blocks": 3,
+      "service": "Oprire ACC/INC",
+      "cause": "Avarie furnizor energie electrica ,lipsa alimentare cu energie electrica la Centrala Termica",
+      "estimated_restore": "2026-12-30T12:00",
+      "on_time_probability": 0.471,
+      "basis_n": 9989,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str C. A. Rosetti - Bl 15 • Str Pitar Moş - Bl 1A,1A BIS"
+    },
     {
       "sector": 1,
       "pt_name": "Veronica Micle",
@@ -213,6 +225,30 @@
       "basis_n": 48,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Câmpul Moşilor - bl. 2; 1 • Şos Colentina - bl. 4A; 3; 4; 5 • Str Ziduri Moşi - bl. 6"
+    },
+    {
+      "sector": 3,
+      "pt_name": "14 Foișor",
+      "blocks": 11,
+      "service": "Oprire ACC",
+      "cause": "Lucrari in punctul termic",
+      "estimated_restore": "2026-12-30T12:00",
+      "on_time_probability": 0.353,
+      "basis_n": 3362,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Cal Vitan - bl. V50B, V50A, V51 • Str Alexandru Moruzzi Voievod - bl. V54B, V54A, V56, V57, V54, V55, V57B"
+    },
+    {
+      "sector": 3,
+      "pt_name": "2 Nicolae Pascu",
+      "blocks": 17,
+      "service": "Oprire ACC/INC",
+      "cause": "Remediere avarie circuit primar in subsolul punctului termic",
+      "estimated_restore": "2026-12-30T13:00",
+      "on_time_probability": 0.381,
+      "basis_n": 21,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Str Lăcrămioarei - bl. 1-2, 6, 18, 19, 3-4, 16, 15, 17, 20, 14 • Str Fizicienilor - bl. 12-13, 11, 9-10"
     },
     {
       "sector": 3,
@@ -453,6 +489,18 @@
       "basis_n": 35,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Vatra Dornei - Scoala nr.108 • Bld Constantin Brâncoveanu - bl. C4A, C4B, E13, V1A, V3, V4 • Str Dorohoi - bl. EF24, F15 • Str Covasna - bl. E11, E15, E16, F13, F17, F18 • Ale Covasna - bl. E14, EF23, F12, F14, F16"
+    },
+    {
+      "sector": 5,
+      "pt_name": "2 Alexandria - Partial",
+      "blocks": 5,
+      "service": "Oprire INC",
+      "cause": "Depistare avarie rețea secundară pe circuitul de încălzire",
+      "estimated_restore": "2026-12-30T14:00",
+      "on_time_probability": 0.135,
+      "basis_n": 52,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Şos Alexandria - bl L21, L22, L23, L24, PC9"
     },
     {
       "sector": 5,
