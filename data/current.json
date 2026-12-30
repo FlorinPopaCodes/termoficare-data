@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-30T13:45:02",
+  "scraped_at": "2026-12-30T14:30:01",
   "status": "ok",
   "outages": [
     {
@@ -255,18 +255,6 @@
     },
     {
       "sector": 3,
-      "pt_name": "SC.G2 - Module Termice",
-      "blocks": 6,
-      "service": "Oprire ACC/INC",
-      "cause": "Deblocare vana circuit primar modul termic bl.Y2",
-      "estimated_restore": "2026-12-30T14:00",
-      "on_time_probability": 0.292,
-      "basis_n": 1705,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Ale Pleniţa - Module bl.Y8 • Str Lucreţiu Pătrăşcanu - Module bl.G2, Y2 • Int Bârsei - Module bl.M9bis, M12 • Int Bădeni - Module bl.M9"
-    },
-    {
-      "sector": 3,
       "pt_name": "11 C5/2",
       "blocks": 28,
       "service": "Deficienta INC",
@@ -483,18 +471,6 @@
     },
     {
       "sector": 5,
-      "pt_name": "8 Alexandria",
-      "blocks": 11,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie în punctul termic pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-30T15:30",
-      "on_time_probability": 0.562,
-      "basis_n": 73,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Dobrun - bl. M67 • Şos Alexandria - bl. L8, L9, L10, L11, PC8 • Str Mărgeanului - bl. M68, M69, M70, M71"
-    },
-    {
-      "sector": 5,
       "pt_name": "2 Panduri",
       "blocks": 27,
       "service": "Oprire ACC",
@@ -521,9 +497,9 @@
       "service": "Oprire ACC/INC",
       "cause": "Lucrări de înlocuire de conductă pe circuitul primar in MT",
       "estimated_restore": "2026-12-30T14:00",
-      "on_time_probability": 0.365,
-      "basis_n": 2393,
-      "basis_bucket": "sector_cause_slip",
+      "on_time_probability": 0,
+      "basis_n": 0,
+      "basis_bucket": "overdue",
       "zone_raw": "• Str Romancierilor - bl.C4"
     },
     {
