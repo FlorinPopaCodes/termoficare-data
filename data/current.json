@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-30T21:15:02",
+  "scraped_at": "2026-12-30T22:00:01",
   "status": "ok",
   "outages": [
     {
@@ -801,18 +801,6 @@
       "basis_n": 24,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Drumul Taberei - bl. TS37, TS38, TS39, TS40, TS41 • Str Cetatea Histria - bl. A3, A4"
-    },
-    {
-      "sector": 6,
-      "pt_name": "Bloc 50",
-      "blocks": 1,
-      "service": "Deficienta ACC/INC",
-      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
-      "estimated_restore": "2026-12-30T23:30",
-      "on_time_probability": 0.438,
-      "basis_n": 5053,
-      "basis_bucket": "sector_cause_slip",
-      "zone_raw": "• Str Apusului - bl. 50"
     }
   ]
 }
