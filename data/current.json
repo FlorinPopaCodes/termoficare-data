@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-30T09:45:02",
+  "scraped_at": "2026-12-30T09:47:01",
   "status": "ok",
   "outages": [
     {
@@ -58,7 +58,7 @@
       "blocks": 2,
       "service": "Oprire ACC/INC",
       "cause": "La punerea în funcțiune a apărut o nouă avarie",
-      "estimated_restore": "2026-12-30T23:00",
+      "estimated_restore": "2026-12-31T12:00",
       "on_time_probability": 0.178,
       "basis_n": 45,
       "basis_bucket": "pt_cause_slip",
@@ -70,7 +70,7 @@
       "blocks": 12,
       "service": "Oprire ACC/INC",
       "cause": "La punerea în funcțiune a apărut o nouă avarie",
-      "estimated_restore": "2026-12-30T23:00",
+      "estimated_restore": "2026-12-31T12:00",
       "on_time_probability": 0.095,
       "basis_n": 74,
       "basis_bucket": "pt_cause_slip",
@@ -82,7 +82,7 @@
       "blocks": 15,
       "service": "Oprire ACC/INC",
       "cause": "La punerea în funcțiune a apărut o nouă avarie",
-      "estimated_restore": "2026-12-30T23:00",
+      "estimated_restore": "2026-12-31T12:00",
       "on_time_probability": 0.075,
       "basis_n": 53,
       "basis_bucket": "pt_cause_slip",
@@ -213,18 +213,6 @@
       "basis_n": 48,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Câmpul Moşilor - bl. 2; 1 • Şos Colentina - bl. 4A; 3; 4; 5 • Str Ziduri Moşi - bl. 6"
-    },
-    {
-      "sector": 3,
-      "pt_name": "13 C5/2",
-      "blocks": 19,
-      "service": "Oprire ACC",
-      "cause": "Remediere avarie în punctul termic pe circuitul de apă caldă de consum",
-      "estimated_restore": "2026-12-30T12:00",
-      "on_time_probability": 0.711,
-      "basis_n": 45,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Bld Theodor Pallady - bl. R5, U27, U28 • Str Plt. Petre D. Ionescu - bl. 15, U22 • Str Plt. Radu Gheorghe - bl. 13, 14, VN8 • Str Becaţei - bl. R4, V7, VN9, U24, U26 • Bld 1 Decembrie 1918 - bl. VN5, VN6, VN7, U21, U23, U25"
     },
     {
       "sector": 3,
@@ -452,7 +440,7 @@
       "sector": 5,
       "pt_name": "Ct Salaj",
       "blocks": 29,
-      "service": "Oprire ACC",
+      "service": "Oprire ACC/INC",
       "cause": "Remediere avarie in Centrala Termica",
       "estimated_restore": "2026-12-30T13:00",
       "on_time_probability": 0.502,
@@ -492,6 +480,18 @@
       "basis_n": 20,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Moineşti - bl. 130"
+    },
+    {
+      "sector": 6,
+      "pt_name": "SC 2/3 - MODULE TERMICE - Partial",
+      "blocks": 1,
+      "service": "Oprire ACC/INC",
+      "cause": "Lucrări de înlocuire de conductă pe circuitul primar in MT",
+      "estimated_restore": "2026-12-30T14:00",
+      "on_time_probability": 0.365,
+      "basis_n": 2393,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Romancierilor - bl.C4"
     },
     {
       "sector": 6,
