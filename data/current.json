@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-31T15:00:01",
+  "scraped_at": "2026-12-31T15:17:01",
   "status": "ok",
   "outages": [
     {
@@ -603,6 +603,18 @@
       "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD.",
       "estimated_restore": null,
       "zone_raw": "• Ale Şcolarilor - bl. S24, S25, S13, S14, S3A, S4, S23 • Şos Mihai Bravu - bl. S3, SB, SA, SB1, R3 • Str Laborator - bl. S11, S5, S12, S8, S9, S10, S6, S7, S1, S2A, S2 • Bld Camil Ressu - bl. 5, R1, R2"
+    },
+    {
+      "sector": 4,
+      "pt_name": "Izvorul Cosbuc",
+      "blocks": 9,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire",
+      "estimated_restore": "2026-12-31T23:00",
+      "on_time_probability": 0.487,
+      "basis_n": 113,
+      "basis_bucket": "pt_cause_slip",
+      "zone_raw": "• Bld Regina Maria - bl. 119 • Bld Libertăţii - bl. 113, 114, 115, 116, 117, 118, A1, A2"
     },
     {
       "sector": 5,
