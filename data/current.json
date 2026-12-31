@@ -1,9 +1,18 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2026-12-31T12:30:02",
+  "scraped_at": "2026-12-31T13:02:01",
   "status": "ok",
   "outages": [
+    {
+      "sector": 2,
+      "pt_name": "3 Vaselor",
+      "blocks": 18,
+      "service": "Deficienta ACC/INC",
+      "cause": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizati de catre CTE Sud",
+      "estimated_restore": null,
+      "zone_raw": "• Şos Mihai Bravu - bl.P3, P30A, 4, 4Bis, P14, P12, P15Bis, P15, P13 • Str Pictor Oscar Obedeanu - imob.Nr.18 • Ale Avrig - bl.P4, P5, P6, P18Bis, P30, P18, P19Bis, P19"
+    },
     {
       "sector": 2,
       "pt_name": "5 Doamna Ghica",
@@ -495,18 +504,6 @@
       "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
       "estimated_restore": null,
       "zone_raw": "• Bld Unirii - bl. 12, 13, 14, 15 • Spl Independenţei - bl. 16, 17"
-    },
-    {
-      "sector": 6,
-      "pt_name": "1/7 - Partial",
-      "blocks": 7,
-      "service": "Oprire INC",
-      "cause": "Remediere avarie rețea secundară pe circuitul de încălzire - str. Cetatea Histria",
-      "estimated_restore": "2026-12-31T15:30",
-      "on_time_probability": 0.208,
-      "basis_n": 24,
-      "basis_bucket": "pt_cause_slip",
-      "zone_raw": "• Str Drumul Taberei - bl. TS37, TS38, TS39, TS40, TS41 • Str Cetatea Histria - bl. A3, A4"
     }
   ]
 }
