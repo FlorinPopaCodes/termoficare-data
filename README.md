@@ -8,6 +8,12 @@ Automated tracking of Bucharest district heating system status, kept as [flat da
 
 Two utilities are tracked: **heating** (INC) and **domestic hot water** (ACC). Each map covers one year of one utility. Every cell is one day, and its color shows how many outages were active that day: near-black means none were observed, and the yellow-to-red scale deepens as the count rises. The scale is shared across all years of a utility, so equal color means equal severity in any year. Grey cells are days with no usable data — the system's state that day is unknown, which is not the same as a day with zero outages.
 
+### 2027
+
+![2027 heating outages](images/episodes-inc-2027.svg)
+
+![2027 hot water outages](images/episodes-acc-2027.svg)
+
 ### 2026
 
 ![2026 heating outages](images/episodes-inc-2026.svg)
