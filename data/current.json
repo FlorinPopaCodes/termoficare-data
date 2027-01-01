@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2027-01-01T09:15:01",
+  "scraped_at": "2027-01-01T09:45:01",
   "status": "ok",
   "outages": [
+    {
+      "sector": 2,
+      "pt_name": "ALMO",
+      "blocks": 5,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie în punctul termic pe circuitul de încălzire",
+      "estimated_restore": "2027-01-01T15:30",
+      "on_time_probability": 0.245,
+      "basis_n": 2150,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Ale Câmpul Moşilor - bl.ALMO4; ALMO5 • Şos Mihai Bravu - bl.ALMO2; ALMO3 • Şos Colentina - bl.ALMO 1"
+    },
     {
       "sector": 2,
       "pt_name": "8 Doamna Ghica",
