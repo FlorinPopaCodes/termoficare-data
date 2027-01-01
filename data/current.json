@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2027-01-01T05:30:01",
+  "scraped_at": "2027-01-01T06:15:02",
   "status": "ok",
   "outages": [
     {
@@ -204,6 +204,18 @@
       "basis_n": 218,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Str Alexandru cel Bun - bl.35, 42 • Str Cristea Mateescu - bl.35, 34 • Str Petre Antonescu - bl.28; 29 • Str Grigore Ionescu - bl. 43; 44 • Bld Ghica Tei - bl.41,40 • Str Teiul Doamnei - bl.33,32,31,39,38,37,36,27 • Str Sânzieni - bl.30"
+    },
+    {
+      "sector": 5,
+      "pt_name": "Ct Paunasul Codrilor",
+      "blocks": 8,
+      "service": "Oprire INC",
+      "cause": "Remediere avarie pe circuitul de incalzire",
+      "estimated_restore": "2027-01-01T12:00",
+      "on_time_probability": 0.504,
+      "basis_n": 6717,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Bld Pieptănari - Bl P7 • Str Cap. Ion Uşurelu - Bl. M1,M2,M3,M4 • Str Zăbrăuţului - Bl .P5,P6,M1"
     },
     {
       "sector": 5,
