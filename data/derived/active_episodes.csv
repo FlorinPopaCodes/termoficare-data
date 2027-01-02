@@ -1,142 +1,29 @@
 episode_id,sector,pt_name,utility,slip_count
-a0f533aa65e7,2,17-18 Petricani,INC,28
-43e4d6b07c31,2,4 Cheile Zanoagei,INC,11
-f43c937ac51b,5,Tribunal,INC,2
-4c8eec32ba32,2,2 Colentina,INC,9
-2fcfb6b3ec33,2,ICB,ACC,10
-31798bb8533a,2,ICB,INC,10
-0f06cfa51756,2,19 Pantelimon,INC,0
-d62bb214d233,2,20 Pantelimon,INC,0
-35de3bc23382,2,3 Petricani,INC,0
-368577ca2f7a,2,ALMO,INC,4
-2fdebc18d937,2,Ziduri Mosi,INC,4
-8ec3f9d302a4,2,17-18 Petricani,ACC,4
-020329d92c94,3,10 Laborator,INC,1
-ee32691ebfef,3,4X,INC,0
-dec8c4b8d6a2,3,4XA,INC,0
-1a6547e40642,3,6X,INC,0
-106070ca871c,3,MY,INC,0
-eef5c8672060,3,SC.2Viisoara - Module Termice,INC,0
-06f09fd1f131,3,SC.4C3/2 - Module Termice,INC,0
-8af7489ed93b,3,SC.6C3/2 - Module Termice,INC,0
-1f05ef487b74,3,U1,INC,0
-31ae6dd483b6,3,SC.G2 - Module Termice,INC,1
-d20f52f767e4,3,SC.G3 - Module Termice,INC,0
-ff2a9c3a29ad,3,SC.G2 - Module Termice,ACC,0
-f314b32c3894,2,7 Doamna Ghica,INC,0
-42c6e15b4c13,3,1 C3/1,INC,0
-fc5ef0cb6f85,3,1 Nufarul,INC,0
-0f3bac97b5c7,3,10 Nefamilisti,INC,0
-7a5806b4b30a,3,2 C5/1,INC,0
-bf625005fe6f,3,SC.1Cornisa - Module Termice,INC,0
-713e77e7186c,3,SC.3C3/1 - Module Termice,INC,0
-d2efdd4f40d7,2,1 Hatisului,INC,0
-1d6b2b9faf0c,2,2 Cheile Zanoagei,INC,2
+a0f533aa65e7,2,17-18 Petricani,INC,30
+43e4d6b07c31,2,4 Cheile Zanoagei,INC,13
+2fcfb6b3ec33,2,ICB,ACC,12
+31798bb8533a,2,ICB,INC,12
+1d6b2b9faf0c,2,2 Cheile Zanoagei,INC,4
 2cae67139c0c,2,2 Voiniceni,INC,0
-e2997409993e,2,1 Cheile Zanoagei,INC,2
-cf34dd9d6ee1,2,3 Cheile Zanoagei,INC,2
-e655cb68c59a,3,23 C5/2,INC,0
-b5c98895c8e5,2,A4 Basarabia,INC,0
-4ff0d04ff7a7,2,8 Doamna Ghica,INC,0
-479b25cfb081,2,13 Lacul Tei,INC,0
-bc5225e484ce,2,5 Colentina,ACC,0
-9386665290cc,2,5 Colentina,INC,0
-487f3b2ae58a,2,5 Doamna Ghica,INC,0
-653b71467739,3,1L. Patrascanu,INC,0
-e21847db2015,3,5 C3/2,INC,0
-773a3705e9e3,3,8 C5/2,INC,0
-ae3718331e56,3,1 C3/1,ACC,0
-6880107463f1,3,1 Nufarul,ACC,0
-3358b118571d,3,10 Nefamilisti,ACC,0
-abf90e0917a3,3,11 C5/2,ACC,0
-018cb5ac2175,3,11 C5/2,INC,0
-7759626aaf8d,3,13 C5/2,ACC,0
-790cda6192c8,3,13 C5/2,INC,0
-87fda4d0e41a,3,1L. Patrascanu,ACC,0
-ae16d31b9152,3,1Muncii,ACC,0
-c0084011db32,3,1Muncii,INC,0
-cce29158d890,3,1X,ACC,0
-9562288f2037,3,1X,INC,0
-c3ee8edab013,3,2 C5/1,ACC,0
-b6b1e334adae,3,21 C5/2,ACC,0
-43a7af5e549b,3,21 C5/2,INC,0
-f3eb8b7d90f6,3,23 C5/2,ACC,0
-9a70eed40ab1,3,3 Placare-T,ACC,0
-d496d664ec12,3,3 Placare-T,INC,0
-a0d96cc7d4f0,3,4Placare-T,ACC,0
-3eed89dd6990,3,4Placare-T,INC,0
-a1d0602d146c,3,4X,ACC,0
-9c2384c12fd3,3,4XA,ACC,0
-be2e182192e9,3,5 C3/2,ACC,0
-a253a161d5cd,3,5 C4/2,ACC,0
-b27fdd30c357,3,5 C4/2,INC,0
-39b18d30417b,3,6 C5/2,ACC,0
-bc9dc2efc8f8,3,6 C5/2,INC,0
-bc5f1aec7e15,3,6X,ACC,0
-8dfef4d5ca84,3,7 Placare-T,ACC,0
-3f6d3abfe2cd,3,7 Placare-T,INC,0
-71c5d0e13c09,3,8 C5/2,ACC,0
-fafcb1674a22,3,8 Placare-T,ACC,0
-259b587c32b3,3,8 Placare-T,INC,0
-3e18089355d4,3,8A,ACC,0
-cdc8d667e4f4,3,8A,INC,0
-c11f1349044d,3,MY,ACC,0
-6b884b471f6e,3,SC.1Cornisa - Module Termice,ACC,0
-cd44f85b0e9a,3,SC.2Viisoara - Module Termice,ACC,0
-552f320d292a,3,SC.3C3/1 - Module Termice,ACC,0
-86008fdff60d,3,SC.4C3/2 - Module Termice,ACC,0
-78393cf35e88,3,SC.6C3/2 - Module Termice,ACC,0
-a86a3f2cdff5,3,SC.G3 - Module Termice,ACC,0
-61afad9016ef,3,U1,ACC,0
-954c27aede36,3,1 C5/1,ACC,0
-d485a5d73406,3,1 C5/1,INC,0
-2a7144ab2ba7,3,10 C5/2,ACC,0
-d84a7fb9a586,3,10 C5/2,INC,0
-4b2e9af62473,3,12 C5/2,ACC,0
-c7c050bf5272,3,12 C5/2,INC,0
-ee0835435e04,3,16 C5/2,ACC,0
-2c4cd223e1e6,3,16 C5/2,INC,0
-d90229acf95c,3,17 C5/2,ACC,0
-18efbb8ea137,3,17 C5/2,INC,0
-2faa6d06c3dd,3,18 C5/2,ACC,0
-3e693effbef3,3,18 C5/2,INC,0
-25d1d5529977,3,1CORNISA,ACC,0
-7201f48e096d,3,1CORNISA,INC,0
-fe12322c144b,3,1Catelu,ACC,0
-20d77a25b366,3,1Catelu,INC,0
-e8b4dcec4cea,3,1Placare-T,ACC,0
-f47dbf0e0415,3,1Placare-T,INC,0
-6c6ed2147f92,3,24A,ACC,0
-4556b1ab5b3e,3,24A,INC,0
-1f7d800a92ac,3,3Catelu,ACC,0
-67c0103ade8f,3,3Catelu,INC,0
-39213408085e,3,4C5/1,ACC,0
-4ec2f3d57715,3,4C5/1,INC,0
-0f9245c5139c,3,5 C5/2,ACC,0
-8b69e7091c52,3,5 C5/2,INC,0
-265a250171e6,3,7 C4/2,ACC,0
-796cea0a6604,3,7 C4/2,INC,0
-3b9421242e40,3,8 C4/2,ACC,0
-255185ad2362,3,8 C4/2,INC,0
-6f47b22efcc4,3,8X,ACC,0
-89331c310834,3,8X,INC,0
-28122bcbb657,3,9 C5/2,ACC,0
-c0d204f89eeb,3,9 C5/2,INC,0
-4462b20b6cfc,3,C4,ACC,0
-f71aa7a01932,3,C4,INC,0
-ad39d66bca06,3,D 16,ACC,0
-faebe2b386e5,3,D 16,INC,0
-9b43d3df229a,3,M14,ACC,0
-1286f97fca68,3,M14,INC,0
-d41195afdde0,2,3 Colentina,INC,0
-7259443217ff,2,3 Petricani,ACC,0
-fab5e39b365c,2,4 Mosilor,INC,0
-36b1ec016d77,2,7 IRTA,INC,0
-5a53342ed4c9,2,Nada Florilor,INC,0
-5ccba524bd06,2,13 Lacul Tei,ACC,0
-00f39ae13056,2,4 Cheile Zanoagei,ACC,0
-f045170665c5,2,6 Mosilor,INC,0
-08e3fff9e139,2,7 Mosilor,INC,0
-4520883c99af,2,2 Colentina 2,INC,0
-3b7f0c942c81,2,1 Socului,INC,0
-32d5bee48468,2,6 Pantelimon,INC,0
+e2997409993e,2,1 Cheile Zanoagei,INC,4
+cf34dd9d6ee1,2,3 Cheile Zanoagei,INC,4
+9386665290cc,2,5 Colentina,INC,2
+00f39ae13056,2,4 Cheile Zanoagei,ACC,2
+52a8514199fe,2,ALMO,INC,2
+9b825bf720c4,2,1 Hatisului,INC,0
+bf20fe531500,2,1 Socului,INC,0
+12ea08c602f1,2,3 Colentina,INC,0
+53e5d64be707,2,3 Petricani,INC,0
+d163e54c4a3e,2,Ziduri Mosi,INC,0
+345f29560179,2,4 Socului,INC,0
+f4da7ec0f989,2,P16 Mihai Bravu,INC,0
+0ed36cc5cf8e,3,1 Tomis - Partial,ACC,0
+32d4cf838ee7,2,4 Colentina,INC,0
+872b4882407d,2,6 Colentina,INC,0
+dbba3bb69c2c,2,7 IRTA,INC,0
+affe5b432429,2,8 Doamna Ghica,ACC,0
+45d505b29f6c,2,8 Doamna Ghica,INC,0
+5d2b3bb8f2d6,2,Nada Florilor,INC,0
+dd700849f71a,2,Opanez,INC,0
+675e8462cd28,2,3 Vaselor,ACC,0
+86374682b1c9,2,3 Vaselor,INC,0
