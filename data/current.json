@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2027-01-02T08:15:01",
+  "scraped_at": "2027-01-02T09:00:01",
   "status": "ok",
   "outages": [
     {
@@ -189,6 +189,18 @@
       "basis_n": 61,
       "basis_bucket": "pt_cause_slip",
       "zone_raw": "• Ale Câmpul Moşilor - bl. 2; 1 • Şos Colentina - bl. 4A; 3; 4; 5 • Str Ziduri Moşi - bl. 6"
+    },
+    {
+      "sector": 3,
+      "pt_name": "1 Tomis - Partial",
+      "blocks": 7,
+      "service": "Oprire ACC",
+      "cause": "Inlocuire conducta canal distanta si recirculatie pe circuitul de apa calda de consum,bl. A5",
+      "estimated_restore": "2027-01-02T13:00",
+      "on_time_probability": 0.292,
+      "basis_n": 1705,
+      "basis_bucket": "sector_cause_slip",
+      "zone_raw": "• Str Tomis - bl. A5BIS, B6 • Bld Camil Ressu - bl. A4, A5, A6, B4BIS, B6BIS"
     }
   ]
 }
