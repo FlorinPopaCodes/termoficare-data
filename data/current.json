@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "https://www.cmteb.ro/functionare_sistem_termoficare.php",
-  "scraped_at": "2027-01-02T08:00:01",
+  "scraped_at": "2027-01-02T08:15:01",
   "status": "ok",
   "outages": [
     {
@@ -48,15 +48,6 @@
     },
     {
       "sector": 2,
-      "pt_name": "20 Pantelimon",
-      "blocks": 8,
-      "service": "Deficienta INC",
-      "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
-      "estimated_restore": null,
-      "zone_raw": "• Str Amiral Ioan Murgescu - bl.401 • Şos Pantelimon - bl.404-405, 400, 402A, 403A, 402, 403 • Str Baicului - bl.401A"
-    },
-    {
-      "sector": 2,
       "pt_name": "1 Socului",
       "blocks": 14,
       "service": "Deficienta INC",
@@ -66,12 +57,21 @@
     },
     {
       "sector": 2,
-      "pt_name": "19 Pantelimon",
-      "blocks": 18,
+      "pt_name": "P16 Mihai Bravu",
+      "blocks": 8,
       "service": "Deficienta INC",
       "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
       "estimated_restore": null,
-      "zone_raw": "• Str Slt. Gheorghe Stănescu - bl.219, 213, 212 • Str Slt. Dima Cristescu - bl.216, 215, 218, 217, 222, 221, 220, 214 • Şos Iancului - bl.104, 105A • Şos Pantelimon - bl.211, 209A, 210, 209, 210A"
+      "zone_raw": "• Şos Mihai Bravu - bl.P16-P16A, P16Bis • Bld Ferdinand I - bl.P32, P31, P33, P17 • Str Avrig - bl.P33A • Str Ziduri Între Vii - imob.Nr.11"
+    },
+    {
+      "sector": 2,
+      "pt_name": "4 Socului",
+      "blocks": 11,
+      "service": "Deficienta INC",
+      "cause": "Lipsă parametri pentru livrare încălzire furnizaţi de către CTE Sud",
+      "estimated_restore": null,
+      "zone_raw": "• Bld Chişinău - bl.M15, M13, M14.sc.1,2, M23 • Str Cernăuţi - bl.M12, M11Bis • Bld Basarabia - bl.M22, M21 • Str Pescăruşului - .bl.M16, M11, M20"
     },
     {
       "sector": 2,
